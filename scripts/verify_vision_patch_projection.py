@@ -1,6 +1,6 @@
 """Bounded parity/performance check for the guarded Qwen3-VL patch projection.
 
-Example: python scripts/verify_vision_patch_projection.py --dataset aloha --exp exp05
+Example: python scripts/verify_vision_patch_projection.py --dataset aloha --backbone groot --plan evidence/benchmark/aloha_progression_plan.json
 Loads the configured frozen backbone and tests batch sizes 1 and 4. It does not
 train, write checkpoints, or change global numerical precision settings.
 """
@@ -141,7 +141,7 @@ def main(argv=None) -> int:
     parser.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")
     parser.add_argument("--repeats", type=int, default=2)
     parser.add_argument("--output", type=Path)
-    parser.add_argument("--plan", type=Path, default=ROOT / "configs/runpod_success_stopped_study.json")
+    parser.add_argument("--plan", type=Path, required=True)
     args = parser.parse_args(argv)
     if args.repeats < 1:
         parser.error("--repeats must be positive")

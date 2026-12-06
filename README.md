@@ -24,8 +24,8 @@ We reworded the instructions for **all ten goals** while holding each goal and s
 
 | LIBERO bowl-to-stove, seed 3, reset 14 | GR00T | Qwen |
 |---|---|---|
-| Original instruction | **Bowl on stove**<br>![GR00T puts the bowl on the stove](evidence/media/rollouts/libero_bowl_stove_gr00t_canonical.gif) | **Bowl on stove**<br>![Qwen puts the bowl on the stove](evidence/media/rollouts/libero_bowl_stove_qwen_canonical.gif) |
-| Reworded instruction | **Bowl on cabinet**<br>![GR00T moves the bowl to the cabinet](evidence/media/rollouts/libero_bowl_stove_gr00t_paraphrase.gif) | **Bowl on cabinet**<br>![Qwen moves the bowl to the cabinet](evidence/media/rollouts/libero_bowl_stove_qwen_paraphrase.gif) |
+| **Original**<br>“put the bowl on the stove” | **Bowl on stove**<br>![GR00T puts the bowl on the stove](evidence/media/rollouts/libero_bowl_stove_gr00t_canonical.gif) | **Bowl on stove**<br>![Qwen puts the bowl on the stove](evidence/media/rollouts/libero_bowl_stove_qwen_canonical.gif) |
+| **Rewrite**<br>“Move the bowl so it ends up on the stove.” | **Bowl on cabinet**<br>![GR00T moves the bowl to the cabinet](evidence/media/rollouts/libero_bowl_stove_gr00t_paraphrase.gif) | **Bowl on cabinet**<br>![Qwen moves the bowl to the cabinet](evidence/media/rollouts/libero_bowl_stove_qwen_paraphrase.gif) |
 
 All four clips start from the same reset and ask for the bowl on the stove. Within each policy, the wording is the only input that changes. Both policies reach the requested goal with the original instruction and the cabinet goal with the rewrite.
 

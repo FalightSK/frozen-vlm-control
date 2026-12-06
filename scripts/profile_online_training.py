@@ -347,7 +347,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--backbone", required=True, choices=("groot", "qwen3vl"))
     parser.add_argument("--exp", help="Must match the backbone arm in the locked plan")
     parser.add_argument("--plan", type=Path,
-                        default=ROOT / "configs/runpod_success_stopped_study.json")
+                        required=True)
     parser.add_argument("--seed", type=int, default=3)
     parser.add_argument("--microbatch-size", type=int,
                         help="Override only VLM microbatching; effective optimizer batch remains 128")
@@ -355,7 +355,7 @@ def main(argv: list[str] | None = None) -> int:
                         help="Consecutive seeded optimizer updates; maximum 2")
     parser.add_argument("--workers", type=int, default=2)
     parser.add_argument("--cpu-threads", type=int,
-                        help="PyTorch intra-op threads; defaults to cgroup-aware 2 on a 5-core Pod")
+                        help="PyTorch intra-op threads; defaults to the CPU quota when available")
     parser.add_argument("--output-json", type=Path,
                         help="Results path; defaults to a timestamped profile under asset/runs/online_profiles")
     args = parser.parse_args(argv)

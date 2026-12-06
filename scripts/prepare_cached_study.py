@@ -258,7 +258,7 @@ def _stage_local_from_durable(durable: Path, local: Path, durable_manifest: dict
     sha = _copy_with_progress(durable, local, role=role + ".durable_to_local")
     if sha != durable_manifest["sha256"]:
         raise IOError(f"Staged cache checksum differs from Global Volume: {local}")
-    # The sidecar is rewritten for this Pod's local path while preserving the
+    # The sidecar is rewritten for the local path while preserving the
     # immutable cache identity, SHA, and Global Volume path.
     local_manifest = dict(durable_manifest)
     local_manifest["local_path"] = str(local.resolve())
@@ -458,7 +458,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--dataset", choices=("aloha", "libero"), required=True)
     parser.add_argument("--durable-root", type=Path, required=True)
     parser.add_argument("--study-id", required=True)
-    parser.add_argument("--plan", type=Path, default=ROOT / "configs/runpod_cached_success_study.json")
+    parser.add_argument("--plan", type=Path, required=True)
     parser.add_argument("--reuse-only", action="store_true",
                         help="Stage an already published cache; never invoke precompute/VLM")
     parser.add_argument("--wait-seconds", type=float, default=1800)

@@ -3,7 +3,7 @@
 This reads the official LIBERO initial-state files only; it does not construct
 an environment or advance a simulator. Run with the LIBERO evaluation Python:
 
-    .venv-eval-libero/bin/python scripts/prepare_simulation_cohorts.py
+    python scripts/prepare_simulation_cohorts.py --study-config <study-plan.json>
 """
 from __future__ import annotations
 
@@ -173,7 +173,7 @@ def main() -> int:
                         default=ROOT / "third_party" / "LIBERO",
                         help="Official LIBERO source checkout")
     parser.add_argument("--study-config", type=Path,
-                        default=ROOT / "configs" / "runpod_success_stopped_study.json",
+                        required=True,
                         help="Study config that defines the development and final cohorts")
     parser.add_argument("--output", type=Path,
                         default=ROOT / "asset" / "simulation_cohorts.json")

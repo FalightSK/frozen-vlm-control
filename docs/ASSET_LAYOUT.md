@@ -20,6 +20,5 @@ ALOHA run is `aloha_progression_250_v1` and the LIBERO run is
 `asset/durable/aloha/` and `asset/durable/libero/`, respectively.
 
 For new studies, use `<dataset>_progression_<budget>_v1` as the study ID, for
-example `libero_progression_120_v1`. Cache producer IDs such as
-`runpod_success_stopped_v6_libero` remain in manifests and plans as provenance
-identifiers, not folder names.
+example `libero_progression_120_v1`. Historical cache producer IDs remain in the
+immutable manifests and plans.

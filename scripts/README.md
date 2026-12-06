@@ -23,4 +23,4 @@ The evidence reports list the exact commands and saved inputs needed for simulat
 | [evaluate.py](evaluate.py) / [eval_libero.py](eval_libero.py) | Run closed-loop evaluation. |
 | [run_experiment.py](run_experiment.py) | Train or resume one seed with its locked protocol. |
 
-Use `--help` to inspect arguments. For coordinated training and evaluation, see the [RunPod protocol](../docs/RUNPOD_SUCCESS_STOPPED_PROTOCOL.md), which documents the local and remote launch paths and checkpoint recovery.
+Use `--help` to inspect arguments. The [original ALOHA plan](../evidence/benchmark/aloha_progression_plan.json) and [original LIBERO plan](../evidence/benchmark/libero_progression_plan.json) are preserved as benchmark provenance. Use the local Python entrypoints above for new work.

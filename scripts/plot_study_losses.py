@@ -13,10 +13,11 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
-from scripts.run_log import replace_with_retry
-
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+
+from scripts.run_log import replace_with_retry
+
 
 def plot_run_losses(run_dir: Path) -> Path | None:
     """Write one per-policy train/validation curve from its epoch history.
@@ -81,8 +82,8 @@ def main() -> None:
     from experiment_protocol import write_json
 
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--plan", type=Path, default=ROOT / "configs/runpod_update_matched_study.json")
-    ap.add_argument("--run-root", type=Path, default=ROOT / "asset/runs/runpod_update_matched_v1")
+    ap.add_argument("--plan", type=Path, required=True)
+    ap.add_argument("--run-root", type=Path, required=True)
     args = ap.parse_args()
     plan = json.loads(args.plan.read_text(encoding="utf-8"))
     run_root = args.run_root.resolve()
