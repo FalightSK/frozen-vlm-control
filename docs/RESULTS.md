@@ -15,9 +15,9 @@ GR00T leads in all three ALOHA seed pairs, with means of 52.2% and 28.7%. LIBERO
 
 ## ALOHA pickup
 
-At the separate 560-action cap, GR00T completed 376 transfers and Qwen completed 277. Starts where only one policy sustained pickup account for 82 of the net 99 difference. Sustained pickup means ten consecutive off-table steps with the designated donor-finger contact. When both policies sustained pickup and received 160 actions afterward, they finished 194/220 and 195/220 transfers, respectively. [Extended-horizon audit](../evidence/aloha/full_horizon_560/remaining_gap_audit_v1/report.md) · [Equal-window analysis](../evidence/aloha/equal_pickup_time/report.md)
+At the separate 560-action cap, GR00T completed 376 transfers and Qwen completed 277. Starts where only one policy sustained pickup account for 82 of the net 99 difference. Sustained pickup means ten consecutive off-table steps with the designated donor-finger contact. When both policies sustained pickup and received 160 actions afterward, they finished 194/220 and 195/220 transfers, respectively. [ALOHA pickup analysis](analysis/ALOHA.md)
 
-On 29 selected local pickup disagreements, replacing the first eight executed commands transferred the pickup outcome in both directions. A later intervention copied cube-and-gripper visual feature vectors from first contact into the pre-contact features. Command predictions changed, but replaying them yielded the same total pickups as the background patch within each policy. The tested feature patch did not isolate the source of GR00T's advantage. [Command swaps](../evidence/aloha/sustained_pickup/command_swap/analysis_v1/report.md) · [Temporal feature patch](../evidence/aloha/sustained_pickup/temporal_feature_patch.md)
+On 29 selected local pickup disagreements, replacing the first eight executed commands transferred the pickup outcome in both directions. A later intervention copied cube-and-gripper visual feature vectors from first contact into the pre-contact features. Command predictions changed, but replaying them yielded the same total pickups as the background patch within each policy. The tested feature patch did not isolate the source of GR00T's advantage.
 
 ## LIBERO instruction wording
 
@@ -26,7 +26,7 @@ On 29 selected local pickup disagreements, replacing the first eight executed co
 | GR00T | 58/60 | 55/60 | 26/60 |
 | Qwen | 57/60 | 53/60 | 24/60 |
 
-The wording test repeats two held-out starts per task across the three trained seeds for all ten tasks. Both policies lost success in every seed with the additional rewrites. On a selected bowl-to-stove start, both rewritten instructions changed the first action and both rollouts satisfied the bowl-on-cabinet goal. Two middle-drawer rewrites reached none of the ten official goals. These four replays describe particular failures. The full test measures robustness to the tested formulations. [Wording results](../evidence/libero/paraphrases/strong/report.md) · [Selected diagnostic](../evidence/libero/paraphrases/README.md)
+The wording test repeats two held-out starts per task across the three trained seeds for all ten tasks. Both policies lost success in every seed with the additional rewrites. On a selected bowl-to-stove start, both rewritten instructions changed the first action and both rollouts satisfied the bowl-on-cabinet goal. Two middle-drawer rewrites reached none of the ten official goals. These four replays describe particular failures. The full test measures robustness to the tested formulations. [LIBERO wording and replay analysis](analysis/LIBERO.md)
 
 ## Offline validation
 

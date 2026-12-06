@@ -18,7 +18,7 @@ sys.path.insert(0, str(ROOT))
 from scripts.checkpoint_io import file_sha256 as sha256
 
 RUN = ROOT / "evidence/aloha/sustained_pickup/command_swap/run_v1"
-OUT = ROOT / "evidence/aloha/sustained_pickup/command_swap/analysis_v1"
+OUT = ROOT / "tmp/aloha_command_swap_summary"
 FACTORS = ("arm_only", "gripper_only", "full_8_action_swap")
 RECIPIENTS = ("GR00T", "Qwen")
 FACTOR_CHANNELS = {
@@ -362,13 +362,13 @@ Six starts had a residual table-free donor-contact streak of 1–3 steps at the 
 
 ## Relation to earlier archives
 
-The older donor-window follow-up had full and half-window swaps on these 29 local-disagreement cases, but did not separate arm from gripper. The historical 88-pair component-factor archive had arm/gripper factors on a different cohort (88 case/noise pairs, 10 physical reset hashes, with a historical six-discordance subset across five hashes); it is not pooled here. The separate 13-start lift and pre-grasp pilots also used different forks and outcome windows. See the [archive audit](../archive_audit/report.md) for their separate counts and limits.
+The older donor-window follow-up had full and half-window swaps on these 29 local-disagreement cases, but did not separate arm from gripper. The historical 88-pair component-factor archive had arm/gripper factors on a different cohort (88 case/noise pairs, 10 physical reset hashes, with a historical six-discordance subset across five hashes); it is not pooled here. The separate 13-start lift and pre-grasp pilots also used different forks and outcome windows. See the [previous archive audit](https://github.com/FalightSK/frozen-vlm-control/blob/081f782/evidence/aloha/sustained_pickup/command_swap/archive_audit/report.md) for their separate counts and limits.
 
-Two control-parity-verified examples are available: [Qwen-native winner case](../example_clips/s3_start10056_qwen_GR00T_four_branches.gif) and [GR00T-native winner case](../example_clips/s3_start10078_gr00t_Qwen_four_branches.gif). These are illustrative cases, not additional samples.
+Two [control-parity-verified examples](../../evidence/aloha/sustained_pickup/command_swap/example_clips/) illustrate the two native winner directions.
 
 ## Reproduction
 
-Run `python scripts/analysis/plot_aloha_component_command_swap.py`. It verifies the source run manifest and control parity, refreshes its own recognized output, and refuses an unrecognized destination. See `run_v1/README.md` for the exact command-swap protocol.
+Run `python scripts/analysis/plot_aloha_component_command_swap.py`. It verifies the source run manifest and control parity, refreshes its own recognized output, and refuses an unrecognized destination. See [ALOHA pickup analysis](../../docs/analysis/ALOHA.md) for the command-swap protocol.
 """
     (OUT / "report.md").write_text(report, encoding="utf-8")
     output_manifest = {
