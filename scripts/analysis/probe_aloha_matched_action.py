@@ -23,7 +23,7 @@ sys.path.insert(0, str(ROOT))
 OUT = ROOT / "docs" / "analysis" / "aloha_matched_action_probe"
 DEFAULT_HF_OVERLAY_ROOT = Path(r"C:\Users\SK\miniconda3\envs\vla_libero\Lib\site-packages")
 STUDY, PLAN = "aloha_progression_250_v1", "415a08a2c6f2"
-PAIR_CSV = ROOT / "docs" / "analysis" / "aloha_equal_pickup_time" / "pair_outcomes.csv"
+PAIR_CSV = ROOT / "evidence" / "aloha" / "equal_pickup_time" / "pair_outcomes.csv"
 PATH_CSV = ROOT / "docs" / "analysis" / "aloha_equal_window_residuals" / "residual_path_metrics.csv"
 EVENT_CSV = ROOT / "docs" / "analysis" / "aloha_handover" / "episode_handover_events.csv"
 ANCHOR_CSV = ROOT / "docs" / "analysis" / "stage5" / "checkpoint_anchor_alignment.csv"

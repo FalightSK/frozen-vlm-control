@@ -23,11 +23,11 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts/analysis"))
 
-from scripts.analysis import run_aloha_balanced_pickup_probe as instrumentation
+from scripts.analysis import aloha_head_instrumentation as instrumentation
 from scripts.analysis import run_aloha_component_command_swap as component
 
-PARENT = ROOT / "docs/analysis/aloha_sustained_pickup/command_swap/run_v1"
-OUT = ROOT / "docs/analysis/aloha_sustained_pickup/command_swap/feature_trace_v1"
+PARENT = ROOT / "evidence/aloha/sustained_pickup/command_swap/run_v1"
+OUT = ROOT / "evidence/aloha/sustained_pickup/command_swap/feature_trace_v1"
 FOLLOWUP = ROOT / "docs/analysis/aloha_donor_action_window/followup"
 RUNNABLE_LOCK = ROOT / "docs/analysis/aloha_pickup_stages/runnable_v5/runnable_lock.json"
 MODELS = ("GR00T", "Qwen")

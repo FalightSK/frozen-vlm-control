@@ -27,7 +27,7 @@ SOURCE = ROOT / "docs/analysis/aloha_donor_action_window"
 SELECTION_DIR = SOURCE / "selection"
 FOLLOWUP = SOURCE / "followup"
 REPORT = SOURCE / "report"
-OUT = ROOT / "docs/analysis/aloha_sustained_pickup/command_swap/run_v1"
+OUT = ROOT / "evidence/aloha/sustained_pickup/command_swap/run_v1"
 MODELS = ("GR00T", "Qwen")
 FACTORS = {
     "native": (),

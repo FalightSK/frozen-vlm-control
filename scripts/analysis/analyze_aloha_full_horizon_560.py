@@ -8,7 +8,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-OUT = Path(__file__).resolve().parents[2] / "docs/analysis/aloha_full_horizon_560"
+OUT = Path(__file__).resolve().parents[2] / "evidence/aloha/full_horizon_560"
 MODELS = ("GR00T", "Qwen")
 COLORS = ("#187965", "#c56927")
 GROUPS = ("Both picked up", "Only GR00T picked up", "Only Qwen picked up", "Neither picked up")

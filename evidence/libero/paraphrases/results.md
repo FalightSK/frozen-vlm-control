@@ -68,4 +68,4 @@ Detailed tables are in `per_seed_task.csv`, `per_task_backbone.csv`, and `per_se
 
 A canonical-only pair is direct evidence that the mild wording change changed success on that same start; a near-only pair is an improvement under the new wording. The overall net count is descriptive and should be read alongside per-seed/task rows because tasks may differ. The test measures robustness to one near rewording per familiar goal, not arbitrary paraphrases, new tasks, or broad language generalization beyond this prompt bank. It does not identify whether a failure came from tokenization, frozen language features, or the action head.
 
-Recreate the report with `python scripts/analysis/summarize_libero_paraphrases.py --run-dir asset/durable/analysis/libero_paraphrases_v1 --output-dir docs/analysis/libero_paraphrases`.
+Recreate the report with `python scripts/analysis/summarize_libero_paraphrases.py --run-dir asset/durable/analysis/libero_paraphrases_v1 --output-dir evidence/libero/paraphrases`.

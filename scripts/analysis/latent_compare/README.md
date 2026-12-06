@@ -19,5 +19,5 @@ phrase "linearly readable" rather than "linearly fittable".
 
 These measure **availability** — that information is present and linearly
 readable. They do not show a policy uses it. Necessity claims in this project
-come only from closed-loop rollouts; see `docs/OBJECTIVE.md` for why the distinction
+come only from closed-loop rollouts; see `docs/RESULTS.md` for why the distinction
 is enforced.

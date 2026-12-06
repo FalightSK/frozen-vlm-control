@@ -1,12 +1,17 @@
 # Project guide
 
-**frozen-vlm-control** compares robot-adapted GR00T and stock-lineage Qwen frozen features in matched VLA control experiments. Start with the [overview](../README.md), [results](RESULTS.md), and [evidence index](analysis/README.md).
+**frozen-vlm-control** compares robot-adapted GR00T and stock-lineage Qwen frozen features in matched VLA control experiments.
+
+- [Read the findings](RESULTS.md) for the study question, benchmark scores, ALOHA pickup analysis, and LIBERO wording results.
+- [Explore the evidence](analysis/README.md) for figures, paired tables, and provenance organized by benchmark.
+- [Run the tools](../scripts/README.md) with the existing Python environments and [local data layout](ASSET_LAYOUT.md).
 
 | Path | Purpose |
 |---|---|
 | `configs/`, `data/`, `models/`, `envs/` | Experiment configuration and runtime code. |
 | `scripts/`, `tests/` | Reproduction commands and regression checks. |
-| `docs/analysis/` | Curated reports, paired tables, selected plots, and provenance. |
+| `evidence/` | Follow-up reports, tables, figures, and rollout previews grouped by benchmark. |
+| `docs/analysis/` | Evidence index and the original publication's stable data paths. |
 | `asset/` | Ignored local datasets, backbone weights, checkpoints, and experiment records. |
 | `manuscript/` | Previous-version publication source, figures, and accepted PDF. |
 | Root oral deck | Previous-version presentation. |

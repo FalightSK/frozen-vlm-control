@@ -24,7 +24,7 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
-EQUAL_OUT = ROOT / "docs" / "analysis" / "aloha_equal_pickup_time"
+EQUAL_OUT = ROOT / "evidence" / "aloha" / "equal_pickup_time"
 OUT = ROOT / "docs" / "analysis" / "aloha_equal_window_residuals"
 STUDY, PLAN = "aloha_progression_250_v1", "415a08a2c6f2"
 WINDOW_ACTIONS, DT_SEC = 160, 0.02

@@ -16,7 +16,7 @@ sys.path.insert(0, str(ROOT / 'scripts/analysis'))
 from plot_stage2_results import load_policies, audit_aloha_trajectory
 from envs.aloha_env import _mujoco_state_sha256, _observation_image_sha256
 
-out = ROOT / 'docs/media/rollouts'
+out = ROOT / 'evidence/media/rollouts'
 policies = load_policies('aloha')
 env = gym.make('gym_aloha/AlohaTransferCube-v0', obs_type='pixels_agent_pos',
                max_episode_steps=400, disable_env_checker=True)

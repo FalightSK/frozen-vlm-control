@@ -24,10 +24,12 @@ The primary outcome is the same official task success used in the benchmark. Com
 See the [combined report and task plot](strong/report.md) for results from both wording sets and all three training seeds.
 
 ```powershell
-python scripts/analysis/run_libero_strong_paraphrases.py --prompt-manifest docs/analysis/libero_paraphrases/strong_prompt_manifest.json --output-dir asset/durable/analysis/libero_strong_paraphrases_v2 --preflight
-python scripts/analysis/run_libero_strong_paraphrases.py --prompt-manifest docs/analysis/libero_paraphrases/strong_prompt_manifest.json --output-dir asset/durable/analysis/libero_strong_paraphrases_v2
-python scripts/analysis/summarize_libero_strong_paraphrases.py
+python scripts/analysis/run_libero_strong_paraphrases.py --prompt-manifest evidence/libero/paraphrases/strong_prompt_manifest.json --output-dir tmp/libero_paraphrase_replay --preflight
+python scripts/analysis/run_libero_strong_paraphrases.py --prompt-manifest evidence/libero/paraphrases/strong_prompt_manifest.json --output-dir tmp/libero_paraphrase_replay
+python scripts/analysis/summarize_libero_strong_paraphrases.py --new tmp/libero_paraphrase_replay/paired_comparisons.csv --output tmp/libero_paraphrase_report
 ```
+
+Running the summarizer without arguments reads the completed study's archived records. A fresh evaluation uses a separate output directory to preserve those records and their runner hashes.
 
 ## What changed in selected failed rollouts
 

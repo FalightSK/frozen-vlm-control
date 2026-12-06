@@ -233,7 +233,7 @@ def feature_delta(reference: np.ndarray, changed: np.ndarray, prefix: str) -> di
 
 def query_condition(head, cfg, tokens, image_mask, valid_mask, state, x0, native,
                     noise_meta: dict, torch, device: str) -> tuple[np.ndarray, dict, dict]:
-    from scripts.analysis.run_aloha_balanced_pickup_probe import inspect_action_head_query
+    from scripts.analysis.aloha_head_instrumentation import inspect_action_head_query
 
     _, _, result = inspect_action_head_query(
         head, cfg, tokens, image_mask, valid_mask, state,

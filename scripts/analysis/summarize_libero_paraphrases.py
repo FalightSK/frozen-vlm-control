@@ -13,7 +13,7 @@ import matplotlib.pyplot as plt
 
 ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_RUN = ROOT / "asset/durable/analysis/libero_paraphrases_v1"
-DEFAULT_OUTPUT = ROOT / "docs/analysis/libero_paraphrases"
+DEFAULT_OUTPUT = ROOT / "evidence/libero/paraphrases"
 EXPECTED_SEEDS = (3, 4, 5)
 EXPECTED_STARTS = (14, 34)
 EXPECTED_TASKS = tuple(range(10))
@@ -311,7 +311,7 @@ def write_report(output: Path, pairs: list[dict], task_model: list[dict], seed_t
         "",
         "A canonical-only pair is direct evidence that the mild wording change changed success on that same start; a near-only pair is an improvement under the new wording. The overall net count is descriptive and should be read alongside per-seed/task rows because tasks may differ. The test measures robustness to one near rewording per familiar goal, not arbitrary paraphrases, new tasks, or broad language generalization beyond this prompt bank. It does not identify whether a failure came from tokenization, frozen language features, or the action head.",
         "",
-        "Recreate the report with `python scripts/analysis/summarize_libero_paraphrases.py --run-dir asset/durable/analysis/libero_paraphrases_v1 --output-dir docs/analysis/libero_paraphrases`.",
+        "Recreate the report with `python scripts/analysis/summarize_libero_paraphrases.py --run-dir asset/durable/analysis/libero_paraphrases_v1 --output-dir evidence/libero/paraphrases`.",
     ])
     (output / "results.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 

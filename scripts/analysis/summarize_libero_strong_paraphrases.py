@@ -14,10 +14,10 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[2]
 OLD = ROOT / "asset/durable/analysis/libero_paraphrases_v1/paired_results.csv"
 NEW = ROOT / "asset/durable/analysis/libero_strong_paraphrases_v2/paired_comparisons.csv"
-PROMPTS = ROOT / "docs/analysis/libero_paraphrases/strong_prompt_manifest.json"
+PROMPTS = ROOT / "evidence/libero/paraphrases/strong_prompt_manifest.json"
 OLD_DESIGN = ROOT / "asset/durable/analysis/libero_paraphrases_v1/design.json"
 OLD_RUN_DIR = OLD.parent
-OUT = ROOT / "docs/analysis/libero_paraphrases/strong"
+OUT = ROOT / "evidence/libero/paraphrases/strong"
 SEEDS = (3, 4, 5)
 TASKS = tuple(range(10))
 STARTS = (14, 34)

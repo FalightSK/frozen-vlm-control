@@ -30,7 +30,7 @@ GR00T leads in all three ALOHA seed pairs. LIBERO has equal aggregate means and 
 
 The ALOHA gap appears mainly at sustained pickup. When both policies sustained pickup and received the same 160 actions to finish, GR00T completed 194/220 transfers and Qwen completed 195/220. On 29 selected local disagreements, swapping the next eight commands transferred the pickup outcome. The tested cube-and-gripper feature patch gave the same aggregate pickup outcomes as its background control.
 
-Across all ten LIBERO goals, additional same-goal rewrites reduced success from 58/60 to 26/60 for GR00T and from 57/60 to 24/60 for Qwen. The decrease appeared in all three seeds for both backbones. On selected matched failures, both policies satisfied a different goal. See the [language test](docs/analysis/libero_paraphrases/strong/report.md) and [analysis index](docs/analysis/README.md).
+Across all ten LIBERO goals, additional same-goal rewrites reduced success from 58/60 to 26/60 for GR00T and from 57/60 to 24/60 for Qwen. The decrease appeared in all three seeds for both backbones. On selected matched failures, both policies satisfied a different goal. See the [language test](evidence/libero/paraphrases/strong/report.md) and [analysis index](docs/analysis/README.md).
 
 Validation flow loss reaches its minimum early while development success often improves later; it does not reliably rank checkpoint success in these runs.
 
@@ -42,8 +42,8 @@ These videos replay archived final-test actions. Both policies start from the sa
 
 | Matched start (seed 3) | GR00T | Qwen |
 |---|---|---|
-| 10097 | **Success**<br>![GR00T ALOHA success](docs/media/rollouts/aloha_seed3_groot_start10097.gif) | **Failure**<br>![Qwen ALOHA failure](docs/media/rollouts/aloha_seed3_qwen3vl_start10097.gif) |
-| 10086 | **Failure**<br>![GR00T ALOHA failure](docs/media/rollouts/aloha_seed3_groot_start10086.gif) | **Success**<br>![Qwen ALOHA success](docs/media/rollouts/aloha_seed3_qwen3vl_start10086.gif) |
+| 10097 | **Success**<br>![GR00T ALOHA success](evidence/media/rollouts/aloha_seed3_groot_start10097.gif) | **Failure**<br>![Qwen ALOHA failure](evidence/media/rollouts/aloha_seed3_qwen3vl_start10097.gif) |
+| 10086 | **Failure**<br>![GR00T ALOHA failure](evidence/media/rollouts/aloha_seed3_groot_start10086.gif) | **Success**<br>![Qwen ALOHA success](evidence/media/rollouts/aloha_seed3_qwen3vl_start10086.gif) |
 
 
 ## Status and evidence
@@ -51,14 +51,14 @@ These videos replay archived final-test actions. Both policies start from the sa
 All twelve progression heads and their final tests are complete. The [integrity audit](docs/analysis/provenance/progression_integrity_audit.json) and [seed-level summary](docs/analysis/stage1/stage1_results.json) document the records and checkpoint checks.
 
 - Previous-version publication snapshots: [manuscript source](manuscript/main.tex), [accepted PDF](manuscript/main.pdf), and [oral presentation](Action-Omni-Oral_Presentation.pptx). The follow-up results above are maintained separately.
-- [Research objective](docs/OBJECTIVE.md), [results and evidence](docs/RESULTS.md), and [project guide](docs/README.md)
+- [Results and evidence](docs/RESULTS.md), and [project guide](docs/README.md)
 - Locked campaign configurations: [ALOHA](configs/runpod_aloha_minimum_250_success_study.json), [LIBERO](configs/libero_progression_120_success_study.json)
 
 Earlier epoch-100 ALOHA and single-seed LIBERO comparisons are separate evidence sets. Do not pool them with progression results or use older camera-ablation and mechanistic claims as current findings.
 
 ## Repository and environments
 
-`models/`, `data/`, and `envs/` contain runtime code; `configs/` contains experiment configurations; `scripts/` contains commands; `docs/analysis/` contains analysis tables, JSON summaries, and plots. `manuscript/` contains the paper and its figure assets. Large datasets, weights, caches, checkpoints, and raw rollout records live under ignored `asset/` paths; a clone alone does not reproduce the full experiment.
+Start with the [project guide](docs/README.md). Runtime code lives in `models/`, `data/`, and `envs/`, with commands in `scripts/`. Follow-up reports, tables, and plots are grouped by benchmark in `evidence/`. `manuscript/` contains the paper and its figure assets. Large datasets, weights, caches, checkpoints, and raw rollout records live under ignored `asset/` paths.
 
 Use the existing `vla` environment for training tools, analysis, and ALOHA; use `vla_libero` for LIBERO simulation. Do not reinstall either environment merely to regenerate figures. See [scripts](scripts/README.md) for command entrypoints. Historical launch instructions are not current execution instructions.
 

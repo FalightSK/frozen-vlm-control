@@ -7,7 +7,7 @@ import sys
 import imageio_ffmpeg
 
 root = Path(__file__).resolve().parents[2]
-folder = root / 'docs/media/rollouts'
+folder = root / 'evidence/media/rollouts'
 manifest_path = folder / (sys.argv[1] if len(sys.argv) > 1 else 'manifest.json')
 manifest = json.loads(manifest_path.read_text())
 for video in manifest['videos']:

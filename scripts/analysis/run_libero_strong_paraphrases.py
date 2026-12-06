@@ -8,7 +8,6 @@ from __future__ import annotations
 
 import argparse
 import csv
-import hashlib
 import json
 import runpy
 import sys
@@ -33,14 +32,6 @@ STARTS = (14, 34)
 SEEDS = (3, 4, 5)
 MODELS = {"exp05": "GR00T", "exp06": "Qwen"}
 DEFAULT_CANONICAL = ROOT / "asset/durable/analysis/libero_paraphrases_v1"
-
-
-def digest(path: Path) -> str:
-    hasher = hashlib.sha256()
-    with path.open("rb") as stream:
-        for block in iter(lambda: stream.read(1024 * 1024), b""):
-            hasher.update(block)
-    return hasher.hexdigest()
 
 
 def read_json(path: Path) -> dict:
@@ -112,9 +103,9 @@ def main() -> None:
         "models": list(MODELS.values()),
         "new_rollouts_expected": 120,
         "training_performed": False,
-        "prompts_sha256": digest(args.prompt_manifest),
+        "prompts_sha256": file_digest(args.prompt_manifest),
         "canonical_source_dir": str(canonical_dir.relative_to(ROOT)),
-        "canonical_paired_results_sha256": digest(canonical_dir / "paired_results.csv"),
+        "canonical_paired_results_sha256": file_digest(canonical_dir / "paired_results.csv"),
         "runner_sha256": file_digest(Path(__file__)),
         "environment_runner_sha256": file_digest(ROOT / "envs/libero_env.py"),
     }
@@ -223,7 +214,7 @@ def main() -> None:
                             "success": bool(outcome["success"]), "steps": int(outcome["steps"]),
                             "canonical_success": bool(canonical["success"]),
                             "canonical_source": str((canonical_dir / f"{exp}_s{seed}_t{task_index}_r{start}_canonical.json").relative_to(ROOT)),
-                            "canonical_source_sha256": digest(canonical_dir / f"{exp}_s{seed}_t{task_index}_r{start}_canonical.json"),
+                            "canonical_source_sha256": file_digest(canonical_dir / f"{exp}_s{seed}_t{task_index}_r{start}_canonical.json"),
                             "canonical_prompt": canonical["instruction"],
                             "sampling_seed": sample, "environment_seed": ref["environment_seed"],
                             "view_hashes": view_hashes, "state_hash": outcome["initial_state_sha256"],

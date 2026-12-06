@@ -13,8 +13,8 @@ from matplotlib.patches import Patch
 
 
 ROOT = Path(__file__).resolve().parents[2]
-RUN = ROOT / "docs/analysis/aloha_sustained_pickup/command_swap/run_v1"
-OUT = ROOT / "docs/analysis/aloha_sustained_pickup/command_swap/analysis_v1"
+RUN = ROOT / "evidence/aloha/sustained_pickup/command_swap/run_v1"
+OUT = ROOT / "evidence/aloha/sustained_pickup/command_swap/analysis_v1"
 FACTORS = ("arm_only", "gripper_only", "full_8_action_swap")
 RECIPIENTS = ("GR00T", "Qwen")
 FACTOR_CHANNELS = {

@@ -12,7 +12,7 @@ from scripts.analysis import run_aloha_equal_pickup_time as base
 
 CAPS = (400, 450, 500, 560)
 OUT = ROOT / "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1"
-REPORT = ROOT / "docs/analysis/aloha_full_horizon_560"
+REPORT = ROOT / "evidence/aloha/full_horizon_560"
 
 
 def make_lock():

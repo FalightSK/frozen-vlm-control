@@ -9,8 +9,8 @@ from pathlib import Path
 import statistics
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / "docs/analysis/aloha_full_horizon_560/remaining_gap_audit_v1"
-PAIRED = ROOT / "docs/analysis/aloha_full_horizon_560/paired_paths.csv"
+OUT = ROOT / "evidence/aloha/full_horizon_560/remaining_gap_audit_v1"
+PAIRED = ROOT / "evidence/aloha/full_horizon_560/paired_paths.csv"
 EVENT_DIR = ROOT / "asset/tmp_analysis/five_question_followup_v1/aloha"
 EVENT_CSV = EVENT_DIR / "aloha_event_metrics.csv"
 EVENT_MANIFEST = EVENT_DIR / "manifest.json"

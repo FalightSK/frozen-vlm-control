@@ -601,7 +601,7 @@ behave normally.
 </div>
 
 <p class="meta">Full design, statistics and defect log: <code>docs/RESULTS.md</code> ·
-Framing and component ledger: <code>docs/OBJECTIVE.md</code> ·
+Study question and findings: <code>docs/RESULTS.md</code> ·
 Figures: <code>scripts/analysis/plots_paper.py</code></p>
 
 </div>

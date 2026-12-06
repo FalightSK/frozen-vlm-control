@@ -22,4 +22,4 @@ The LIBERO swapped goals were met on 197/240 GR00T and 202/240 Qwen rollouts. Th
 
 The tracked seed summaries and provenance manifests identify the locked inputs. The raw final-test JSON files are currently ignored by Git. For a portable audit, publish compact row-level outcomes and the scripts needed to regenerate the main counts and plots, plus hashes and a retrieval location for larger inputs. Keep the training-position map and coverage claims distinguishable from the stronger matched behavioral result.
 
-[Results summary](RESULTS.md) · [Checkpoint and record audit](analysis/provenance/progression_integrity_audit.json) · [Instruction-swap data](analysis/stage3/stage3_instruction_sensitivity.csv)
+[Results summary](../../docs/RESULTS.md) · [Checkpoint and record audit](../../docs/analysis/provenance/progression_integrity_audit.json) · [Instruction-swap data](../../docs/analysis/stage3/stage3_instruction_sensitivity.csv)
