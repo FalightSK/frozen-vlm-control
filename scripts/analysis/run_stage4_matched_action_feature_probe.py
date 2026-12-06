@@ -6,7 +6,7 @@ epoch-120 head once under the canonical and familiar swapped instruction.
 It runs inference only: no policy is stepped after its first predicted action.
 
 Run with the project's existing ``vla_libero`` interpreter from the project
-root. Outputs are written to ignored durable storage and docs/analysis/stage4.
+root. Outputs are written to ignored durable storage and evidence/benchmark.
 """
 from __future__ import annotations
 
@@ -323,7 +323,7 @@ def main() -> int:
     ap.add_argument("--device", default="cuda")
     ap.add_argument("--output-raw", type=Path,
                     default=ROOT / "asset/durable/libero/features_actions/stage4_matched_start_probe_v1/stage4_probe_rows.jsonl.gz")
-    ap.add_argument("--output-dir", type=Path, default=ROOT / "docs/analysis/stage4")
+    ap.add_argument("--output-dir", type=Path, default=ROOT / "evidence/benchmark")
     args = ap.parse_args()
     if args.device == "cuda" and not torch.cuda.is_available():
         raise RuntimeError("CUDA requested but unavailable; use --device cpu explicitly")

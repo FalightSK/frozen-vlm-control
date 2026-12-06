@@ -3,7 +3,7 @@ import pandas as pd
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
-root=Path.cwd(); d=pd.read_csv(root/'docs/analysis/stage4/aloha_boundary_queries.csv')
+root=Path.cwd(); d=pd.read_csv(root/'evidence/benchmark/aloha_boundary_queries.csv')
 s=d[(d.outcome=='groot_only')&(d.event=='before_score2_chunk')]
 fig,ax=plt.subplots(figsize=(3.5,2.7))
 colors={'groot':'#2c6db2','qwen3vl':'#d77c17'}

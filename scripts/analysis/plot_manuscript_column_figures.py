@@ -22,7 +22,7 @@ for ax,task in zip(axes,[6,9]):
     ax.set_yticks([1,0],['Cheese: original','Wine: swapped'] if task==6 else ['Cheese: swapped','Wine: original']); ax.set_title(f'Task {task} scene'); ax.axvline(0,color='#555',lw=.8); ax.set_xlim(-25,33); ax.set_xticks([-20,-10,0,10,20,30]); ax.grid(axis='x',alpha=.2); ax.set_xlabel('GR00T − Qwen (percentage points)')
 axes[0].legend(frameon=False,loc='lower right',fontsize=8,ncol=1); fig.tight_layout(h_pad=1.2); save(fig,'libero_goal_comparison_review.pdf')
 
-d=pd.read_csv(ROOT/'docs/analysis/stage5/checkpoint_anchor_alignment.csv')
+d=pd.read_csv(ROOT/'evidence/benchmark/checkpoint_anchor_alignment.csv')
 fig,axes=plt.subplots(3,2,figsize=(3.45,4.25),sharex='col')
 for col,(dataset,title) in enumerate([('aloha','ALOHA'),('libero','LIBERO')]):
     for row,(field,lab) in enumerate([('train_loss','Training loss'),('validation_loss','Validation loss'),('development_success','Success (%)')]):

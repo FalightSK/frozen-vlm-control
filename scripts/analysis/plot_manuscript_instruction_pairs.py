@@ -3,7 +3,7 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.patches import Patch
-rows=list(csv.DictReader(open('docs/analysis/stage3/stage3_instruction_sensitivity.csv',newline='')))
+rows=list(csv.DictReader(open('evidence/benchmark/stage3_instruction_sensitivity.csv',newline='')))
 fig,ax=plt.subplots(figsize=(3.42,3.7))
 colors=['#6d5b9c','#397ba3','#d99138','#dedede']
 keys=['both','canonical_only','swapped_only','neither']

@@ -11,7 +11,7 @@ Both backbones expose frozen language layer 16 features. The action-head archite
 | ALOHA Transfer Cube | Epoch 250 | 200 | 49.5 / 42.5 / 64.5% | 34.5 / 18.0 / 33.5% |
 | LIBERO-Goal | Epoch 120 | 400 | 89.0 / 88.8 / 91.8% | 89.8 / 91.8 / 88.0% |
 
-GR00T leads in all three ALOHA seed pairs, with means of 52.2% and 28.7%. LIBERO means are both 89.8%, with mixed seed directions. The independent training replicates are the trained heads. Paired resets measure variation conditional on those heads. Equal means do not establish equivalence. [Benchmark data](analysis/stage1/stage1_results.json) · [Integrity audit](analysis/provenance/progression_integrity_audit.json)
+GR00T leads in all three ALOHA seed pairs, with means of 52.2% and 28.7%. LIBERO means are both 89.8%, with mixed seed directions. The independent training replicates are the trained heads. Paired resets measure variation conditional on those heads. Equal means do not establish equivalence. [Benchmark data](../evidence/benchmark/stage1_results.json) · [Integrity audit](analysis/provenance/progression_integrity_audit.json)
 
 ## ALOHA pickup
 
@@ -30,7 +30,7 @@ The wording test repeats two held-out starts per task across the three trained s
 
 ## Offline validation
 
-Saved anchor validation loss is lowest at epoch 25 for all twelve heads. Later development rollouts often improve after that anchor. The loss curves and rollout comparisons use development checkpoints. [Aligned anchors](analysis/stage5/checkpoint_anchor_alignment.csv)
+Saved anchor validation loss is lowest at epoch 25 for all twelve heads. Later development rollouts often improve after that anchor. The loss curves and rollout comparisons use development checkpoints. [Aligned anchors](../evidence/benchmark/checkpoint_anchor_alignment.csv)
 
 ## Publication status
 

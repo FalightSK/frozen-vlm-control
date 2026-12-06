@@ -17,7 +17,7 @@ import numpy as np
 
 from plot_stage1_results import ROOT, SEEDS, STUDIES, read_results
 
-OUT = ROOT / "docs" / "analysis" / "stage2"
+OUT = ROOT / "evidence" / "benchmark"
 
 def load_policies(dataset):
     study, plan, epoch, n, _ = STUDIES[dataset]

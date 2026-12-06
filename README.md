@@ -11,9 +11,24 @@ Do frozen features from robot-adapted **GR00T N1.7** help a newly trained action
 
 At a separate 560-action cap, starts with only one sustained pickup accounted for **82 of GR00T's 99 extra transfers**. On the 220 matched starts where both policies achieved sustained pickup and had the same time to finish, GR00T succeeded **194** times and Qwen **195** times. Swapping eight commands changed pickup outcomes on selected starts. A targeted visual feature patch matched the background control in total pickups, leaving the feature mechanism open. [ALOHA analysis](docs/analysis/ALOHA.md)
 
+![Same ALOHA state replayed with native Qwen commands and three GR00T command swaps](evidence/aloha/sustained_pickup/command_swap/example_clips/s3_start10078_gr00t_Qwen_four_branches.gif)
+
+On this selected start, Qwen's own commands missed sustained pickup. Replacing its first eight gripper commands with GR00T's was enough to reach the ten-action pickup criterion during the replay. The arm-only swap missed it. [Equal-time handover plot](evidence/aloha/equal_pickup_time/equal_window_pair_outcomes.png)
+
 ## LIBERO: does the wording matter?
 
 We reworded the instructions for **all ten goals** while holding each goal and start fixed. With the additional rewrites, success fell from **58/60 to 26/60** for GR00T and from **57/60 to 24/60** for Qwen. On selected replays, both policies followed a different goal under the rewrite. [LIBERO analysis and plot](docs/analysis/LIBERO.md)
+
+![GR00T puts the bowl on the stove with the original instruction and on the cabinet with the rewrite](evidence/media/rollouts/libero_bowl_to_stove_rewrite.gif)
+
+Both clips ask for the bowl on the stove and start from the same reset. Only the wording changes. The original clip pauses at success while the rewrite continues until the bowl reaches the cabinet.
+
+<details>
+<summary>Show paired wording results across all ten goals</summary>
+
+![Matched successes gained and lost under the two wording sets](evidence/libero/paraphrases/strong/task_transitions.png)
+
+</details>
 
 ## Explore or reproduce
 

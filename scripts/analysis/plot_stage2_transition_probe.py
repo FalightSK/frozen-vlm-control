@@ -24,7 +24,7 @@ LABELS = {"groot": "GR00T", "qwen3vl": "Qwen"}
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--input", type=Path, default=ROOT / "asset/durable/libero/diagnostics/stage2_transition_probe_v5/stage2_transition_probe.json")
-    ap.add_argument("--output-dir", type=Path, default=ROOT / "docs/analysis/stage2")
+    ap.add_argument("--output-dir", type=Path, default=ROOT / "evidence/benchmark")
     args = ap.parse_args()
     input_path = args.input if args.input.is_absolute() else ROOT / args.input
     output = args.output_dir if args.output_dir.is_absolute() else ROOT / args.output_dir

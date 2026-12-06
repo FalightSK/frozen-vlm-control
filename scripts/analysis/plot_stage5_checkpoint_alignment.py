@@ -85,7 +85,7 @@ def load_head(dataset: str, study: str, plan: str, exp: str,
 
 
 def main() -> None:
-    output = ROOT / "docs" / "analysis" / "stage5"
+    output = ROOT / "evidence" / "benchmark"
     output.mkdir(parents=True, exist_ok=True)
     all_rows, summaries = [], []
     for dataset, (study, plan, folders) in STUDIES.items():

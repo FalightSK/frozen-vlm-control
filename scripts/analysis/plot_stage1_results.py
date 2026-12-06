@@ -2,7 +2,7 @@
 
 Run from the project root: python scripts/analysis/plot_stage1_results.py
 The ignored asset/durable final-test records and asset/runs study statuses must
-be present locally. Outputs go to docs/analysis/stage1/ by default.
+be present locally. Outputs go to evidence/benchmark/ by default.
 """
 
 from __future__ import annotations
@@ -199,7 +199,7 @@ def difference_plot(data, output):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output-dir", type=Path, default=ROOT / "docs" / "analysis" / "stage1")
+    parser.add_argument("--output-dir", type=Path, default=ROOT / "evidence" / "benchmark")
     args = parser.parse_args()
     data = {name: read_results(name, study, plan, epoch, count)
             for name, (study, plan, epoch, count, _) in STUDIES.items()}

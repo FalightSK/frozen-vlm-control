@@ -4,7 +4,7 @@
 
 | Analysis | Result | Evidence |
 |---|---|---|
-| Held-out final benchmark, 400 actions | 52.2% GR00T vs. 28.7% Qwen across three seeds | [Seed-level results](stage1/stage1_results.json) |
+| Held-out final benchmark, 400 actions | 52.2% GR00T vs. 28.7% Qwen across three seeds | [Seed-level results](../../evidence/benchmark/stage1_results.json) |
 | Separate 560-action evaluation | 376 vs. 277 transfers across 600 matched seed–reset pairs. Starts where only one policy sustained pickup account for 82 of the 99 extra GR00T transfers. | [Per-path and subgroup tables](../../evidence/aloha/full_horizon_560/) |
 | Equal time after pickup | 194/220 vs. 195/220 transfers when both lifted and each received 160 more actions. | [Cohort, per-seed counts, and plot](../../evidence/aloha/equal_pickup_time/) |
 

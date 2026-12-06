@@ -20,7 +20,7 @@ BACKBONE_LABELS = {"groot": "GR00T", "qwen3vl": "Qwen"}
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--run-dir", type=Path, required=True)
-    ap.add_argument("--output-dir", type=Path, default=ROOT / "docs/analysis/stage3")
+    ap.add_argument("--output-dir", type=Path, default=ROOT / "evidence/benchmark")
     args = ap.parse_args()
     run_dir = args.run_dir if args.run_dir.is_absolute() else ROOT / args.run_dir
     raw_path = run_dir / "instruction_swap_trajectories.jsonl.gz"

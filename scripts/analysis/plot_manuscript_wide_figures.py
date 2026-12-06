@@ -12,7 +12,7 @@ blue,orange='#1769aa','#d97721'
 def save(fig,name):
     fig.savefig(OUT/name,bbox_inches='tight'); plt.close(fig)
 
-d=pd.read_csv(ROOT/'docs/analysis/stage2/aloha_reward_event_rates.csv')
+d=pd.read_csv(ROOT/'evidence/benchmark/aloha_reward_event_rates.csv')
 fig,axes=plt.subplots(1,3,figsize=(7.16,2.05),sharey=True)
 for ax,seed in zip(axes,[3,4,5]):
     for off,model,color,hatch in [(-.19,'GR00T',blue,''),(.19,'Qwen',orange,'//')]:
@@ -34,7 +34,7 @@ for ax,task in zip(axes,[6,9]):
     ax.set_yticks([1,0],['Cheese: original','Wine: swapped'] if task==6 else ['Cheese: swapped','Wine: original']); ax.set_title(f'Task {task} scene'); ax.axvline(0,color='#555',lw=.8); ax.set_xlim(-25,33); ax.set_xticks([-20,-10,0,10,20,30]); ax.grid(axis='x',alpha=.2); ax.set_xlabel('GR00T − Qwen (percentage points)')
 axes[0].legend(frameon=False,loc='lower right',fontsize=6.5,ncol=1); fig.tight_layout(w_pad=1.2); save(fig,'libero_goal_comparison_review.pdf')
 
-d=pd.read_csv(ROOT/'docs/analysis/stage3/stage3_instruction_sensitivity.csv')
+d=pd.read_csv(ROOT/'evidence/benchmark/stage3_instruction_sensitivity.csv')
 cats=[('both','Both episodes','#246b98',''),('canonical_only','Original only','#d28a35','//'),('swapped_only','Swapped only','#65967a','..'),('neither','Neither','#d8dfe4','xx')]
 fig,axes=plt.subplots(2,2,figsize=(7.16,3.15),sharex=True,sharey=True)
 for ax,(task,model,title) in zip(axes.flat,[(6,'groot','Task 6 · GR00T'),(6,'qwen3vl','Task 6 · Qwen'),(9,'groot','Task 9 · GR00T'),(9,'qwen3vl','Task 9 · Qwen')]):
@@ -50,7 +50,7 @@ for ax in axes[-1]: ax.set_xlabel('Matched starts (out of 40)')
 fig.legend(handles=[Patch(facecolor=c,hatch=h,label=l) for _,l,c,h in cats],loc='upper center',bbox_to_anchor=(.5,1),ncol=4,frameon=False,fontsize=7)
 fig.tight_layout(rect=(0,0,1,.91),h_pad=.8,w_pad=1.5); save(fig,'libero_paired_instruction_review.pdf')
 
-d=pd.read_csv(ROOT/'docs/analysis/stage5/checkpoint_anchor_alignment.csv')
+d=pd.read_csv(ROOT/'evidence/benchmark/checkpoint_anchor_alignment.csv')
 fig,axes=plt.subplots(3,2,figsize=(7.16,4.0),sharex='col')
 for col,(dataset,title) in enumerate([('aloha','ALOHA'),('libero','LIBERO')]):
     for row,(field,lab) in enumerate([('train_loss','Training loss'),('validation_loss','Validation loss'),('development_success','Success (%)')]):

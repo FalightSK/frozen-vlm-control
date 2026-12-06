@@ -11,7 +11,7 @@
 | `configs/`, `data/`, `models/`, `envs/` | Experiment configuration and runtime code. |
 | `scripts/`, `tests/` | Reproduction commands and regression checks. |
 | `evidence/` | Follow-up reports, tables, figures, and rollout previews grouped by benchmark. |
-| `docs/analysis/` | Evidence index and the original publication's stable data paths. |
+| `docs/analysis/` | ALOHA and LIBERO analysis guides and the evidence index. |
 | `asset/` | Ignored local datasets, backbone weights, checkpoints, and experiment records. |
 | `manuscript/` | Previous-version publication source, figures, and accepted PDF. |
 | Root oral deck | Previous-version presentation. |

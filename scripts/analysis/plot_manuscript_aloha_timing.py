@@ -3,7 +3,7 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from statistics import median
-rows=list(csv.DictReader(open('docs/analysis/stage2/aloha_matched_score2_timing.csv',newline='')))
+rows=list(csv.DictReader(open('evidence/benchmark/aloha_matched_score2_timing.csv',newline='')))
 rng=random.Random(44)
 fig,ax=plt.subplots(figsize=(3.45,1.85))
 for i,seed in enumerate((3,4,5)):
