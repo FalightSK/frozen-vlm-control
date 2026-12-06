@@ -1,0 +1,7 @@
+training_seed,backbone,matched_starts_n,baseline_r4,equal_window_r4,baseline_r4_retained_inside_window,baseline_r4_after_window,new_r4_from_baseline_failures,new_r4_rescued_after_step_400,baseline_fail_no_equal_window_r4,censored_paths,unverified_paths,prefix_parity_failures
+3,GR00T,69,62,63,58,4,5,5,2,0,0,0
+3,Qwen,69,58,65,57,1,8,8,3,0,0,0
+4,GR00T,59,41,51,41,0,10,10,8,0,0,0
+4,Qwen,59,28,50,26,2,24,24,7,0,0,0
+5,GR00T,92,77,80,73,4,7,7,8,0,0,0
+5,Qwen,92,56,80,54,2,26,26,10,0,0,0

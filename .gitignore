@@ -34,6 +34,10 @@ Thumbs.db
 
 # ── Logs / temp ───────────────────────────────────────────────────────────────
 /tmp/
+/.chart-data-*/
+/.codex/presentation_build/
+/.codex/presentation_output/
+.pytest_cache/
 *.log
 /.runpod-queue-manager-state.json
 /.runpod-queue-manager.log.jsonl

@@ -1,0 +1,234 @@
+seed,start,s10_winner,loser_first_donor_contact_step,loser_contact_category,groot_s10_step,qwen_s10_step,groot_r4_step,qwen_r4_step,r4_outcome,groot_r4,qwen_r4,pair_r4_difference_groot_minus_qwen
+3,10000,Qwen,,No donor contact by 560,,221,,300,Qwen-only R4,0,1,-1
+3,10004,Qwen,121,Donor contact by 400; no S10 by 560,,337,,449,Qwen-only R4,0,1,-1
+3,10005,GR00T,155,Donor contact by 400; no S10 by 560,374,,498,,GR00T-only R4,1,0,1
+3,10010,GR00T,119,Donor contact by 400; no S10 by 560,205,,310,,GR00T-only R4,1,0,1
+3,10011,GR00T,407,First donor contact after 400; no S10 by 560,169,,301,,GR00T-only R4,1,0,1
+3,10012,GR00T,125,Donor contact by 400; no S10 by 560,168,,303,,GR00T-only R4,1,0,1
+3,10014,GR00T,128,Donor contact by 400; no S10 by 560,483,,,,neither R4,0,0,0
+3,10016,GR00T,117,Donor contact by 400; no S10 by 560,218,,334,,GR00T-only R4,1,0,1
+3,10017,Qwen,137,Donor contact by 400; no S10 by 560,,489,,,neither R4,0,0,0
+3,10019,Qwen,113,Donor contact by 400; no S10 by 560,,164,,277,Qwen-only R4,0,1,-1
+3,10023,GR00T,126,Donor contact by 400; no S10 by 560,474,,,,neither R4,0,0,0
+3,10024,GR00T,295,Donor contact by 400; no S10 by 560,165,,416,,GR00T-only R4,1,0,1
+3,10025,GR00T,134,Donor contact by 400; no S10 by 560,180,,315,,GR00T-only R4,1,0,1
+3,10027,GR00T,130,Donor contact by 400; no S10 by 560,322,,443,,GR00T-only R4,1,0,1
+3,10033,GR00T,116,Donor contact by 400; no S10 by 560,180,,286,,GR00T-only R4,1,0,1
+3,10034,Qwen,248,Donor contact by 400; no S10 by 560,,404,,510,Qwen-only R4,0,1,-1
+3,10036,GR00T,338,Donor contact by 400; no S10 by 560,193,,,,neither R4,0,0,0
+3,10039,GR00T,140,Donor contact by 400; no S10 by 560,332,,471,,GR00T-only R4,1,0,1
+3,10043,GR00T,122,Donor contact by 400; no S10 by 560,182,,290,,GR00T-only R4,1,0,1
+3,10047,Qwen,128,Donor contact by 400; no S10 by 560,,514,,,neither R4,0,0,0
+3,10050,GR00T,228,Donor contact by 400; no S10 by 560,196,,335,,GR00T-only R4,1,0,1
+3,10053,GR00T,111,Donor contact by 400; no S10 by 560,161,,244,,GR00T-only R4,1,0,1
+3,10054,GR00T,151,Donor contact by 400; no S10 by 560,163,,276,,GR00T-only R4,1,0,1
+3,10055,Qwen,129,Donor contact by 400; no S10 by 560,,452,,,neither R4,0,0,0
+3,10056,Qwen,,No donor contact by 560,,298,,391,Qwen-only R4,0,1,-1
+3,10057,GR00T,151,Donor contact by 400; no S10 by 560,234,,401,,GR00T-only R4,1,0,1
+3,10063,Qwen,119,Donor contact by 400; no S10 by 560,,260,,343,Qwen-only R4,0,1,-1
+3,10064,GR00T,322,Donor contact by 400; no S10 by 560,157,,,,neither R4,0,0,0
+3,10065,GR00T,,No donor contact by 560,152,,277,,GR00T-only R4,1,0,1
+3,10072,Qwen,134,Donor contact by 400; no S10 by 560,,334,,476,Qwen-only R4,0,1,-1
+3,10077,GR00T,114,Donor contact by 400; no S10 by 560,379,,483,,GR00T-only R4,1,0,1
+3,10078,GR00T,139,Donor contact by 400; no S10 by 560,207,,,,neither R4,0,0,0
+3,10085,GR00T,128,Donor contact by 400; no S10 by 560,179,,374,,GR00T-only R4,1,0,1
+3,10086,Qwen,140,Donor contact by 400; no S10 by 560,,300,,394,Qwen-only R4,0,1,-1
+3,10092,GR00T,129,Donor contact by 400; no S10 by 560,329,,446,,GR00T-only R4,1,0,1
+3,10096,GR00T,124,Donor contact by 400; no S10 by 560,400,,559,,GR00T-only R4,1,0,1
+3,10103,Qwen,116,Donor contact by 400; no S10 by 560,,276,,378,Qwen-only R4,0,1,-1
+3,10108,GR00T,,No donor contact by 560,209,,360,,GR00T-only R4,1,0,1
+3,10110,Qwen,128,Donor contact by 400; no S10 by 560,,336,,451,Qwen-only R4,0,1,-1
+3,10111,Qwen,131,Donor contact by 400; no S10 by 560,,530,,,neither R4,0,0,0
+3,10114,Qwen,,No donor contact by 560,,202,,300,Qwen-only R4,0,1,-1
+3,10118,Qwen,,No donor contact by 560,,536,,,neither R4,0,0,0
+3,10125,GR00T,391,Donor contact by 400; no S10 by 560,145,,431,,GR00T-only R4,1,0,1
+3,10126,GR00T,,No donor contact by 560,194,,302,,GR00T-only R4,1,0,1
+3,10128,GR00T,,No donor contact by 560,303,,442,,GR00T-only R4,1,0,1
+3,10129,Qwen,122,Donor contact by 400; no S10 by 560,,468,,,neither R4,0,0,0
+3,10134,GR00T,139,Donor contact by 400; no S10 by 560,182,,314,,GR00T-only R4,1,0,1
+3,10143,GR00T,113,Donor contact by 400; no S10 by 560,244,,361,,GR00T-only R4,1,0,1
+3,10145,Qwen,170,Donor contact by 400; no S10 by 560,,206,,340,Qwen-only R4,0,1,-1
+3,10147,GR00T,130,Donor contact by 400; no S10 by 560,199,,354,,GR00T-only R4,1,0,1
+3,10148,Qwen,,No donor contact by 560,,201,,300,Qwen-only R4,0,1,-1
+3,10150,GR00T,130,Donor contact by 400; no S10 by 560,192,,322,,GR00T-only R4,1,0,1
+3,10152,Qwen,111,Donor contact by 400; no S10 by 560,,278,,402,Qwen-only R4,0,1,-1
+3,10156,GR00T,132,Donor contact by 400; no S10 by 560,233,,368,,GR00T-only R4,1,0,1
+3,10157,GR00T,118,Donor contact by 400; no S10 by 560,182,,275,,GR00T-only R4,1,0,1
+3,10163,GR00T,235,Donor contact by 400; no S10 by 560,267,,421,,GR00T-only R4,1,0,1
+3,10169,GR00T,140,Donor contact by 400; no S10 by 560,369,,504,,GR00T-only R4,1,0,1
+3,10170,Qwen,,No donor contact by 560,,446,,546,Qwen-only R4,0,1,-1
+3,10174,GR00T,166,Donor contact by 400; no S10 by 560,210,,339,,GR00T-only R4,1,0,1
+3,10177,GR00T,,No donor contact by 560,172,,302,,GR00T-only R4,1,0,1
+3,10183,GR00T,120,Donor contact by 400; no S10 by 560,452,,,,neither R4,0,0,0
+3,10185,GR00T,132,Donor contact by 400; no S10 by 560,194,,338,,GR00T-only R4,1,0,1
+3,10189,Qwen,183,Donor contact by 400; no S10 by 560,,196,,322,Qwen-only R4,0,1,-1
+3,10190,GR00T,115,Donor contact by 400; no S10 by 560,364,,,,neither R4,0,0,0
+3,10195,GR00T,121,Donor contact by 400; no S10 by 560,186,,308,,GR00T-only R4,1,0,1
+3,10197,GR00T,201,Donor contact by 400; no S10 by 560,194,,329,,GR00T-only R4,1,0,1
+3,10199,GR00T,,No donor contact by 560,271,,376,,GR00T-only R4,1,0,1
+4,10008,GR00T,352,Donor contact by 400; no S10 by 560,156,,558,,GR00T-only R4,1,0,1
+4,10010,Qwen,,No donor contact by 560,,210,,314,Qwen-only R4,0,1,-1
+4,10011,GR00T,464,First donor contact after 400; no S10 by 560,257,,400,,GR00T-only R4,1,0,1
+4,10013,Qwen,115,Donor contact by 400; no S10 by 560,,478,,,neither R4,0,0,0
+4,10015,GR00T,165,Donor contact by 400; no S10 by 560,210,,351,,GR00T-only R4,1,0,1
+4,10016,GR00T,119,Donor contact by 400; no S10 by 560,226,,355,,GR00T-only R4,1,0,1
+4,10018,GR00T,,No donor contact by 560,369,,502,,GR00T-only R4,1,0,1
+4,10020,GR00T,414,First donor contact after 400; no S10 by 560,219,,382,,GR00T-only R4,1,0,1
+4,10021,GR00T,128,Donor contact by 400; no S10 by 560,221,,376,,GR00T-only R4,1,0,1
+4,10022,Qwen,,No donor contact by 560,,545,,,neither R4,0,0,0
+4,10024,GR00T,559,First donor contact after 400; no S10 by 560,165,,295,,GR00T-only R4,1,0,1
+4,10026,GR00T,116,Donor contact by 400; no S10 by 560,336,,464,,GR00T-only R4,1,0,1
+4,10027,GR00T,132,Donor contact by 400; no S10 by 560,422,,557,,GR00T-only R4,1,0,1
+4,10028,Qwen,111,Donor contact by 400; no S10 by 560,,178,,434,Qwen-only R4,0,1,-1
+4,10033,GR00T,119,Donor contact by 400; no S10 by 560,156,,258,,GR00T-only R4,1,0,1
+4,10034,GR00T,297,Donor contact by 400; no S10 by 560,292,,390,,GR00T-only R4,1,0,1
+4,10036,GR00T,,No donor contact by 560,180,,298,,GR00T-only R4,1,0,1
+4,10037,GR00T,,No donor contact by 560,252,,376,,GR00T-only R4,1,0,1
+4,10044,GR00T,,No donor contact by 560,225,,337,,GR00T-only R4,1,0,1
+4,10046,Qwen,,No donor contact by 560,,387,,517,Qwen-only R4,0,1,-1
+4,10050,GR00T,,No donor contact by 560,172,,312,,GR00T-only R4,1,0,1
+4,10051,Qwen,,No donor contact by 560,,445,,,neither R4,0,0,0
+4,10053,Qwen,,No donor contact by 560,,442,,535,Qwen-only R4,0,1,-1
+4,10056,Qwen,,No donor contact by 560,,493,,,neither R4,0,0,0
+4,10057,Qwen,119,Donor contact by 400; no S10 by 560,,269,,,neither R4,0,0,0
+4,10058,GR00T,,No donor contact by 560,210,,353,,GR00T-only R4,1,0,1
+4,10064,GR00T,283,Donor contact by 400; no S10 by 560,206,,493,,GR00T-only R4,1,0,1
+4,10065,GR00T,,No donor contact by 560,164,,287,,GR00T-only R4,1,0,1
+4,10066,GR00T,427,First donor contact after 400; no S10 by 560,211,,297,,GR00T-only R4,1,0,1
+4,10067,Qwen,110,Donor contact by 400; no S10 by 560,,172,,,neither R4,0,0,0
+4,10069,GR00T,,No donor contact by 560,311,,425,,GR00T-only R4,1,0,1
+4,10071,GR00T,,No donor contact by 560,167,,299,,GR00T-only R4,1,0,1
+4,10075,GR00T,149,Donor contact by 400; no S10 by 560,210,,308,,GR00T-only R4,1,0,1
+4,10076,GR00T,271,Donor contact by 400; no S10 by 560,170,,361,,GR00T-only R4,1,0,1
+4,10077,Qwen,106,Donor contact by 400; no S10 by 560,,466,,,neither R4,0,0,0
+4,10078,GR00T,120,Donor contact by 400; no S10 by 560,242,,378,,GR00T-only R4,1,0,1
+4,10079,Qwen,106,Donor contact by 400; no S10 by 560,,162,,288,Qwen-only R4,0,1,-1
+4,10080,GR00T,284,Donor contact by 400; no S10 by 560,154,,284,,GR00T-only R4,1,0,1
+4,10082,Qwen,118,Donor contact by 400; no S10 by 560,,176,,,neither R4,0,0,0
+4,10084,Qwen,111,Donor contact by 400; no S10 by 560,,432,,536,Qwen-only R4,0,1,-1
+4,10085,Qwen,114,Donor contact by 400; no S10 by 560,,523,,,neither R4,0,0,0
+4,10087,GR00T,126,Donor contact by 400; no S10 by 560,244,,,,neither R4,0,0,0
+4,10092,GR00T,114,Donor contact by 400; no S10 by 560,172,,305,,GR00T-only R4,1,0,1
+4,10093,Qwen,116,Donor contact by 400; no S10 by 560,,285,,,neither R4,0,0,0
+4,10095,GR00T,405,First donor contact after 400; no S10 by 560,288,,433,,GR00T-only R4,1,0,1
+4,10098,Qwen,114,Donor contact by 400; no S10 by 560,,160,,,neither R4,0,0,0
+4,10099,Qwen,106,Donor contact by 400; no S10 by 560,,352,,,neither R4,0,0,0
+4,10102,Qwen,113,Donor contact by 400; no S10 by 560,,241,,,neither R4,0,0,0
+4,10104,GR00T,132,Donor contact by 400; no S10 by 560,196,,328,,GR00T-only R4,1,0,1
+4,10105,GR00T,118,Donor contact by 400; no S10 by 560,165,,294,,GR00T-only R4,1,0,1
+4,10106,Qwen,111,Donor contact by 400; no S10 by 560,,479,,,neither R4,0,0,0
+4,10108,GR00T,,No donor contact by 560,398,,519,,GR00T-only R4,1,0,1
+4,10110,Qwen,113,Donor contact by 400; no S10 by 560,,311,,449,Qwen-only R4,0,1,-1
+4,10112,Qwen,115,Donor contact by 400; no S10 by 560,,544,,,neither R4,0,0,0
+4,10116,GR00T,,No donor contact by 560,200,,283,,GR00T-only R4,1,0,1
+4,10117,Qwen,,No donor contact by 560,,358,,470,Qwen-only R4,0,1,-1
+4,10119,Qwen,113,Donor contact by 400; no S10 by 560,,397,,,neither R4,0,0,0
+4,10120,Qwen,109,Donor contact by 400; no S10 by 560,,198,,322,Qwen-only R4,0,1,-1
+4,10123,GR00T,126,Donor contact by 400; no S10 by 560,200,,317,,GR00T-only R4,1,0,1
+4,10124,GR00T,,No donor contact by 560,236,,332,,GR00T-only R4,1,0,1
+4,10126,Qwen,,No donor contact by 560,,185,,340,Qwen-only R4,0,1,-1
+4,10127,GR00T,125,Donor contact by 400; no S10 by 560,188,,308,,GR00T-only R4,1,0,1
+4,10129,Qwen,115,Donor contact by 400; no S10 by 560,,407,,558,Qwen-only R4,0,1,-1
+4,10133,GR00T,,No donor contact by 560,333,,432,,GR00T-only R4,1,0,1
+4,10135,GR00T,,No donor contact by 560,244,,391,,GR00T-only R4,1,0,1
+4,10137,Qwen,102,Donor contact by 400; no S10 by 560,,342,,492,Qwen-only R4,0,1,-1
+4,10139,Qwen,,No donor contact by 560,,357,,498,Qwen-only R4,0,1,-1
+4,10141,GR00T,240,Donor contact by 400; no S10 by 560,252,,392,,GR00T-only R4,1,0,1
+4,10142,GR00T,343,Donor contact by 400; no S10 by 560,172,,314,,GR00T-only R4,1,0,1
+4,10145,Qwen,109,Donor contact by 400; no S10 by 560,,225,,354,Qwen-only R4,0,1,-1
+4,10147,GR00T,122,Donor contact by 400; no S10 by 560,165,,305,,GR00T-only R4,1,0,1
+4,10150,Qwen,,No donor contact by 560,,261,,395,Qwen-only R4,0,1,-1
+4,10152,Qwen,101,Donor contact by 400; no S10 by 560,,204,,,neither R4,0,0,0
+4,10153,GR00T,284,Donor contact by 400; no S10 by 560,279,,377,,GR00T-only R4,1,0,1
+4,10154,Qwen,,No donor contact by 560,,249,,387,Qwen-only R4,0,1,-1
+4,10156,GR00T,,No donor contact by 560,234,,372,,GR00T-only R4,1,0,1
+4,10160,GR00T,314,Donor contact by 400; no S10 by 560,344,,440,,GR00T-only R4,1,0,1
+4,10163,GR00T,267,Donor contact by 400; no S10 by 560,215,,434,,GR00T-only R4,1,0,1
+4,10164,GR00T,,No donor contact by 560,373,,505,,GR00T-only R4,1,0,1
+4,10165,Qwen,,No donor contact by 560,,411,,539,Qwen-only R4,0,1,-1
+4,10169,GR00T,125,Donor contact by 400; no S10 by 560,206,,338,,GR00T-only R4,1,0,1
+4,10170,GR00T,274,Donor contact by 400; no S10 by 560,349,,449,,GR00T-only R4,1,0,1
+4,10173,Qwen,,No donor contact by 560,,445,,556,Qwen-only R4,0,1,-1
+4,10174,GR00T,138,Donor contact by 400; no S10 by 560,217,,370,,GR00T-only R4,1,0,1
+4,10182,GR00T,130,Donor contact by 400; no S10 by 560,183,,305,,GR00T-only R4,1,0,1
+4,10184,GR00T,121,Donor contact by 400; no S10 by 560,359,,490,,GR00T-only R4,1,0,1
+4,10185,GR00T,300,Donor contact by 400; no S10 by 560,298,,437,,GR00T-only R4,1,0,1
+4,10188,Qwen,122,Donor contact by 400; no S10 by 560,,214,,345,Qwen-only R4,0,1,-1
+4,10193,GR00T,124,Donor contact by 400; no S10 by 560,176,,285,,GR00T-only R4,1,0,1
+4,10197,GR00T,,No donor contact by 560,187,,,,neither R4,0,0,0
+5,10000,GR00T,,No donor contact by 560,168,,248,,GR00T-only R4,1,0,1
+5,10001,GR00T,,No donor contact by 560,220,,375,,GR00T-only R4,1,0,1
+5,10002,GR00T,,No donor contact by 560,182,,333,,GR00T-only R4,1,0,1
+5,10009,Qwen,125,Donor contact by 400; no S10 by 560,,350,,478,Qwen-only R4,0,1,-1
+5,10010,GR00T,,No donor contact by 560,466,,,,neither R4,0,0,0
+5,10012,Qwen,211,Donor contact by 400; no S10 by 560,,200,,345,Qwen-only R4,0,1,-1
+5,10013,Qwen,109,Donor contact by 400; no S10 by 560,,422,,,neither R4,0,0,0
+5,10018,GR00T,,No donor contact by 560,375,,510,,GR00T-only R4,1,0,1
+5,10024,GR00T,376,Donor contact by 400; no S10 by 560,164,,311,,GR00T-only R4,1,0,1
+5,10026,GR00T,123,Donor contact by 400; no S10 by 560,346,,451,,GR00T-only R4,1,0,1
+5,10030,Qwen,112,Donor contact by 400; no S10 by 560,,337,,414,Qwen-only R4,0,1,-1
+5,10034,GR00T,,No donor contact by 560,220,,321,,GR00T-only R4,1,0,1
+5,10038,Qwen,123,Donor contact by 400; no S10 by 560,,497,,,neither R4,0,0,0
+5,10041,GR00T,,No donor contact by 560,188,,297,,GR00T-only R4,1,0,1
+5,10043,Qwen,132,Donor contact by 400; no S10 by 560,,189,,328,Qwen-only R4,0,1,-1
+5,10045,Qwen,112,Donor contact by 400; no S10 by 560,,329,,450,Qwen-only R4,0,1,-1
+5,10049,GR00T,,No donor contact by 560,176,,288,,GR00T-only R4,1,0,1
+5,10050,GR00T,273,Donor contact by 400; no S10 by 560,203,,,,neither R4,0,0,0
+5,10051,GR00T,,No donor contact by 560,155,,293,,GR00T-only R4,1,0,1
+5,10058,Qwen,,No donor contact by 560,,273,,,neither R4,0,0,0
+5,10059,Qwen,123,Donor contact by 400; no S10 by 560,,222,,337,Qwen-only R4,0,1,-1
+5,10060,GR00T,,No donor contact by 560,169,,305,,GR00T-only R4,1,0,1
+5,10064,GR00T,344,Donor contact by 400; no S10 by 560,163,,309,,GR00T-only R4,1,0,1
+5,10065,GR00T,,No donor contact by 560,184,,290,,GR00T-only R4,1,0,1
+5,10066,GR00T,,No donor contact by 560,159,,259,,GR00T-only R4,1,0,1
+5,10068,Qwen,124,Donor contact by 400; no S10 by 560,,193,,320,Qwen-only R4,0,1,-1
+5,10069,GR00T,,No donor contact by 560,279,,424,,GR00T-only R4,1,0,1
+5,10071,GR00T,,No donor contact by 560,519,,,,neither R4,0,0,0
+5,10074,GR00T,,No donor contact by 560,202,,320,,GR00T-only R4,1,0,1
+5,10076,GR00T,330,Donor contact by 400; no S10 by 560,154,,283,,GR00T-only R4,1,0,1
+5,10077,GR00T,115,Donor contact by 400; no S10 by 560,307,,,,neither R4,0,0,0
+5,10084,Qwen,107,Donor contact by 400; no S10 by 560,,267,,371,Qwen-only R4,0,1,-1
+5,10085,Qwen,128,Donor contact by 400; no S10 by 560,,323,,473,Qwen-only R4,0,1,-1
+5,10089,Qwen,116,Donor contact by 400; no S10 by 560,,386,,510,Qwen-only R4,0,1,-1
+5,10093,GR00T,,No donor contact by 560,303,,413,,GR00T-only R4,1,0,1
+5,10094,GR00T,,No donor contact by 560,193,,289,,GR00T-only R4,1,0,1
+5,10096,Qwen,116,Donor contact by 400; no S10 by 560,,248,,388,Qwen-only R4,0,1,-1
+5,10099,GR00T,101,Donor contact by 400; no S10 by 560,345,,,,neither R4,0,0,0
+5,10101,GR00T,261,Donor contact by 400; no S10 by 560,173,,277,,GR00T-only R4,1,0,1
+5,10105,Qwen,125,Donor contact by 400; no S10 by 560,,216,,345,Qwen-only R4,0,1,-1
+5,10106,GR00T,,No donor contact by 560,247,,379,,GR00T-only R4,1,0,1
+5,10107,GR00T,545,First donor contact after 400; no S10 by 560,160,,285,,GR00T-only R4,1,0,1
+5,10111,Qwen,124,Donor contact by 400; no S10 by 560,,192,,339,Qwen-only R4,0,1,-1
+5,10113,GR00T,,No donor contact by 560,172,,270,,GR00T-only R4,1,0,1
+5,10114,GR00T,,No donor contact by 560,163,,297,,GR00T-only R4,1,0,1
+5,10116,Qwen,110,Donor contact by 400; no S10 by 560,,365,,487,Qwen-only R4,0,1,-1
+5,10118,Qwen,,No donor contact by 560,,321,,451,Qwen-only R4,0,1,-1
+5,10119,Qwen,135,Donor contact by 400; no S10 by 560,,186,,335,Qwen-only R4,0,1,-1
+5,10124,GR00T,,No donor contact by 560,247,,376,,GR00T-only R4,1,0,1
+5,10126,Qwen,131,Donor contact by 400; no S10 by 560,,214,,333,Qwen-only R4,0,1,-1
+5,10132,Qwen,127,Donor contact by 400; no S10 by 560,,323,,,neither R4,0,0,0
+5,10133,GR00T,,No donor contact by 560,160,,243,,GR00T-only R4,1,0,1
+5,10134,GR00T,,No donor contact by 560,157,,265,,GR00T-only R4,1,0,1
+5,10136,GR00T,,No donor contact by 560,188,,334,,GR00T-only R4,1,0,1
+5,10137,GR00T,,No donor contact by 560,316,,,,neither R4,0,0,0
+5,10139,GR00T,,No donor contact by 560,200,,332,,GR00T-only R4,1,0,1
+5,10142,GR00T,275,Donor contact by 400; no S10 by 560,145,,286,,GR00T-only R4,1,0,1
+5,10144,GR00T,,No donor contact by 560,208,,367,,GR00T-only R4,1,0,1
+5,10148,GR00T,,No donor contact by 560,201,,320,,GR00T-only R4,1,0,1
+5,10149,GR00T,266,Donor contact by 400; no S10 by 560,161,,238,,GR00T-only R4,1,0,1
+5,10152,Qwen,105,Donor contact by 400; no S10 by 560,,172,,304,Qwen-only R4,0,1,-1
+5,10153,GR00T,,No donor contact by 560,178,,315,,GR00T-only R4,1,0,1
+5,10159,GR00T,,No donor contact by 560,223,,368,,GR00T-only R4,1,0,1
+5,10160,GR00T,,No donor contact by 560,145,,243,,GR00T-only R4,1,0,1
+5,10163,GR00T,,No donor contact by 560,330,,480,,GR00T-only R4,1,0,1
+5,10164,GR00T,,No donor contact by 560,297,,428,,GR00T-only R4,1,0,1
+5,10165,GR00T,,No donor contact by 560,177,,325,,GR00T-only R4,1,0,1
+5,10168,Qwen,114,Donor contact by 400; no S10 by 560,,346,,,neither R4,0,0,0
+5,10170,GR00T,,No donor contact by 560,319,,434,,GR00T-only R4,1,0,1
+5,10172,GR00T,,No donor contact by 560,203,,327,,GR00T-only R4,1,0,1
+5,10174,GR00T,136,Donor contact by 400; no S10 by 560,269,,361,,GR00T-only R4,1,0,1
+5,10180,GR00T,,No donor contact by 560,163,,261,,GR00T-only R4,1,0,1
+5,10186,GR00T,,No donor contact by 560,277,,,,neither R4,0,0,0
+5,10192,GR00T,161,Donor contact by 400; no S10 by 560,376,,,,neither R4,0,0,0
+5,10196,GR00T,522,First donor contact after 400; no S10 by 560,179,,304,,GR00T-only R4,1,0,1
+5,10199,GR00T,,No donor contact by 560,207,,288,,GR00T-only R4,1,0,1

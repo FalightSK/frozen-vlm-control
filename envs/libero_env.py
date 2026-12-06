@@ -241,7 +241,7 @@ def make_env(bddl_path: str, cfg):
 
 def run_episode(env, agent, cfg, instruction: str, seed: int,
                 record: bool = False, init_state: np.ndarray | None = None,
-                trace_callback=None, success_predicate=None) -> dict:
+                trace_callback=None, success_predicate=None, frame_callback=None) -> dict:
     """One episode. Returns the outcome plus enough detail to diagnose failures.
 
     Success is the environment's own `done`, which LIBERO sets from the bddl
@@ -279,6 +279,9 @@ def run_episode(env, agent, cfg, instruction: str, seed: int,
     libero_init_state_sha256 = (_array_sha256(init_state)
                                 if init_state is not None else None)
 
+    if frame_callback is not None:
+        frame_callback(0, env, obs, None, False)
+
     frames: list[np.ndarray] = []
     success, environment_success, steps = False, False, 0
     gripper_changes, max_disp = 0, 0.0
@@ -290,6 +293,8 @@ def run_episode(env, agent, cfg, instruction: str, seed: int,
         obs, _reward, done, _info = env.step(action)
         if trace_callback is not None:
             trace_callback(steps, env, action, done)
+        if frame_callback is not None:
+            frame_callback(steps, env, obs, action, done)
 
         # cheap failure-mode signal: did the gripper ever actuate, and did the
         # arm move at all? "did nothing" and "did the wrong thing" are different

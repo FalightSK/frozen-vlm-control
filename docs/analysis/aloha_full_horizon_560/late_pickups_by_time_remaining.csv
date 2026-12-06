@@ -1,0 +1,9 @@
+model,actions_remaining,late_pickups,handover_successes
+GR00T,0–39,0,0
+GR00T,40–79,4,0
+GR00T,80–119,4,0
+GR00T,120–159,3,2
+Qwen,0–39,12,0
+Qwen,40–79,14,0
+Qwen,80–119,18,4
+Qwen,120–159,22,17

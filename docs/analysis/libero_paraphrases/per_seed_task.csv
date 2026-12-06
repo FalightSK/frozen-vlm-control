@@ -1,0 +1,61 @@
+model,seed,task,task_name,n_pairs,canonical_success_n,near_success_n,near_minus_canonical_n,both_success,canonical_only,near_only,both_fail,canonical_replay_agree_n,canonical_replay_mismatch_n
+GR00T,3,0,open the middle drawer of the cabinet,2,2,2,0,2,0,0,0,2,0
+GR00T,3,1,put the bowl on the stove,2,2,2,0,2,0,0,0,2,0
+GR00T,3,2,put the wine bottle on top of the cabinet,2,2,2,0,2,0,0,0,2,0
+GR00T,3,3,open the top drawer and put the bowl inside,2,2,2,0,2,0,0,0,2,0
+GR00T,3,4,put the bowl on top of the cabinet,2,2,2,0,2,0,0,0,2,0
+GR00T,3,5,push the plate to the front of the stove,2,2,2,0,2,0,0,0,2,0
+GR00T,3,6,put the cream cheese in the bowl,2,2,1,-1,1,1,0,0,2,0
+GR00T,3,7,turn on the stove,2,2,2,0,2,0,0,0,2,0
+GR00T,3,8,put the bowl on the plate,2,2,2,0,2,0,0,0,2,0
+GR00T,3,9,put the wine bottle on the rack,2,2,2,0,2,0,0,0,2,0
+GR00T,4,0,open the middle drawer of the cabinet,2,2,2,0,2,0,0,0,2,0
+GR00T,4,1,put the bowl on the stove,2,2,2,0,2,0,0,0,2,0
+GR00T,4,2,put the wine bottle on top of the cabinet,2,2,2,0,2,0,0,0,2,0
+GR00T,4,3,open the top drawer and put the bowl inside,2,2,2,0,2,0,0,0,2,0
+GR00T,4,4,put the bowl on top of the cabinet,2,2,2,0,2,0,0,0,2,0
+GR00T,4,5,push the plate to the front of the stove,2,1,2,1,1,0,1,0,2,0
+GR00T,4,6,put the cream cheese in the bowl,2,2,2,0,2,0,0,0,2,0
+GR00T,4,7,turn on the stove,2,2,0,-2,0,2,0,0,2,0
+GR00T,4,8,put the bowl on the plate,2,2,2,0,2,0,0,0,2,0
+GR00T,4,9,put the wine bottle on the rack,2,2,2,0,2,0,0,0,2,0
+GR00T,5,0,open the middle drawer of the cabinet,2,2,2,0,2,0,0,0,2,0
+GR00T,5,1,put the bowl on the stove,2,2,2,0,2,0,0,0,2,0
+GR00T,5,2,put the wine bottle on top of the cabinet,2,2,2,0,2,0,0,0,2,0
+GR00T,5,3,open the top drawer and put the bowl inside,2,2,2,0,2,0,0,0,2,0
+GR00T,5,4,put the bowl on top of the cabinet,2,2,2,0,2,0,0,0,2,0
+GR00T,5,5,push the plate to the front of the stove,2,2,2,0,2,0,0,0,2,0
+GR00T,5,6,put the cream cheese in the bowl,2,2,1,-1,1,1,0,0,2,0
+GR00T,5,7,turn on the stove,2,2,2,0,2,0,0,0,2,0
+GR00T,5,8,put the bowl on the plate,2,2,2,0,2,0,0,0,2,0
+GR00T,5,9,put the wine bottle on the rack,2,1,1,0,1,0,0,1,2,0
+Qwen,3,0,open the middle drawer of the cabinet,2,2,2,0,2,0,0,0,2,0
+Qwen,3,1,put the bowl on the stove,2,2,2,0,2,0,0,0,2,0
+Qwen,3,2,put the wine bottle on top of the cabinet,2,2,2,0,2,0,0,0,2,0
+Qwen,3,3,open the top drawer and put the bowl inside,2,2,2,0,2,0,0,0,2,0
+Qwen,3,4,put the bowl on top of the cabinet,2,2,2,0,2,0,0,0,2,0
+Qwen,3,5,push the plate to the front of the stove,2,2,2,0,2,0,0,0,2,0
+Qwen,3,6,put the cream cheese in the bowl,2,1,0,-1,0,1,0,1,2,0
+Qwen,3,7,turn on the stove,2,2,1,-1,1,1,0,0,2,0
+Qwen,3,8,put the bowl on the plate,2,1,2,1,1,0,1,0,2,0
+Qwen,3,9,put the wine bottle on the rack,2,2,2,0,2,0,0,0,2,0
+Qwen,4,0,open the middle drawer of the cabinet,2,2,2,0,2,0,0,0,2,0
+Qwen,4,1,put the bowl on the stove,2,2,2,0,2,0,0,0,2,0
+Qwen,4,2,put the wine bottle on top of the cabinet,2,2,2,0,2,0,0,0,2,0
+Qwen,4,3,open the top drawer and put the bowl inside,2,2,2,0,2,0,0,0,2,0
+Qwen,4,4,put the bowl on top of the cabinet,2,2,2,0,2,0,0,0,2,0
+Qwen,4,5,push the plate to the front of the stove,2,2,2,0,2,0,0,0,2,0
+Qwen,4,6,put the cream cheese in the bowl,2,2,2,0,2,0,0,0,2,0
+Qwen,4,7,turn on the stove,2,2,1,-1,1,1,0,0,2,0
+Qwen,4,8,put the bowl on the plate,2,2,2,0,2,0,0,0,2,0
+Qwen,4,9,put the wine bottle on the rack,2,2,2,0,2,0,0,0,2,0
+Qwen,5,0,open the middle drawer of the cabinet,2,2,2,0,2,0,0,0,2,0
+Qwen,5,1,put the bowl on the stove,2,2,2,0,2,0,0,0,2,0
+Qwen,5,2,put the wine bottle on top of the cabinet,2,2,2,0,2,0,0,0,2,0
+Qwen,5,3,open the top drawer and put the bowl inside,2,2,2,0,2,0,0,0,2,0
+Qwen,5,4,put the bowl on top of the cabinet,2,2,2,0,2,0,0,0,2,0
+Qwen,5,5,push the plate to the front of the stove,2,2,2,0,2,0,0,0,2,0
+Qwen,5,6,put the cream cheese in the bowl,2,2,1,-1,1,1,0,0,2,0
+Qwen,5,7,turn on the stove,2,2,2,0,2,0,0,0,2,0
+Qwen,5,8,put the bowl on the plate,2,2,1,-1,1,1,0,0,2,0
+Qwen,5,9,put the wine bottle on the rack,2,1,1,0,1,0,0,1,2,0

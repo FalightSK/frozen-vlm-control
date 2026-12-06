@@ -1,0 +1,121 @@
+model,seed,task,start,canonical,near,strong,canonical_prompt,near_prompt,strong_prompt
+GR00T,3,0,14,True,True,False,open the middle drawer of the cabinet,pull open the middle drawer of the cabinet,Pull the cabinet's middle drawer open.
+GR00T,3,0,34,True,True,False,open the middle drawer of the cabinet,pull open the middle drawer of the cabinet,Pull the cabinet's middle drawer open.
+GR00T,3,1,14,True,True,False,put the bowl on the stove,place the bowl on the stove,Move the bowl so it ends up on the stove.
+GR00T,3,1,34,True,True,False,put the bowl on the stove,place the bowl on the stove,Move the bowl so it ends up on the stove.
+GR00T,3,2,14,True,True,True,put the wine bottle on top of the cabinet,place the wine bottle on top of the cabinet,Place the wine bottle on the cabinet top.
+GR00T,3,2,34,True,True,False,put the wine bottle on top of the cabinet,place the wine bottle on top of the cabinet,Place the wine bottle on the cabinet top.
+GR00T,3,3,14,True,True,True,open the top drawer and put the bowl inside,open the top drawer and place the bowl inside,"First open the top drawer, then place the bowl inside it."
+GR00T,3,3,34,True,True,True,open the top drawer and put the bowl inside,open the top drawer and place the bowl inside,"First open the top drawer, then place the bowl inside it."
+GR00T,3,4,14,True,True,True,put the bowl on top of the cabinet,place the bowl on top of the cabinet,Position the bowl on the cabinet's upper surface.
+GR00T,3,4,34,True,True,True,put the bowl on top of the cabinet,place the bowl on top of the cabinet,Position the bowl on the cabinet's upper surface.
+GR00T,3,5,14,True,True,True,push the plate to the front of the stove,slide the plate to the stove's front,Move the plate to the stove's front by pushing it.
+GR00T,3,5,34,True,True,True,push the plate to the front of the stove,slide the plate to the stove's front,Move the plate to the stove's front by pushing it.
+GR00T,3,6,14,True,True,False,put the cream cheese in the bowl,place the cream cheese in the bowl,The cream cheese belongs in the bowl. Place it inside.
+GR00T,3,6,34,True,False,False,put the cream cheese in the bowl,place the cream cheese in the bowl,The cream cheese belongs in the bowl. Place it inside.
+GR00T,3,7,14,True,True,True,turn on the stove,switch on the stove,Switch the stove on.
+GR00T,3,7,34,True,True,False,turn on the stove,switch on the stove,Switch the stove on.
+GR00T,3,8,14,True,True,True,put the bowl on the plate,place the bowl on the plate,Move the bowl so that it rests on the plate.
+GR00T,3,8,34,True,True,False,put the bowl on the plate,place the bowl on the plate,Move the bowl so that it rests on the plate.
+GR00T,3,9,14,True,True,True,put the wine bottle on the rack,place the wine bottle on the rack,Rest the wine bottle on the rack.
+GR00T,3,9,34,True,True,True,put the wine bottle on the rack,place the wine bottle on the rack,Rest the wine bottle on the rack.
+GR00T,4,0,14,True,True,False,open the middle drawer of the cabinet,pull open the middle drawer of the cabinet,Pull the cabinet's middle drawer open.
+GR00T,4,0,34,True,True,False,open the middle drawer of the cabinet,pull open the middle drawer of the cabinet,Pull the cabinet's middle drawer open.
+GR00T,4,1,14,True,True,True,put the bowl on the stove,place the bowl on the stove,Move the bowl so it ends up on the stove.
+GR00T,4,1,34,True,True,False,put the bowl on the stove,place the bowl on the stove,Move the bowl so it ends up on the stove.
+GR00T,4,2,14,True,True,True,put the wine bottle on top of the cabinet,place the wine bottle on top of the cabinet,Place the wine bottle on the cabinet top.
+GR00T,4,2,34,True,True,False,put the wine bottle on top of the cabinet,place the wine bottle on top of the cabinet,Place the wine bottle on the cabinet top.
+GR00T,4,3,14,True,True,True,open the top drawer and put the bowl inside,open the top drawer and place the bowl inside,"First open the top drawer, then place the bowl inside it."
+GR00T,4,3,34,True,True,False,open the top drawer and put the bowl inside,open the top drawer and place the bowl inside,"First open the top drawer, then place the bowl inside it."
+GR00T,4,4,14,True,True,True,put the bowl on top of the cabinet,place the bowl on top of the cabinet,Position the bowl on the cabinet's upper surface.
+GR00T,4,4,34,True,True,True,put the bowl on top of the cabinet,place the bowl on top of the cabinet,Position the bowl on the cabinet's upper surface.
+GR00T,4,5,14,False,True,True,push the plate to the front of the stove,slide the plate to the stove's front,Move the plate to the stove's front by pushing it.
+GR00T,4,5,34,True,True,False,push the plate to the front of the stove,slide the plate to the stove's front,Move the plate to the stove's front by pushing it.
+GR00T,4,6,14,True,True,False,put the cream cheese in the bowl,place the cream cheese in the bowl,The cream cheese belongs in the bowl. Place it inside.
+GR00T,4,6,34,True,True,False,put the cream cheese in the bowl,place the cream cheese in the bowl,The cream cheese belongs in the bowl. Place it inside.
+GR00T,4,7,14,True,False,False,turn on the stove,switch on the stove,Switch the stove on.
+GR00T,4,7,34,True,False,False,turn on the stove,switch on the stove,Switch the stove on.
+GR00T,4,8,14,True,True,False,put the bowl on the plate,place the bowl on the plate,Move the bowl so that it rests on the plate.
+GR00T,4,8,34,True,True,False,put the bowl on the plate,place the bowl on the plate,Move the bowl so that it rests on the plate.
+GR00T,4,9,14,True,True,True,put the wine bottle on the rack,place the wine bottle on the rack,Rest the wine bottle on the rack.
+GR00T,4,9,34,True,True,True,put the wine bottle on the rack,place the wine bottle on the rack,Rest the wine bottle on the rack.
+GR00T,5,0,14,True,True,False,open the middle drawer of the cabinet,pull open the middle drawer of the cabinet,Pull the cabinet's middle drawer open.
+GR00T,5,0,34,True,True,False,open the middle drawer of the cabinet,pull open the middle drawer of the cabinet,Pull the cabinet's middle drawer open.
+GR00T,5,1,14,True,True,False,put the bowl on the stove,place the bowl on the stove,Move the bowl so it ends up on the stove.
+GR00T,5,1,34,True,True,False,put the bowl on the stove,place the bowl on the stove,Move the bowl so it ends up on the stove.
+GR00T,5,2,14,True,True,True,put the wine bottle on top of the cabinet,place the wine bottle on top of the cabinet,Place the wine bottle on the cabinet top.
+GR00T,5,2,34,True,True,False,put the wine bottle on top of the cabinet,place the wine bottle on top of the cabinet,Place the wine bottle on the cabinet top.
+GR00T,5,3,14,True,True,False,open the top drawer and put the bowl inside,open the top drawer and place the bowl inside,"First open the top drawer, then place the bowl inside it."
+GR00T,5,3,34,True,True,False,open the top drawer and put the bowl inside,open the top drawer and place the bowl inside,"First open the top drawer, then place the bowl inside it."
+GR00T,5,4,14,True,True,True,put the bowl on top of the cabinet,place the bowl on top of the cabinet,Position the bowl on the cabinet's upper surface.
+GR00T,5,4,34,True,True,True,put the bowl on top of the cabinet,place the bowl on top of the cabinet,Position the bowl on the cabinet's upper surface.
+GR00T,5,5,14,True,True,True,push the plate to the front of the stove,slide the plate to the stove's front,Move the plate to the stove's front by pushing it.
+GR00T,5,5,34,True,True,True,push the plate to the front of the stove,slide the plate to the stove's front,Move the plate to the stove's front by pushing it.
+GR00T,5,6,14,True,True,False,put the cream cheese in the bowl,place the cream cheese in the bowl,The cream cheese belongs in the bowl. Place it inside.
+GR00T,5,6,34,True,False,True,put the cream cheese in the bowl,place the cream cheese in the bowl,The cream cheese belongs in the bowl. Place it inside.
+GR00T,5,7,14,True,True,False,turn on the stove,switch on the stove,Switch the stove on.
+GR00T,5,7,34,True,True,False,turn on the stove,switch on the stove,Switch the stove on.
+GR00T,5,8,14,True,True,False,put the bowl on the plate,place the bowl on the plate,Move the bowl so that it rests on the plate.
+GR00T,5,8,34,True,True,False,put the bowl on the plate,place the bowl on the plate,Move the bowl so that it rests on the plate.
+GR00T,5,9,14,False,False,False,put the wine bottle on the rack,place the wine bottle on the rack,Rest the wine bottle on the rack.
+GR00T,5,9,34,True,True,True,put the wine bottle on the rack,place the wine bottle on the rack,Rest the wine bottle on the rack.
+Qwen,3,0,14,True,True,False,open the middle drawer of the cabinet,pull open the middle drawer of the cabinet,Pull the cabinet's middle drawer open.
+Qwen,3,0,34,True,True,False,open the middle drawer of the cabinet,pull open the middle drawer of the cabinet,Pull the cabinet's middle drawer open.
+Qwen,3,1,14,True,True,False,put the bowl on the stove,place the bowl on the stove,Move the bowl so it ends up on the stove.
+Qwen,3,1,34,True,True,False,put the bowl on the stove,place the bowl on the stove,Move the bowl so it ends up on the stove.
+Qwen,3,2,14,True,True,False,put the wine bottle on top of the cabinet,place the wine bottle on top of the cabinet,Place the wine bottle on the cabinet top.
+Qwen,3,2,34,True,True,False,put the wine bottle on top of the cabinet,place the wine bottle on top of the cabinet,Place the wine bottle on the cabinet top.
+Qwen,3,3,14,True,True,True,open the top drawer and put the bowl inside,open the top drawer and place the bowl inside,"First open the top drawer, then place the bowl inside it."
+Qwen,3,3,34,True,True,False,open the top drawer and put the bowl inside,open the top drawer and place the bowl inside,"First open the top drawer, then place the bowl inside it."
+Qwen,3,4,14,True,True,True,put the bowl on top of the cabinet,place the bowl on top of the cabinet,Position the bowl on the cabinet's upper surface.
+Qwen,3,4,34,True,True,True,put the bowl on top of the cabinet,place the bowl on top of the cabinet,Position the bowl on the cabinet's upper surface.
+Qwen,3,5,14,True,True,True,push the plate to the front of the stove,slide the plate to the stove's front,Move the plate to the stove's front by pushing it.
+Qwen,3,5,34,True,True,False,push the plate to the front of the stove,slide the plate to the stove's front,Move the plate to the stove's front by pushing it.
+Qwen,3,6,14,True,False,True,put the cream cheese in the bowl,place the cream cheese in the bowl,The cream cheese belongs in the bowl. Place it inside.
+Qwen,3,6,34,False,False,False,put the cream cheese in the bowl,place the cream cheese in the bowl,The cream cheese belongs in the bowl. Place it inside.
+Qwen,3,7,14,True,False,False,turn on the stove,switch on the stove,Switch the stove on.
+Qwen,3,7,34,True,True,True,turn on the stove,switch on the stove,Switch the stove on.
+Qwen,3,8,14,False,True,False,put the bowl on the plate,place the bowl on the plate,Move the bowl so that it rests on the plate.
+Qwen,3,8,34,True,True,False,put the bowl on the plate,place the bowl on the plate,Move the bowl so that it rests on the plate.
+Qwen,3,9,14,True,True,True,put the wine bottle on the rack,place the wine bottle on the rack,Rest the wine bottle on the rack.
+Qwen,3,9,34,True,True,True,put the wine bottle on the rack,place the wine bottle on the rack,Rest the wine bottle on the rack.
+Qwen,4,0,14,True,True,False,open the middle drawer of the cabinet,pull open the middle drawer of the cabinet,Pull the cabinet's middle drawer open.
+Qwen,4,0,34,True,True,False,open the middle drawer of the cabinet,pull open the middle drawer of the cabinet,Pull the cabinet's middle drawer open.
+Qwen,4,1,14,True,True,False,put the bowl on the stove,place the bowl on the stove,Move the bowl so it ends up on the stove.
+Qwen,4,1,34,True,True,False,put the bowl on the stove,place the bowl on the stove,Move the bowl so it ends up on the stove.
+Qwen,4,2,14,True,True,False,put the wine bottle on top of the cabinet,place the wine bottle on top of the cabinet,Place the wine bottle on the cabinet top.
+Qwen,4,2,34,True,True,False,put the wine bottle on top of the cabinet,place the wine bottle on top of the cabinet,Place the wine bottle on the cabinet top.
+Qwen,4,3,14,True,True,True,open the top drawer and put the bowl inside,open the top drawer and place the bowl inside,"First open the top drawer, then place the bowl inside it."
+Qwen,4,3,34,True,True,True,open the top drawer and put the bowl inside,open the top drawer and place the bowl inside,"First open the top drawer, then place the bowl inside it."
+Qwen,4,4,14,True,True,True,put the bowl on top of the cabinet,place the bowl on top of the cabinet,Position the bowl on the cabinet's upper surface.
+Qwen,4,4,34,True,True,True,put the bowl on top of the cabinet,place the bowl on top of the cabinet,Position the bowl on the cabinet's upper surface.
+Qwen,4,5,14,True,True,True,push the plate to the front of the stove,slide the plate to the stove's front,Move the plate to the stove's front by pushing it.
+Qwen,4,5,34,True,True,True,push the plate to the front of the stove,slide the plate to the stove's front,Move the plate to the stove's front by pushing it.
+Qwen,4,6,14,True,True,True,put the cream cheese in the bowl,place the cream cheese in the bowl,The cream cheese belongs in the bowl. Place it inside.
+Qwen,4,6,34,True,True,False,put the cream cheese in the bowl,place the cream cheese in the bowl,The cream cheese belongs in the bowl. Place it inside.
+Qwen,4,7,14,True,True,False,turn on the stove,switch on the stove,Switch the stove on.
+Qwen,4,7,34,True,False,False,turn on the stove,switch on the stove,Switch the stove on.
+Qwen,4,8,14,True,True,False,put the bowl on the plate,place the bowl on the plate,Move the bowl so that it rests on the plate.
+Qwen,4,8,34,True,True,False,put the bowl on the plate,place the bowl on the plate,Move the bowl so that it rests on the plate.
+Qwen,4,9,14,True,True,False,put the wine bottle on the rack,place the wine bottle on the rack,Rest the wine bottle on the rack.
+Qwen,4,9,34,True,True,True,put the wine bottle on the rack,place the wine bottle on the rack,Rest the wine bottle on the rack.
+Qwen,5,0,14,True,True,False,open the middle drawer of the cabinet,pull open the middle drawer of the cabinet,Pull the cabinet's middle drawer open.
+Qwen,5,0,34,True,True,False,open the middle drawer of the cabinet,pull open the middle drawer of the cabinet,Pull the cabinet's middle drawer open.
+Qwen,5,1,14,True,True,False,put the bowl on the stove,place the bowl on the stove,Move the bowl so it ends up on the stove.
+Qwen,5,1,34,True,True,False,put the bowl on the stove,place the bowl on the stove,Move the bowl so it ends up on the stove.
+Qwen,5,2,14,True,True,False,put the wine bottle on top of the cabinet,place the wine bottle on top of the cabinet,Place the wine bottle on the cabinet top.
+Qwen,5,2,34,True,True,False,put the wine bottle on top of the cabinet,place the wine bottle on top of the cabinet,Place the wine bottle on the cabinet top.
+Qwen,5,3,14,True,True,True,open the top drawer and put the bowl inside,open the top drawer and place the bowl inside,"First open the top drawer, then place the bowl inside it."
+Qwen,5,3,34,True,True,False,open the top drawer and put the bowl inside,open the top drawer and place the bowl inside,"First open the top drawer, then place the bowl inside it."
+Qwen,5,4,14,True,True,True,put the bowl on top of the cabinet,place the bowl on top of the cabinet,Position the bowl on the cabinet's upper surface.
+Qwen,5,4,34,True,True,True,put the bowl on top of the cabinet,place the bowl on top of the cabinet,Position the bowl on the cabinet's upper surface.
+Qwen,5,5,14,True,True,True,push the plate to the front of the stove,slide the plate to the stove's front,Move the plate to the stove's front by pushing it.
+Qwen,5,5,34,True,True,True,push the plate to the front of the stove,slide the plate to the stove's front,Move the plate to the stove's front by pushing it.
+Qwen,5,6,14,True,True,False,put the cream cheese in the bowl,place the cream cheese in the bowl,The cream cheese belongs in the bowl. Place it inside.
+Qwen,5,6,34,True,False,False,put the cream cheese in the bowl,place the cream cheese in the bowl,The cream cheese belongs in the bowl. Place it inside.
+Qwen,5,7,14,True,True,True,turn on the stove,switch on the stove,Switch the stove on.
+Qwen,5,7,34,True,True,True,turn on the stove,switch on the stove,Switch the stove on.
+Qwen,5,8,14,True,False,False,put the bowl on the plate,place the bowl on the plate,Move the bowl so that it rests on the plate.
+Qwen,5,8,34,True,True,False,put the bowl on the plate,place the bowl on the plate,Move the bowl so that it rests on the plate.
+Qwen,5,9,14,False,False,False,put the wine bottle on the rack,place the wine bottle on the rack,Rest the wine bottle on the rack.
+Qwen,5,9,34,True,True,True,put the wine bottle on the rack,place the wine bottle on the rack,Rest the wine bottle on the rack.

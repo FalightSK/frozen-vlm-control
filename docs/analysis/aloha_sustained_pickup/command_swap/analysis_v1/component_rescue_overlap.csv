@@ -1,0 +1,9 @@
+local_native_winner_group,rescue_pattern,case_n,group_case_n
+GR00T only,arm_only,2,20
+GR00T only,gripper_only,6,20
+GR00T only,both_components,8,20
+GR00T only,neither_component_full_swap_rescues,4,20
+Qwen only,arm_only,2,9
+Qwen only,gripper_only,3,9
+Qwen only,both_components,4,9
+Qwen only,neither_component_full_swap_rescues,0,9

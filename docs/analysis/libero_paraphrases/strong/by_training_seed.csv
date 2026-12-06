@@ -1,0 +1,7 @@
+seed,model,n_pairs,canonical_successes,canonical_rate,near_successes,near_rate,strong_successes,strong_rate,near_gains,near_losses,near_net_change,strong_gains,strong_losses,strong_net_change
+3,GR00T,20,20,1.0,19,0.95,11,0.55,0,1,-1,0,9,-9
+3,Qwen,20,18,0.9,17,0.85,8,0.4,1,2,-1,0,10,-10
+4,GR00T,20,19,0.95,18,0.9,8,0.4,1,2,-1,1,12,-11
+4,Qwen,20,20,1.0,19,0.95,8,0.4,0,1,-1,0,12,-12
+5,GR00T,20,19,0.95,18,0.9,7,0.35,0,1,-1,0,12,-12
+5,Qwen,20,19,0.95,17,0.85,8,0.4,0,2,-2,0,11,-11

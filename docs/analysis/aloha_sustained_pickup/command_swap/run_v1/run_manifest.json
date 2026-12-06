@@ -1,0 +1,101 @@
+{
+  "schema": "aloha_component_command_swap_run_v1",
+  "status": "complete",
+  "runner_sha256": "66f9c78729634e756c1eb9f5a36be0420df7623b7bb4ad7137c84e6ba101f011",
+  "input_lock_sha256": "ffc93b9122e54a59d56cc1d5f82467006aaa4b991422ab6ff840273de5e4c80e",
+  "source_selection_sha256": "f5ea1449d279a0e2c605995ab31c1e6b1828f17f97301514a4f3cdf75341ec3f",
+  "seed_reset_case_count": 29,
+  "unique_physical_reset_hash_count": 27,
+  "branch_count": 232,
+  "per_action_row_count": 5568,
+  "branch_factor_counts": {
+    "native": 58,
+    "full_8_action_swap": 58,
+    "arm_only": 58,
+    "gripper_only": 58
+  },
+  "cached_policy_predictions_reused": true,
+  "policy_inference_performed": false,
+  "training_performed": false,
+  "new_benchmark_rollout": false,
+  "simulator_branches_are_archived_action_replays": true,
+  "native_full_control_branch_count": 116,
+  "native_full_control_parity_pass_count": 116,
+  "native_full_control_per_step_state_parity_count": 2784,
+  "native_full_control_per_step_event_reward_lift_parity_count": 116,
+  "summary_outputs": {
+    "branch_summary.csv": {
+      "sha256": "97025585a5f18dbc1aae27c6a22647e11453e8fdf3e6e83d84526d4a8f7ba9bb",
+      "size_bytes": 195237
+    },
+    "per_action.csv": {
+      "sha256": "262997004d111c0d6951bc14aa952d29a11a35749696c1631f0e1935c742082c",
+      "size_bytes": 4718816
+    },
+    "control_parity.csv": {
+      "sha256": "41ccab079a1637c946c1ca940f7e46913de5d3f34e4658241280b1efa6b4596a",
+      "size_bytes": 40075
+    },
+    "factor_effect_summary.csv": {
+      "sha256": "c2e630bb8db3b8c6ad64c40564481d4a3bbf31a92947cda9d5baa36c63a748fa",
+      "size_bytes": 440
+    },
+    "README.md": {
+      "sha256": "0970fbd1b19e6b69682dbb20dc9e7bf284045468928f2039307c01000505b2db",
+      "size_bytes": 3745
+    }
+  },
+  "runtime": {
+    "python": "3.12.13",
+    "numpy": "2.2.3",
+    "gymnasium": "1.2.3",
+    "mujoco": "3.8.1"
+  },
+  "factor_effect_summary": [
+    {
+      "branch_factor": "full_8_action_swap",
+      "native_disagreement_cases": 29,
+      "seed_reset_case_count": 29,
+      "unique_physical_reset_hash_count": 27,
+      "local_loser_rescued_n": 29,
+      "local_winner_lost_n": 29,
+      "reciprocal_transfer_n": 29,
+      "local_gr00t_only_cases": 20,
+      "local_gr00t_only_rescues": 20,
+      "local_gr00t_only_losses": 20,
+      "local_qwen_only_cases": 9,
+      "local_qwen_only_rescues": 9,
+      "local_qwen_only_losses": 9
+    },
+    {
+      "branch_factor": "arm_only",
+      "native_disagreement_cases": 29,
+      "seed_reset_case_count": 29,
+      "unique_physical_reset_hash_count": 27,
+      "local_loser_rescued_n": 16,
+      "local_winner_lost_n": 8,
+      "reciprocal_transfer_n": 4,
+      "local_gr00t_only_cases": 20,
+      "local_gr00t_only_rescues": 10,
+      "local_gr00t_only_losses": 6,
+      "local_qwen_only_cases": 9,
+      "local_qwen_only_rescues": 6,
+      "local_qwen_only_losses": 2
+    },
+    {
+      "branch_factor": "gripper_only",
+      "native_disagreement_cases": 29,
+      "seed_reset_case_count": 29,
+      "unique_physical_reset_hash_count": 27,
+      "local_loser_rescued_n": 21,
+      "local_winner_lost_n": 13,
+      "reciprocal_transfer_n": 9,
+      "local_gr00t_only_cases": 20,
+      "local_gr00t_only_rescues": 14,
+      "local_gr00t_only_losses": 10,
+      "local_qwen_only_cases": 9,
+      "local_qwen_only_rescues": 7,
+      "local_qwen_only_losses": 3
+    }
+  ]
+}

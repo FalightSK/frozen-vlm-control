@@ -28,7 +28,9 @@ The lineage includes Cosmos-Reason2 between Qwen and GR00T, so the endpoint comp
 
 GR00T leads in all three ALOHA seed pairs. LIBERO has equal aggregate means and mixed seed directions. The independent training replicates are the three heads per backbone; checkpoints and rollouts from one head are not additional training replicates. Paired-start bootstrap intervals are conditional on the trained heads.
 
-ALOHA stage analysis shows more GR00T completions among episodes reaching reward 2. On selected matched starts where both reach reward 2 and only GR00T succeeds, Qwen reaches that stage later. Two selected extended Qwen timeouts succeed beyond the original 400-step limit. LIBERO comparisons of two selected familiar goals favor Qwen on wine-to-rack and GR00T or a tie on cheese-to-bowl across the examined scenes. These diagnostics locate differences without establishing their cause inside the features.
+The ALOHA gap appears mainly at sustained pickup. When both policies sustained pickup and received the same 160 actions to finish, GR00T completed 194/220 transfers and Qwen completed 195/220. On 29 selected local disagreements, swapping the next eight commands transferred the pickup outcome. The tested cube-and-gripper feature patch gave the same aggregate pickup outcomes as its background control.
+
+Across all ten LIBERO goals, additional same-goal rewrites reduced success from 58/60 to 26/60 for GR00T and from 57/60 to 24/60 for Qwen. The decrease appeared in all three seeds for both backbones. On selected matched failures, both policies satisfied a different goal. See the [language test](docs/analysis/libero_paraphrases/strong/report.md) and [analysis index](docs/analysis/README.md).
 
 Validation flow loss reaches its minimum early while development success often improves later; it does not reliably rank checkpoint success in these runs.
 
@@ -44,22 +46,11 @@ These videos replay archived final-test actions. Both policies start from the sa
 | 10086 | **Failure**<br>![GR00T ALOHA failure](docs/media/rollouts/aloha_seed3_groot_start10086.gif) | **Success**<br>![Qwen ALOHA success](docs/media/rollouts/aloha_seed3_qwen3vl_start10086.gif) |
 
 
-### LIBERO-Goal
-
-Selected seed-3 diagnostic reruns from matched starts illustrate the two focal LIBERO goals. These are examples rather than a representative sample; benchmark conclusions use the full final-test cohorts. The recorded rerun outcomes match the archived outcomes for all four clips.
-
-| Goal and matched start | GR00T | Qwen |
-|---|---|---|
-| Cheese to bowl, task 6, seed 3, start 13 | **Success**![GR00T cheese-to-bowl success](docs/media/rollouts/task6_seed3_groot_start13.gif) | **Failure**![Qwen cheese-to-bowl failure](docs/media/rollouts/task6_seed3_qwen3vl_start13.gif) |
-| Wine to rack, task 9, seed 3, start 28 | **Failure**![GR00T wine-to-rack failure](docs/media/rollouts/task9_seed3_groot_start28.gif) | **Success**![Qwen wine-to-rack success](docs/media/rollouts/task9_seed3_qwen3vl_start28.gif) |
-
-GIF previews loop inline at 8 frames per second. ALOHA previews replay saved actions; LIBERO previews use existing diagnostic recordings. No new policy inference or training was run for the gallery.
-
 ## Status and evidence
 
-All twelve progression heads and their final tests are complete. The [integrity audit](docs/analysis/provenance/progression_integrity_audit.json) and [seed-level summary](docs/analysis/stage1/stage1_results.json) document the records and checkpoint checks. Operational study-status files are stale; they must not be used to infer missing tests or trigger a restart. This overview does not assert that a campaign process is currently running. No new training or rollout is authorized by these documentation updates.
+All twelve progression heads and their final tests are complete. The [integrity audit](docs/analysis/provenance/progression_integrity_audit.json) and [seed-level summary](docs/analysis/stage1/stage1_results.json) document the records and checkpoint checks.
 
-- [Manuscript source](manuscript/main.tex) and [PDF](manuscript/main.pdf)
+- Previous-version publication snapshots: [manuscript source](manuscript/main.tex), [accepted PDF](manuscript/main.pdf), and [oral presentation](Action-Omni-Oral_Presentation.pptx). The follow-up results above are maintained separately.
 - [Research objective](docs/OBJECTIVE.md), [results and evidence](docs/RESULTS.md), and [project guide](docs/README.md)
 - Locked campaign configurations: [ALOHA](configs/runpod_aloha_minimum_250_success_study.json), [LIBERO](configs/libero_progression_120_success_study.json)
 

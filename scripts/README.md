@@ -48,14 +48,7 @@ Start-Process powershell.exe -ArgumentList @('-NoProfile','-ExecutionPolicy','By
 
 To run one dataset only, omit `-ThenLibero` and select `-Dataset aloha` or `-Dataset libero`. Pass `-StudyId <dataset>_progression_<budget>_v1` for a fixed-budget plan; run outputs use `asset/runs/<StudyId>/<backbone>/seed_<NNN>/`. Experiment IDs remain recorded in each run's metadata. Durable launcher state, evaluation queues/results, and recovery snapshots use `asset/durable/<dataset>/`; temporary evaluator files use `asset/evaluation_scratch/<task-hash>/`. The launcher recognizes an existing in-flight store under the former layout so it can resume without rebuilding state. Success-stopped runs retain one policy snapshot at each rollout-selection epoch and one policy-only midpoint between selection epochs. The full-state `last.pt` is overwritten at each epoch boundary for crash recovery; `previous.pt` is refreshed every 2,000 optimizer updates. Durable full-state recovery is capped at the newest two verified revisions, so it does not accumulate an epoch-by-epoch archive. A laptop must stay awake for local jobs to continue.
 
-The [camera-ready workflow](../docs/CAMERA_READY.md) identifies the current opt-in
-protocol and deferred experiment commands. Historical entrypoints do not
-constitute revised experiment results.
-
-The earlier update-matched RunPod workers used
-`scripts/runpod_update_matched_study.py`, one dataset per Pod. For the current
-success-stopped study and its operational notes, see the [protocol](../docs/RUNPOD_SUCCESS_STOPPED_PROTOCOL.md)
-and [team continuity guide](../docs/team_continuity_guide.md).
+See the [current results](../docs/RESULTS.md) for completed evaluations and the [RunPod protocol](../docs/RUNPOD_SUCCESS_STOPPED_PROTOCOL.md) for the success-stopped workflow.
 
 The `configs/camera_ready_study.json` and `scripts/run_study.py` instructions
 below belong to the earlier episode-holdout workflow. The active success-stopped
@@ -114,7 +107,6 @@ run root for the new recipe. Shared caches are reused.
 - `eval/`: instruction, OOD, and token-ablation evaluations.
 - `analysis/`: head diagnostics, attention/PCA probes, paired statistics, figures.
 - `report/`, `plots/`, `media/`: report, figure, and video generators.
-- `archive/`: superseded experiments retained for reference.
 - Root `.ps1`/`.sh` files: existing launch/status/migration commands; paths retained
   because external scheduled tasks may reference them.
 

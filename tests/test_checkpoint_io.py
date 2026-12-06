@@ -100,6 +100,7 @@ class CheckpointIOTests(unittest.TestCase):
                 "protocol": {"protocol_id": "protocol"}, "signature": "signature",
                 "datetime": datetime, "timezone": timezone,
             }
+            namespace["write_advisory_json"] = trainer_function("write_advisory_json", namespace)
             save = trainer_function("save_recovery_checkpoint", namespace)
 
             def verify_before_commit(*_):

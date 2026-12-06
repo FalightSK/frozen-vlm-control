@@ -1,0 +1,28 @@
+{
+  "pair_count": 220,
+  "path_count": 440,
+  "status_counts": {
+    "complete": 440
+  },
+  "pair_outcomes": {
+    "both_r4": 177,
+    "groot_only_r4": 17,
+    "qwen_only_r4": 18,
+    "neither_r4": 8,
+    "censored_pairs": 0,
+    "unverified_pairs": 0
+  },
+  "archived_baseline_r4_count_by_backbone": {
+    "GR00T": 180,
+    "Qwen": 142
+  },
+  "equal_window_r4_count_by_backbone": {
+    "GR00T": 194,
+    "Qwen": 195
+  },
+  "all_prefixes_verified": true,
+  "interpretation": "Descriptive matched-reset result conditional on both policies already attaining S10. Training seeds (n=3) are the independent policy replicates; the 220 paired starts are not 220 independent training replicates.",
+  "censoring_rule": "An R4 observed by the 160th post-S10 action is an equal-window success. No R4 is counted only when all 160 actions were observed. A non-R4 path ending earlier is censored and never labeled a fixed-window failure.",
+  "baseline_rule": "Archived full-horizon R4 is reported separately. If baseline R4 is later than S10+160 it is not an equal-window success, even if the continuous replay reaches that later baseline R4 after the fixed window.",
+  "post_r4_claims": "No claims about grip retention or behavior after R4."
+}

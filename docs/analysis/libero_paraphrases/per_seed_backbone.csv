@@ -1,0 +1,7 @@
+model,seed,n_pairs,canonical_success_n,near_success_n,near_minus_canonical_n,both_success,canonical_only,near_only,both_fail,canonical_replay_agree_n,canonical_replay_mismatch_n
+GR00T,3,20,20,19,-1,19,1,0,0,20,0
+GR00T,4,20,19,18,-1,17,2,1,0,20,0
+GR00T,5,20,19,18,-1,18,1,0,1,20,0
+Qwen,3,20,18,17,-1,16,2,1,1,20,0
+Qwen,4,20,20,19,-1,19,1,0,0,20,0
+Qwen,5,20,19,17,-2,17,2,0,1,20,0

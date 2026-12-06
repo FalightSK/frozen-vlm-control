@@ -1,0 +1,3908 @@
+{
+  "analysis": "ALOHA full-horizon-560 remaining pickup-gap audit",
+  "deadline_actions": 560,
+  "archived_prefix_actions": 400,
+  "training_or_inference_or_rollout_performed": false,
+  "joined_path_count": 1200,
+  "continuation_record_count": 715,
+  "exactly_one_s10_pair_count": 233,
+  "exactly_one_s10_r4_gap_groot_minus_qwen": 82,
+  "late_s10_path_count": 77,
+  "full_cohort_r4_summary": {
+    "groot_r4": 376,
+    "qwen_r4": 277,
+    "groot_minus_qwen_r4": 99,
+    "s10_group_gap_contributions": {
+      "Qwen_only_S10": -53,
+      "both_S10": 17,
+      "neither_S10": 0,
+      "GR00T_only_S10": 135
+    }
+  },
+  "verified_continuation_cohort_lock_sha256": "7a519e7c7a9964d4eff2036c676eae464bdfda73b1a9e979065cd76054adc043",
+  "inputs": [
+    {
+      "path": "docs/analysis/aloha_full_horizon_560/paired_paths.csv",
+      "size_bytes": 36055,
+      "sha256": "ebc984a9149dadbce4d9886bb485ba2cced73fafa4a0c032b479ef807290839b"
+    },
+    {
+      "path": "asset/tmp_analysis/five_question_followup_v1/aloha/aloha_event_metrics.csv",
+      "size_bytes": 166405,
+      "sha256": "adb519551b46d3bdffb1b08940ac71dbe98dfbadc1d3c8648acdafd500a38b37"
+    },
+    {
+      "path": "asset/tmp_analysis/five_question_followup_v1/aloha/manifest.json",
+      "size_bytes": 537318,
+      "sha256": "90eee681755372b9301fdba71075aa07ab674f50966967fd430f9d3622be74d3"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/cohort_lock.json",
+      "size_bytes": 967338,
+      "sha256": "7a519e7c7a9964d4eff2036c676eae464bdfda73b1a9e979065cd76054adc043"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/runtime.json",
+      "size_bytes": 305,
+      "sha256": "b6c19479289d782a053f61bc22b6a830b749fd4a2f3b6c7cb00802bfd51709b4"
+    },
+    {
+      "path": "scripts/analysis/analyze_aloha_full_horizon_560.py",
+      "size_bytes": 7802,
+      "sha256": "6ba67d5ac4b0c82652335f1add48259b3eaff058c5a25e3985e30515212f8c08"
+    },
+    {
+      "path": "scripts/analysis/run_aloha_full_horizon.py",
+      "size_bytes": 11811,
+      "sha256": "0a10763232cfc4c0d5dda6e6479ea425028ebc41cdc20c4f1dc321bdc9afc468"
+    },
+    {
+      "path": "scripts/analysis/run_aloha_equal_pickup_time.py",
+      "size_bytes": 56611,
+      "sha256": "48f6171effbf802d0a138af2ba6e287bd34ae63ae334daabb510e3c79aa91849"
+    },
+    {
+      "path": "docs/analysis/aloha_full_cohort/episode_stage_classification.csv",
+      "size_bytes": 307444,
+      "sha256": "bb5e166238cacf864e413d5fd95eb07bf6fef8062190e5474e42faf9878b6215"
+    },
+    {
+      "path": "asset/tmp_analysis/five_question_followup_v1/aloha/analyze_aloha_stages.py",
+      "size_bytes": 66734,
+      "sha256": "8990ea40ad691aabeb050846c686343c50c1e2539d2e696be5a0cedff6727531"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10000.json",
+      "size_bytes": 327,
+      "sha256": "b61937e661faa20398d87a72f3d8babf44b64c5c6ffbde46b19a02e13e10ae18"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10002.json",
+      "size_bytes": 327,
+      "sha256": "99e8a4d6169da77d39f1d2abf722c57fc4876de8b59d5ba15eb64ff185efe815"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10004.json",
+      "size_bytes": 326,
+      "sha256": "e734bd2299b95f8c0ca0a70c450f1e6d1a6d6b40d225f1ef85c78f37864eebb3"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10005.json",
+      "size_bytes": 324,
+      "sha256": "19d349cd44ea0552ec7fa098d49220ab85cb18d05fde46abe0a83a605cf25379"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10007.json",
+      "size_bytes": 324,
+      "sha256": "085b98807f56e91de28f35e92161c50142f02eb7eb0bae6e846f3d9c7f9d34a4"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10013.json",
+      "size_bytes": 325,
+      "sha256": "a94979477cdef399edecb054c6ecff7ee3871055e2763a7e4a3c7434184d2e9f"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10014.json",
+      "size_bytes": 324,
+      "sha256": "f0af5a7ec6db7b637f4a2776047de742592abe583e9b4ac5300e9a34cd221d78"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10015.json",
+      "size_bytes": 326,
+      "sha256": "3ced0508ef379dd122ad7bd33fbc70d54d061260068917e0f6e526900c0d88f0"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10017.json",
+      "size_bytes": 325,
+      "sha256": "17b38169ac5033609ae6ac975689ed6caf6594c2cc51a8bd473c058af2df417f"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10018.json",
+      "size_bytes": 327,
+      "sha256": "2c05254c41f02b88cd3e86e2f5d1d8976c84055131ad96870cb10d54b4e18665"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10019.json",
+      "size_bytes": 325,
+      "sha256": "84fc94b83d4a95845d4bd4ebf05585dd3ca7a294114646c77a126c44e2437573"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10021.json",
+      "size_bytes": 326,
+      "sha256": "c1181d26294f8b551705e8a510f1b14bfbd5e7c7bdd24f789825dff3643eb40d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10023.json",
+      "size_bytes": 324,
+      "sha256": "094739ad1e3aa92b595e124061fbe381219fff09b22be85a2fc0c502bb64b053"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10024.json",
+      "size_bytes": 322,
+      "sha256": "faaf975aa9145b8603cf28bec3f717346c5b1fe268ce1fd9a8477a441a9530f9"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10026.json",
+      "size_bytes": 326,
+      "sha256": "5738213ef6009168c9601381373b5a5c0e34320664948497fb87e45541b89cc0"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10027.json",
+      "size_bytes": 324,
+      "sha256": "b649a55272faf3c63775e1f4adbd1427e1bb35c2362a3356f778d60bd3a409fc"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10028.json",
+      "size_bytes": 324,
+      "sha256": "f81738b4dcdc6f8d0a45cf8fb4ef2f7c061ebe9f3a4e5f4323d1543c8b81a0b4"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10029.json",
+      "size_bytes": 324,
+      "sha256": "b5b65ccfbca356f22825e7eca4763039010b0ad8273c44a5bcd447129da5d1dd"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10030.json",
+      "size_bytes": 325,
+      "sha256": "bdf63f1ea1d8493379d751ed8eea629ee4ea84be729de849f0fb416cf8efd920"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10031.json",
+      "size_bytes": 324,
+      "sha256": "489e3fee0d70d9c68d6de04526c9df3425364865364ae28f7f4d50c9f11fc82a"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10034.json",
+      "size_bytes": 326,
+      "sha256": "1905f7fee874f517c3e02ccce343e43efb82dde1bce85cc4b446cf223da2add0"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10036.json",
+      "size_bytes": 324,
+      "sha256": "e7ad222e27fe1525c2d508e21dc61b62dc4b6478f507ff5d94072fb35a6bad96"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10038.json",
+      "size_bytes": 325,
+      "sha256": "f6f9db2c7f9b29a6b278bf753c98c184917dc012b20bf77dbfed475edf9e6836"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10039.json",
+      "size_bytes": 323,
+      "sha256": "a22a0acf1b1b47b4e82cbec0dea48a1db5eb43c9c057466d90cdc2e4f6ac54c3"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10042.json",
+      "size_bytes": 325,
+      "sha256": "578121917f2be993710cfd8a6c630af38c73b1343090cb7488e4ac0d8ada5711"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10044.json",
+      "size_bytes": 327,
+      "sha256": "0a20340fe95492d4a82d9e5faa33107787193b0dea1cee6ee07c412af8d23132"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10047.json",
+      "size_bytes": 324,
+      "sha256": "1b4d36d741ea1016e44634c2c54dee5aae776e579d50f817f7a1bfd25b9822b7"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10052.json",
+      "size_bytes": 326,
+      "sha256": "6b57cfab21bbc2936ea4aa141055c2041843c382e0abcd5bd58225afa448d42f"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10055.json",
+      "size_bytes": 326,
+      "sha256": "81388be4be17cd44fe127e04b4fa5c1358a9169b0be252aa3c96e8fb415993e3"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10056.json",
+      "size_bytes": 326,
+      "sha256": "338b6fbaf6cdb159e706a4bb879009384b855b93a65e8cca548446d23af83f98"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10057.json",
+      "size_bytes": 324,
+      "sha256": "c16fee86f89a097d07c195183d1b7d9cdd6cbd7ffc0bc63a73587d939d6c7e81"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10058.json",
+      "size_bytes": 323,
+      "sha256": "2145f81325d97fc11ec3018fe1a2269bfc6cdfff4c786083723b2edacc7b631b"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10059.json",
+      "size_bytes": 326,
+      "sha256": "812f47fa4434f78e94dcaac13d39f9aedc055fb708f95d308aed63966f65a958"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10062.json",
+      "size_bytes": 326,
+      "sha256": "623fd2403d29a8734de5fd1278d89ac26dc0665b85bf66484ce058dddf41b4b7"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10063.json",
+      "size_bytes": 326,
+      "sha256": "588ec96aadd32e892c5371446b96acfd3bb408a276f11242b942d1587ad6de6a"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10064.json",
+      "size_bytes": 324,
+      "sha256": "ada10a0cbf20e424c036a6c88b465577735145214b4daedfeb381de96180bb44"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10066.json",
+      "size_bytes": 326,
+      "sha256": "b1a8a5bfb686bcde9672a4423fac38d5a3d678637191fe2d0d9e7b188457f1ef"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10068.json",
+      "size_bytes": 322,
+      "sha256": "e37bd7ac1ded19df0eebfc47fcacd5cc211eb15b4aabe96329110158a543440c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10072.json",
+      "size_bytes": 325,
+      "sha256": "c9a4baa3a06b8d3629deb9136de5857de44dbe976f503688f97cb3324bf1df12"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10076.json",
+      "size_bytes": 324,
+      "sha256": "9d954e16d6cb615637cd41ac241abf19da5b63be93f8159ba0cbd85f3687e0d6"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10077.json",
+      "size_bytes": 323,
+      "sha256": "9d580d5aa0cc65ab72cab68aa957663de84b215c9facaf9d7a8543293dd9ef55"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10078.json",
+      "size_bytes": 324,
+      "sha256": "7aa05a1d5a7afb29c57ec59a958f9ec138c6d32f643a83c40df728d0a27c0592"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10079.json",
+      "size_bytes": 323,
+      "sha256": "0009d145c42619ce51e615929ec12c1fe95fcea7e408d8e9eccbff13800afbd4"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10081.json",
+      "size_bytes": 324,
+      "sha256": "2fdeecec1b59db5bb48490cddf02a4d5d9f7b56ec48203479415f1089333b0e2"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10083.json",
+      "size_bytes": 326,
+      "sha256": "bd4037218478bea6447ee71210b115a0ff559ad84e719d0367b47aa7ce6f1e51"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10084.json",
+      "size_bytes": 326,
+      "sha256": "f0e1900e7122f0033602c4c98f3060afa0f6ec7354e06dfbba5e2e74dc7e9562"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10086.json",
+      "size_bytes": 325,
+      "sha256": "8faa7989831528af2c664100e5b93f17220c3bbcee117395266f27669339f366"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10087.json",
+      "size_bytes": 325,
+      "sha256": "51e67eca01d310462ea89dd6095c794c106b78793c53fd2f0cbd3c517e528707"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10089.json",
+      "size_bytes": 324,
+      "sha256": "8e92fbebd842291da45143eb6d136551fb8a5ce4e1f37be7eef7a99da8dec63e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10092.json",
+      "size_bytes": 324,
+      "sha256": "f2fb2d21047c701c8fa7652a7c14757f00ca921818644b641b530c744b422826"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10093.json",
+      "size_bytes": 323,
+      "sha256": "d39a4f231e000224c37cb754351643ebb620cdd07115854efd9c4de546165c69"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10096.json",
+      "size_bytes": 323,
+      "sha256": "8e97a3c98750f663e89f4700ce64f3ad7e4205025b39c1f58129fdfdfd21727d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10099.json",
+      "size_bytes": 325,
+      "sha256": "02df261cc740dcda6a9a3b03a714385229aec1a977a81850ef479f770e2e0c26"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10101.json",
+      "size_bytes": 327,
+      "sha256": "44971a5a0fe7323f6fb402b526a4da49a480f0a7c1d9a084756d6dc762617246"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10102.json",
+      "size_bytes": 323,
+      "sha256": "5b0feb7e1ee0078429fcdc52da0ce1bc67badaaaa8bcd19d6707afc937e73318"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10103.json",
+      "size_bytes": 325,
+      "sha256": "81aff860a8e9daa8e6f6ccad6fbb06d34246871bff695382b71ac25a097dc535"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10104.json",
+      "size_bytes": 324,
+      "sha256": "27b6f5ca20b1657faf1eb5a2473f67e298f9f283b12b8bb81c75bc1d127d43d9"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10106.json",
+      "size_bytes": 325,
+      "sha256": "1e31b8fe7e3aefc7e05b9dabf2eda27cf8df17d313125a0ba0761224020a4b2c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10110.json",
+      "size_bytes": 324,
+      "sha256": "5cb8027c3ee42e06667adbecdc02f9edf4923cbb27e8c5dc90fb01832ce29887"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10111.json",
+      "size_bytes": 326,
+      "sha256": "e01eeef40b7657ba3eb47ffb7d1e8c994a68e835f26856e7d63d67d4d5f156de"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10112.json",
+      "size_bytes": 325,
+      "sha256": "1fb838e347b12b77ea73afe0a03e3313176ac40683ae683268d86c5d072e0abf"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10114.json",
+      "size_bytes": 327,
+      "sha256": "2881b7a14b98c6d5daef7ce57f5b99ec4fcb2a4a8d141aa76fd329519a7b5b36"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10118.json",
+      "size_bytes": 326,
+      "sha256": "5edee58b958801d1abdb914e2a65ca5f4539541bdf779d5d75466287d260eb54"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10119.json",
+      "size_bytes": 326,
+      "sha256": "386d577cb16dfd322c3acac0fcae3b070a29ad211a37e7704081c84d76626b03"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10123.json",
+      "size_bytes": 325,
+      "sha256": "e4092bebb700abf6b92a33acd76a82a50d6a0634431925d8cec5c33186c43dcf"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10124.json",
+      "size_bytes": 324,
+      "sha256": "8765e389d895961b61bc576767b09c139d5e1a7e995c3d4864bcbe6ddc0a0b98"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10125.json",
+      "size_bytes": 323,
+      "sha256": "de33f23bb2931463d21e807261a18f5814147cd1445c0454da0cd31224c8a50d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10128.json",
+      "size_bytes": 323,
+      "sha256": "ecade8fab19ddbc755283f1c1cedb088118272b5ac607db57b59fb9237fe1361"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10129.json",
+      "size_bytes": 326,
+      "sha256": "9cc6608fd27e9cbdf415ad5ab4d522e9dd630babdde2dda6d1f3a547133de650"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10132.json",
+      "size_bytes": 325,
+      "sha256": "1f3f35cd8c2973fea993789b77d2acc301af29852be16f04bc21cb5d9eb2c0ad"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10135.json",
+      "size_bytes": 326,
+      "sha256": "87a08ccca4bd693e876a7084a1871dc1343c516c5baaa5980505f04755e9b2e6"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10137.json",
+      "size_bytes": 325,
+      "sha256": "ab7309e180fdcb4ee24dfb69c63d770d28a7ca62dae3ecb348e804e0c22143e2"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10138.json",
+      "size_bytes": 325,
+      "sha256": "68e05a804942fca1d63f4e90f92401eb89b2bc09126b951844ecffba0836750d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10141.json",
+      "size_bytes": 326,
+      "sha256": "e2dfa5a55b142d0853d8f862d7ea9d97fde4c9bd0f0a445875ef717de6d41f4a"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10142.json",
+      "size_bytes": 326,
+      "sha256": "8061cdaba3c4692475cc437c88662290681baeb40a3e1e886b32a04e3c625185"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10144.json",
+      "size_bytes": 326,
+      "sha256": "5be1e1af846ed10ab4e5475637ef207cb1bb0a7a8ef6dfdf1b69beb0e8b998fd"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10145.json",
+      "size_bytes": 325,
+      "sha256": "4784f7e14e3288faf823fb5835325eca2bffefd6ce17c78337d8b6272cb0722d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10146.json",
+      "size_bytes": 325,
+      "sha256": "06686d86b48f57a5008f5a120a48295fec574ec00b388c7c0272f3ef3292c229"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10148.json",
+      "size_bytes": 327,
+      "sha256": "d3b451a0e8520a6200066a0a15e7b9975f8c764c4f78e87e8431dfe4cfab6460"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10152.json",
+      "size_bytes": 325,
+      "sha256": "60857214bf5aa7a09059b545f5989c8ffb99349d1f47f00d7a6086796b97dbe7"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10153.json",
+      "size_bytes": 326,
+      "sha256": "30c6b61fa98b7b1b5f199dbf3b88f5d94a9589d9b588613f3cbb816464bad2c4"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10160.json",
+      "size_bytes": 323,
+      "sha256": "1d41d152682478f978364700ba412d2fca16edf5466a0afa5d112af372387f10"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10161.json",
+      "size_bytes": 325,
+      "sha256": "be2dbf245a8a745d26927224aa217990234320ee653b6152c54a282f3ced2d30"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10163.json",
+      "size_bytes": 324,
+      "sha256": "b35bc5fc7d29c614bfd22d1218c97d95517cb88bd6de0131dfde601a87c364e8"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10164.json",
+      "size_bytes": 327,
+      "sha256": "33fcbe87d7e1991491b8b93b4d50e9a1265e3c6eb61518a07efbf71fb4b0fe42"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10166.json",
+      "size_bytes": 326,
+      "sha256": "2141c5ee4c57cc26fd9cc5d128ff79907691fa078962fa069d19db32e2f8e8dd"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10168.json",
+      "size_bytes": 325,
+      "sha256": "999f8062597f2008580a16beb92e7dbf723c419d66eeda0640097fad91d6d644"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10169.json",
+      "size_bytes": 323,
+      "sha256": "a7a8aa7b79f6a560e07663e9851e3e539fbcacfbdb00f89006d1cae1b4d48154"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10170.json",
+      "size_bytes": 326,
+      "sha256": "8be7e067074e5882a9208a7b2b0c4497eb84a20cb671e8f521c01a5e6954e8b9"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10171.json",
+      "size_bytes": 326,
+      "sha256": "e7538ed3cc9e3b2a27710c31432e7e57d771f9648fc5dbdd79ce0b635676bbdf"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10175.json",
+      "size_bytes": 326,
+      "sha256": "b73c401e914f2e3a370772b646863f90736b7d69eace402e10d3100cf8f500b9"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10178.json",
+      "size_bytes": 327,
+      "sha256": "01760c381b5adb8ab6d4ed7fc7c2666741fdc7c988698562641b6e8949b55494"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10181.json",
+      "size_bytes": 323,
+      "sha256": "92ba39372f343a354f6612f7b55ddcdae44af49222ebcfc0ed14512ff77795ea"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10183.json",
+      "size_bytes": 324,
+      "sha256": "bdcd2cb8d0b34e6c56a1423f2cf6367ba64e22dc9896e268eddef3290b49055b"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10184.json",
+      "size_bytes": 325,
+      "sha256": "a30725dddf2f924c939fcea862c7fb8922af63a47e24db0542744eca52d5185b"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10186.json",
+      "size_bytes": 324,
+      "sha256": "581c54cf3cfe56e936fa7493869a91cc51c1b8cdd2716b941a8257d6803128cf"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10189.json",
+      "size_bytes": 325,
+      "sha256": "fc2fa56f1a8ec3425d41eccbcea9c249487808bc295d5ae334ebbd27af509b74"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10190.json",
+      "size_bytes": 325,
+      "sha256": "fd163199815c3a5f3275795fb8de984763fbeb7330fe8fee10e968d473d11658"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10192.json",
+      "size_bytes": 326,
+      "sha256": "806fd0194fd11c7a74798a810a25c33ec8e2dc8dcad85c9f28b6febb8ab40a8d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10194.json",
+      "size_bytes": 326,
+      "sha256": "e91bfb351b19515fbce31ff1f4a56da402fa8c3e371a8d50a0504b7300b0075f"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_GR00T_10198.json",
+      "size_bytes": 325,
+      "sha256": "6af74c5f6191c9095df7316cf272d264a493a508a22096ac96e20798c83ac8bd"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10002.json",
+      "size_bytes": 323,
+      "sha256": "7c3d40fa9d04fbf73fa78d305b30975a13077d72ff46cda9aeccaa9c71be4b6d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10004.json",
+      "size_bytes": 322,
+      "sha256": "50b4e2c64a747d748501d559fa3266c50043e230be3bf1b1ee8fc4a9b300fdb1"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10005.json",
+      "size_bytes": 324,
+      "sha256": "a7433ef160aed0aa1d8500afce50ae024e9eb0027370792bfb1d725fa7f4c214"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10007.json",
+      "size_bytes": 324,
+      "sha256": "fbab12ce0f0d0645647d4a9318270fd7a2bac93fd5e5265038111bd462e02b69"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10008.json",
+      "size_bytes": 322,
+      "sha256": "a5282385dfbb26b220c54e1d843bea6fa0b106ed1c40d97db21fe245c3e4c539"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10010.json",
+      "size_bytes": 325,
+      "sha256": "ba713c3e3f883664057be40a06dce32cb419a4447e4241963eff84b27d754f3e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10011.json",
+      "size_bytes": 324,
+      "sha256": "52e522839b1c073ec685e1ddf5a54928d6b1f77031e508bcb49b47a37ea5a5ec"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10012.json",
+      "size_bytes": 324,
+      "sha256": "9f274aae6dedf2ad46c53016d6cbf52107518112b1098f9f5aca2fedebe4da3d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10013.json",
+      "size_bytes": 324,
+      "sha256": "9b836f7d05cf6e8c6ef6b3b1e9a025fec6abb1b0ec8deefa8af00219b74c7f4b"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10014.json",
+      "size_bytes": 324,
+      "sha256": "ed02fc450ec6a4d09db8840097c8b26450f39c5697f3acb5b15d44a91388c630"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10015.json",
+      "size_bytes": 324,
+      "sha256": "981e52137a9bb43c0380e79c36023e61194f90a808c5874cbdb3fea3ed40f050"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10016.json",
+      "size_bytes": 324,
+      "sha256": "754caace641a191754e006b8c3358ae2ce6e18a4da7fb680cb06d6f9b1a6c775"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10017.json",
+      "size_bytes": 323,
+      "sha256": "52150a0e3cd77c94887e23dfab9f1a318074fd8e669a402a9beef2b905ddc99b"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10018.json",
+      "size_bytes": 325,
+      "sha256": "c0fcec5b7249f7dfb23f38d17e31b12b420284f306c980fb66046cb65c38539d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10020.json",
+      "size_bytes": 323,
+      "sha256": "adf861bf305338ed4816c98b396032c7d46b1a608424f928f6244c775b778321"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10021.json",
+      "size_bytes": 324,
+      "sha256": "eb4e8c58b04f155c892649f0ce7f884dbd57e8be0bd1dd5b2ddc405329fe3b36"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10023.json",
+      "size_bytes": 325,
+      "sha256": "cb84072eb98d956ecedc45d39c6f9f75b6dcdaf1e2f9822913526b46794fff3f"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10024.json",
+      "size_bytes": 324,
+      "sha256": "55eb498d1ff5c474e92d6c8ff3651850593b17d6cb27185aa9f9a5760e544b8b"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10025.json",
+      "size_bytes": 325,
+      "sha256": "54c708002e259797327bd9e996d9953aa6bfc952e994fc851bbea4d88cac67d6"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10026.json",
+      "size_bytes": 324,
+      "sha256": "19c6d68ae3cf34d5210cb59b1c0d2085c62f44cae9f0a4aedffd5ab1d8d05db3"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10027.json",
+      "size_bytes": 325,
+      "sha256": "6e4e2d6ad9468eddc375b29249e59ee6b58822b374f1cc85daa4f3e37830b7e3"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10028.json",
+      "size_bytes": 322,
+      "sha256": "f0da5f7d22e39320fc89733f108e4163b9071e24a44adcd44c37250b3f99b943"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10029.json",
+      "size_bytes": 325,
+      "sha256": "520a59973a7ac3ac6d65f82ac9c3629198e0f340a1cdd5fa5ca39c797e34052a"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10030.json",
+      "size_bytes": 323,
+      "sha256": "07671580c5b9be737036fab04f29f6b388fc3715fca4306fb2b2d86af8f890bc"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10031.json",
+      "size_bytes": 323,
+      "sha256": "36895d934ab4d75296a1fa6589fe8b9b9debd88d61222ba082652070821614a8"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10033.json",
+      "size_bytes": 324,
+      "sha256": "e5580afedfc820cbae02699b0e322fd9f1eb14954772c7434f3fb22cb62fd144"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10034.json",
+      "size_bytes": 322,
+      "sha256": "755b3cd5a2585c6195945b5fec4c3c564f1469a228f6d1a2667121fcbe58f5b7"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10035.json",
+      "size_bytes": 324,
+      "sha256": "137d02174a3c2d593184054a2840743f2337e23e430f7309b702d50042de58c4"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10036.json",
+      "size_bytes": 325,
+      "sha256": "6fd24f4e0e37345ee7c85a997bb00760033d0c1f037057a7e7cf0589056cf78b"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10038.json",
+      "size_bytes": 324,
+      "sha256": "db7c2519d2567e5cbf7fe23ae035def413cd5cbf9d519a7f30159845cd20f4b9"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10039.json",
+      "size_bytes": 324,
+      "sha256": "4e0c3583e65f8f652724e52e5435b12db18833913f24a3b2914b630cbc910068"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10040.json",
+      "size_bytes": 323,
+      "sha256": "d9e5c94bfdec08efac3f2ef35f9b6c4ae9951fa13225b06123aff2ca14d851f8"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10041.json",
+      "size_bytes": 323,
+      "sha256": "45c967ed19bdd80a4de331f20e4ab31314a9cee531dd23ba4a02f54e4cc33238"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10042.json",
+      "size_bytes": 324,
+      "sha256": "99d74da6f3fc2e4a36ca7038900dfbf454f1161d3fd3e07d540a36057304e7c2"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10043.json",
+      "size_bytes": 324,
+      "sha256": "240c48074a24035a767eebe9bbd81e1a71dddba22e3c4d20b9bae6bfa8637975"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10044.json",
+      "size_bytes": 326,
+      "sha256": "453e9645330d748b4601171cbd1dc52cccf7966d5a9e6e7301b98be1ba0980cc"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10046.json",
+      "size_bytes": 321,
+      "sha256": "35d81e0fab89f418c12eb72f520cad26f389640bd7fb4ec2ab315912e191fcc2"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10047.json",
+      "size_bytes": 323,
+      "sha256": "4df766214d0dff64045ffc47f57a560b98f87f7fc42090da8aad5cfee067a5ab"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10050.json",
+      "size_bytes": 324,
+      "sha256": "a2a90cf9af3e4fa94a6ddac6676d9def16e93fa1bba85498122f4c9ac0f8ca53"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10052.json",
+      "size_bytes": 324,
+      "sha256": "7b5d7fe0079d54f88854101a7b2096fd8af7f00dbf8dfc6cef608309c7d89ec7"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10053.json",
+      "size_bytes": 323,
+      "sha256": "4a37fdfb175272e801ca1a98b84ea515740ef23212985ebadef4280f18d62c8a"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10054.json",
+      "size_bytes": 325,
+      "sha256": "5535bf004cc3d7825710cabd51ce581f5daf58ab0276a5f1866a8a0424faa8a6"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10055.json",
+      "size_bytes": 323,
+      "sha256": "61e4bb212febfacfadeaacdeebc5c2ffa12ef80c18e2b99530d2a3089d1946f1"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10057.json",
+      "size_bytes": 324,
+      "sha256": "4bef2c8a436cdd64dd5ac9b39744406b8b07743904636b17c44885a595d45e07"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10058.json",
+      "size_bytes": 323,
+      "sha256": "f900185d5d9ddb1f1c93610fd8962214f9c4af04d58048a5acc120ffdbb01bd0"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10059.json",
+      "size_bytes": 325,
+      "sha256": "ab099993ceab3ef0f0db851401b41a4ac59585552d5d05a87f2c61dbdcfb897c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10062.json",
+      "size_bytes": 325,
+      "sha256": "ad715cd1b5f9d0220c7ba63b7a57f93ad391130791d74c30c81119d0081322c0"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10064.json",
+      "size_bytes": 325,
+      "sha256": "0d79c4df7f28c5bcc2ba4a24aa6758084165109b987b2a2ef2a35b345c2dc8c1"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10065.json",
+      "size_bytes": 325,
+      "sha256": "e2ea49c5d6a785e14af7e4b9706f17055dd365eedb5422ac2975318548d6808b"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10066.json",
+      "size_bytes": 325,
+      "sha256": "5499645ad602b71acd627fedeca87adea30b4c46673c983068cf010413b12b08"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10070.json",
+      "size_bytes": 323,
+      "sha256": "bf7fe19e2e77dea0a3c51ec148795c019206ff6ff125f4f08d388b2bb6ac70ec"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10072.json",
+      "size_bytes": 322,
+      "sha256": "725733b9e0fecc1c4575ebf4a6560c84a46e081653a03ef134ef2ab4e5aa8aa9"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10073.json",
+      "size_bytes": 323,
+      "sha256": "5ef57e4010ad5c1c1c266058ab1f0e8e3e000f2fc6998655e4656f35e3ce9ee7"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10077.json",
+      "size_bytes": 324,
+      "sha256": "b01c5d820a46d67a39984e9e8e07586efda0e036c8695195d31a6a2cd295ad21"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10078.json",
+      "size_bytes": 325,
+      "sha256": "09c7448c6ea4afab1a09ad96e1940b87f62960c8d45570d248c225b5026afca1"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10081.json",
+      "size_bytes": 325,
+      "sha256": "3a81ec8eb5edaa3b2955cc7ce853b489d8dd30fa0e708006864e0cdbe042086d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10083.json",
+      "size_bytes": 325,
+      "sha256": "ae7acf27cd49d8cdf72453593e2cc91ab36a6cc8e16f56a632e554466105b945"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10084.json",
+      "size_bytes": 324,
+      "sha256": "0f7f5d34869f79b42cd5fcb789229853516cd4c7f6e0575654723fe6a7c581ed"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10085.json",
+      "size_bytes": 324,
+      "sha256": "c3a545a5ed09a029106cef73e540d82276b13f42f8815ad20c4d07f7ed69aac2"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10087.json",
+      "size_bytes": 324,
+      "sha256": "679b56291b2040c73367fddbc49dba222bc25a92d99be0b687b94fa4cd1f86ac"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10089.json",
+      "size_bytes": 322,
+      "sha256": "ed238088550dccaade63b587d64095f5605437a9848d0d76b0af9d0a2bd821e9"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10092.json",
+      "size_bytes": 325,
+      "sha256": "987ccabea1047e71eb88fe39b911d48cd941e10983823a51f6d19b7dddabb803"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10093.json",
+      "size_bytes": 325,
+      "sha256": "4a4acf2d39d19b0f78c43977559aa5ae7867d5d62904ee7c9c9d96b7678f4369"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10094.json",
+      "size_bytes": 323,
+      "sha256": "2c23617f852b2f7136e8292797cfd0dc6184f1d0dcc6fb8ed8c97f9eefc8f043"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10095.json",
+      "size_bytes": 322,
+      "sha256": "6386720ad6b8314cfd2b933955c80640fd559a843708b2ec009310a382a541ed"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10096.json",
+      "size_bytes": 324,
+      "sha256": "9deaadeb7dfb049458b3f019ba779321d42308a637a0dd1d4ac26ceab532cd52"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10097.json",
+      "size_bytes": 323,
+      "sha256": "2cc84a91db2e3b7edb2051954b6dd6fbfb0e7225cf433fdd2e1b4d2265364dd8"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10099.json",
+      "size_bytes": 324,
+      "sha256": "a332eeb186165aac386925b48f9f7177d874b002074f6ca15e9187014ab51823"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10101.json",
+      "size_bytes": 324,
+      "sha256": "4be1c101d14d9d30640e2ec0386ab7fef6778e91bb9b39112286c14ae4ce8c2d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10104.json",
+      "size_bytes": 324,
+      "sha256": "e2a261fa84d2b8203ee8a26122a8f4a34c0378042e52291f18dcf72c967a2918"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10106.json",
+      "size_bytes": 324,
+      "sha256": "f51543971ec01e156488caa6fe68c3e3b136a83fe38dfaf0dd896c4cfaa5e93e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10107.json",
+      "size_bytes": 322,
+      "sha256": "2ed8fb77999b18e3b3f10c9c2ca509e36c020fdb668914f7f26aace8fc7673bd"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10108.json",
+      "size_bytes": 325,
+      "sha256": "e44fa51a2e27bf7ef85dc458065e536220311b064b4f22fd2a434834c2a3b96e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10110.json",
+      "size_bytes": 322,
+      "sha256": "408af992c93559c30cf18be455c32427f792055d1bd4e88d1b595135c43888f2"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10111.json",
+      "size_bytes": 323,
+      "sha256": "0c47f387a04f3a4d73487d0d0554f0d08a560d8d889a96f47e60e6e842f12c10"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10112.json",
+      "size_bytes": 325,
+      "sha256": "a56a12835868b676550abb8244c9ae218a9ee4105f03c5f28253f5f5aa676f57"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10113.json",
+      "size_bytes": 323,
+      "sha256": "df2fd5720222694a6cd7343b78b245f33e24c4825c3fb6b536f8a7593aa0eed8"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10117.json",
+      "size_bytes": 322,
+      "sha256": "90ae790e73b41142f344d69b1b3c9610010e8b0f7fc8e9ea6509b21bf0df6ef9"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10118.json",
+      "size_bytes": 323,
+      "sha256": "b1b71099df80f7fe3631f7f81d6d0097a9c923c8f93cf7c076573f8512fbcac0"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10119.json",
+      "size_bytes": 324,
+      "sha256": "a1f5fc80a3aac3b0633ec8b19ea1355bf93bc3b01d23be0911d5d7f3aa2ed680"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10123.json",
+      "size_bytes": 324,
+      "sha256": "e980c22720aa616a3f8b5115a34fcbea818180f9b3927a1b4d3c40524c0385e9"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10124.json",
+      "size_bytes": 322,
+      "sha256": "4e814cca7c84e03ec17f6b4f4079de4d38d86eae99fb753952d9154c1e06489c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10125.json",
+      "size_bytes": 325,
+      "sha256": "5e4e78aa125e651073b13255df0993ba2727614e6ee9fbe61bc6dbefc1e3245c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10126.json",
+      "size_bytes": 326,
+      "sha256": "71b605f172838a92f2e8329569c625fa0d4601311312c0fe1e15ac59bcf78610"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10128.json",
+      "size_bytes": 325,
+      "sha256": "ef225386b42a7548284ec91c70591b5c32809145e627972f41f4b6cedf37ec86"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10129.json",
+      "size_bytes": 324,
+      "sha256": "71547722df4eca19ef607d50027868b44ef1ed40f5ee3577c2791b455e3e153e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10132.json",
+      "size_bytes": 324,
+      "sha256": "bf65b9834acdb080957649a218ed8feac62c3bd0c16ee7bec18b07560ca0d185"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10134.json",
+      "size_bytes": 323,
+      "sha256": "86b1dc2223739b280209efe726e4692b25dba73a356b9bb1b83b13554886574c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10135.json",
+      "size_bytes": 325,
+      "sha256": "0699ce4577411cfc3732726a1b5a916a742f82d94f8336176578c433b5169207"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10136.json",
+      "size_bytes": 322,
+      "sha256": "bf365188a6af899f4a7196a86611e6bdd945dfb22cc459c8b004077fe98f48d0"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10137.json",
+      "size_bytes": 325,
+      "sha256": "8c9fe99c75cd4883aee7357d254d169fb5e44512c4645052326b9a406d3fbba8"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10138.json",
+      "size_bytes": 325,
+      "sha256": "db7f19b6aa662ed2abc4a12c3adcb3ada583acafca4ee427e532692de945ad60"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10141.json",
+      "size_bytes": 324,
+      "sha256": "5feba350ee3fddbb4b8361c6b614a4650e9227025e61f142aa56740c8be16278"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10142.json",
+      "size_bytes": 323,
+      "sha256": "1ca41bcf32e1bf4bc34abd545cc54b8040cf7889b7e6496e6d69d240dae97cf8"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10143.json",
+      "size_bytes": 324,
+      "sha256": "df9b750ed54d8ac236599703cfe055f2f337f1c577ed488e7ddf1545e55144e0"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10144.json",
+      "size_bytes": 325,
+      "sha256": "23e3cc97f40540de12b105d8ee114e03b14439647e5fd2766dafdfe1ffa99b38"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10146.json",
+      "size_bytes": 325,
+      "sha256": "4bcb31db575ff9ce213601e254dc259f223847c7484fb5f6d4582326ca913f8c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10147.json",
+      "size_bytes": 324,
+      "sha256": "35aa52a0a2d3e2dcf96281e9e8a145f935c4fc881d5da1a6ece4825d04f33635"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10149.json",
+      "size_bytes": 323,
+      "sha256": "85cde84686c91e3d5863e76194d0f0ac3f9b7fa82c656b92b3979a57727bfe7a"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10150.json",
+      "size_bytes": 325,
+      "sha256": "1a5295917eedca46d61bb321dac403429934da4d465d606fa917d95222dab12d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10151.json",
+      "size_bytes": 324,
+      "sha256": "97870c830e4cbcff47ff55709354ce0c8af5f077a36b0a3359f888e93df7a3f8"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10152.json",
+      "size_bytes": 322,
+      "sha256": "1d0c09ec7e30942cbf78b8d0eeb8efc125b3da3a0b2e197d06c4f52eb405a526"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10153.json",
+      "size_bytes": 326,
+      "sha256": "a95b1d88d75d7a0e13f47b0dc3bca54d1db41ff4b64673602a306a6e0faa45b9"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10156.json",
+      "size_bytes": 323,
+      "sha256": "7cf7ae9f9b79389edd2eec5f6d846899a1fc7dfd2954549475c7e5b08c7923e5"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10157.json",
+      "size_bytes": 323,
+      "sha256": "8e9c018515dfe24c9a3c03af223888dea2bbe878791e21a6493cac7c1d0f4a12"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10158.json",
+      "size_bytes": 322,
+      "sha256": "31a384071a83094e3f3e37725c14922949980420c96d61f1670155665e7635d3"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10160.json",
+      "size_bytes": 324,
+      "sha256": "9a29e5b7ead3dbc2979e119cb3cf6d8d5d6b81fa2992417851426988e787f4fc"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10161.json",
+      "size_bytes": 324,
+      "sha256": "81e5e3fb3dcdea0716395f6e85d030b83622249b3fb4f4873c2e2bded8b878a9"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10163.json",
+      "size_bytes": 325,
+      "sha256": "c9d58855d78d5cfe5d4dfe3ad7a0b209788894d9bdfc0c0379c896ba4c737ead"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10164.json",
+      "size_bytes": 324,
+      "sha256": "ecfd0b5400c077709e5f17e9ce5622a8e93c25c8fe3e23fcc59a3040940a3d95"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10166.json",
+      "size_bytes": 324,
+      "sha256": "81a3898fb57faefcec7c16ee02ac282335b7c9a2f74b10c3d0851cda9d73ca56"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10168.json",
+      "size_bytes": 324,
+      "sha256": "41ff4549db7ab175f134d8b9dc06a525946a493c41e999015e9ef75c41528d33"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10169.json",
+      "size_bytes": 324,
+      "sha256": "02c7b957f3d3541e5078e2265b2aa266e49ffbd250248263dacc0c45797edc10"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10170.json",
+      "size_bytes": 322,
+      "sha256": "b6ea9749fffb1694377e1777aed7a01d22d7bfd24aef11d2954f1d20d0ff193b"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10171.json",
+      "size_bytes": 324,
+      "sha256": "f435cee44addee40ea5ce7c7b7bdba2855402b07b11553f160de01a2d42eefff"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10174.json",
+      "size_bytes": 324,
+      "sha256": "a55abbc6c498b2242c5052018edd5761b76480e1f099e129f46cd536f8383319"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10175.json",
+      "size_bytes": 325,
+      "sha256": "22adcc7d957d37763d741f055133aa3d16d04fd595a3758d3d0b6829a1b1e67b"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10177.json",
+      "size_bytes": 325,
+      "sha256": "a9993fac55a9ebd30dd86a724f3a2b9057e06a3126c698034942ab811229a964"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10178.json",
+      "size_bytes": 326,
+      "sha256": "d88e0c8a43cdaa87e0c769c24ebc2d099e8c0daf139deca6971ea10b6bdf67ca"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10182.json",
+      "size_bytes": 323,
+      "sha256": "3a64ca6cb0327111600a5f8e18026a0be7e0f7c735789eb78ec6b1e7c7d9f97d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10183.json",
+      "size_bytes": 325,
+      "sha256": "9fff0f49e7cc05d520d709ee332a80a5031ecdedc06dc63d9b41c3cb4a14f59c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10184.json",
+      "size_bytes": 324,
+      "sha256": "de5255bf0023890413464c547819d82939daaa462a0232974a6b285dcff8f400"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10185.json",
+      "size_bytes": 324,
+      "sha256": "a188b6e891c5d8aaae9397e64c5fa4a829e4d62c649a4615ce0d0cb333ce1ac1"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10187.json",
+      "size_bytes": 323,
+      "sha256": "024298f1c5458e8294283f5a5ef3f5c3f709a573133309b8cf732728e7f8b66b"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10190.json",
+      "size_bytes": 324,
+      "sha256": "4d1f702f73173957caa47c26dff509ea0125cc6069185526a9d0cc5bf8365817"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10192.json",
+      "size_bytes": 324,
+      "sha256": "bb161f9444ccf9bba05606408408363cdc9b85fe10aaf78ecd0ce6276eaca34e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10193.json",
+      "size_bytes": 322,
+      "sha256": "080288b63074e2a166cef81ff5f13ccb30befc6c5486b052f250a9080f2742e7"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10194.json",
+      "size_bytes": 324,
+      "sha256": "234eb6b9e5b6ceee6449470c2b4bd6a6a3533e3a442aecd5ea09a5a3b6c36307"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10195.json",
+      "size_bytes": 325,
+      "sha256": "4711e10f634dd737b779066fff82b0899a9fea513d7bac3410b996ae065e0594"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10197.json",
+      "size_bytes": 325,
+      "sha256": "d5e6cc033ec2d8008fd8afb21edad6fe15aaf84857ea62297fb04b9626b2cbc6"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s3_Qwen_10199.json",
+      "size_bytes": 325,
+      "sha256": "069f3b88cbc814e2957c04840885f68a7069493bb5396c6d6bbdb71ba26cdff3"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10000.json",
+      "size_bytes": 326,
+      "sha256": "933dc25574bf8eb823a6aab2ac0f0e22d87f0f8a6a600f09758a8b242e750a8e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10001.json",
+      "size_bytes": 326,
+      "sha256": "fbcf51aefd878c388b566606d9fb567c5e4a3a7eb41f68931fd2bcc5aacf8eb6"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10002.json",
+      "size_bytes": 326,
+      "sha256": "af10ec62b633bdc83e40b52f8aded482097f7dc274bfc87b468d283f0213c0eb"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10004.json",
+      "size_bytes": 322,
+      "sha256": "570549d221c346e473fac46efa188bcdc1a54f6391c9a2c479c721420c6d759d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10008.json",
+      "size_bytes": 323,
+      "sha256": "8f02fc8394390465bc6599ead80038d243d6cba5bb6123a5935d054545dd3e91"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10010.json",
+      "size_bytes": 326,
+      "sha256": "89af14ecf323acd6836229d9cb57069b309ad61fa57d4cf84c6ff96b4355c6d0"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10013.json",
+      "size_bytes": 325,
+      "sha256": "b9a2a647d3aad82d13b4aeb39361c613b418aab721fd00860549c901fbbd8c8c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10014.json",
+      "size_bytes": 325,
+      "sha256": "a146262370093cfd5ce907f47d1a70b39a9a6bed43cf807d738c93df7d957715"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10017.json",
+      "size_bytes": 324,
+      "sha256": "8b4d26468d2fda527e7ce5420efe417a681f3613bd3c0a90f235faeff18cadb8"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10018.json",
+      "size_bytes": 324,
+      "sha256": "841d529d370078f0804ecb3c445433be1815377465d5615678a51d7cfc7254de"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10019.json",
+      "size_bytes": 326,
+      "sha256": "3592092b1c5d4d803eeaf1ec022626abaf70d2e9dd76a7e1d271846bbf747142"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10022.json",
+      "size_bytes": 326,
+      "sha256": "bae6b64d6118b6a182d38962c1ab560b09632b6f23a999e1f41f115cc44b9603"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10023.json",
+      "size_bytes": 323,
+      "sha256": "23de89093b009a4f8120b9dbadca8f984c78428941a31d2935db9d1b4b97cccd"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10025.json",
+      "size_bytes": 323,
+      "sha256": "fcf7f7b9f0079739c17195e51401ab466fedf9de075f460edc3ed257eda23520"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10026.json",
+      "size_bytes": 323,
+      "sha256": "484eed4688d18df14eebce77db23469f1e593935a008d337082d1922d28d4a37"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10027.json",
+      "size_bytes": 324,
+      "sha256": "787377e130d6d2f5bc009841ba1e8b8dc578af4e582922814096f073bae1d749"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10028.json",
+      "size_bytes": 325,
+      "sha256": "df7d216206df522878c65b90cd3b99274da3aa8099290c80a115276c93d88059"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10029.json",
+      "size_bytes": 325,
+      "sha256": "9c72f51bb10664f62304db2eb704fc28be949861dad515358aafaaae4768c99c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10030.json",
+      "size_bytes": 325,
+      "sha256": "b92cc36fc7d79e544bd5ec5aa2da3812ba56404934f1aa0bff0c689052dd6e8f"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10031.json",
+      "size_bytes": 324,
+      "sha256": "6862920f3a3c8a402fe57b1fc1205e9da90251cfa3e839777d3fa197d48fde4d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10035.json",
+      "size_bytes": 326,
+      "sha256": "66553fe64889fcf940341d934e6591dea7e57dec3e7d123b5fdf9d7a0e8e6073"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10038.json",
+      "size_bytes": 325,
+      "sha256": "21ea3b3a1c21445469e0e38d3cb19dc90772f720c11ecdcc0eff65994c032f03"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10039.json",
+      "size_bytes": 325,
+      "sha256": "0a9d30974b7e9a8e4ba8e999c5af32befcaf4ffd787692e866d1c81ab5c16278"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10043.json",
+      "size_bytes": 323,
+      "sha256": "d9e169d524ed208e4f12c4f9e7aad77ac7f55dd814f7f4e5aa6589e33275f03c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10046.json",
+      "size_bytes": 326,
+      "sha256": "ad99c9497de3e1310de8ded2d83a2ebe85b1b11ca8c15ff04d5d444488ab02af"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10048.json",
+      "size_bytes": 324,
+      "sha256": "59b51f9acb6a82d8943cf84b62b4e7fe97ca8914566ac62495c42b648bfdab0b"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10049.json",
+      "size_bytes": 327,
+      "sha256": "0afa45d10ddec8880127febc36ece048e1f3f295747982ec9484e8ab99fbc647"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10051.json",
+      "size_bytes": 327,
+      "sha256": "7296d2d175ce51cbe378d426d9084808a00b2427aa43cc8e43801f3f876417a4"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10052.json",
+      "size_bytes": 322,
+      "sha256": "e5e03b5c79e45cf714906cbc3edbe7e2ca4603f446ce32e86d1803ccedc02fd4"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10053.json",
+      "size_bytes": 327,
+      "sha256": "75a6f0b2825e4fe1ca17e8a504a1b1a78d6a70da8fd5cb02f8d73adf521fe344"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10055.json",
+      "size_bytes": 323,
+      "sha256": "974898f687f83438c7cfb2bb3fe456e7a4d2ad752a773103e685e3e9b3d46086"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10056.json",
+      "size_bytes": 326,
+      "sha256": "466a00f997c512857188713592fa3420cdedd51a1489c261c62e13e7b880f8bf"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10057.json",
+      "size_bytes": 326,
+      "sha256": "0eba8c5e7389c504a15edd502dc71cbe0678c5df39aeb9d53b4733c6bc0c6417"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10059.json",
+      "size_bytes": 325,
+      "sha256": "f854090f9a49b4d6e40acb0c3f518fa6d9962325ba0f10eff4db762db40cb407"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10060.json",
+      "size_bytes": 322,
+      "sha256": "c83bc81aa6514631b4961b88299bf24465e8ee47c244f098238bdf514c1e2dca"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10062.json",
+      "size_bytes": 325,
+      "sha256": "450d0e76317058703c50268b4d34e18c9d44d8079e19227aa804a86032176240"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10064.json",
+      "size_bytes": 324,
+      "sha256": "74f5e3f74249ecb073f786d1acfcd61ca7e9124e99c3987a5a6914fdc6123075"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10067.json",
+      "size_bytes": 325,
+      "sha256": "9083aeea4c628bc59328990b385995982fb213b2d595a13c301384a47e73bc23"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10068.json",
+      "size_bytes": 326,
+      "sha256": "b881944a152497ae780bd6947a2501202fad6a92c6f2295288a36f990853023b"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10069.json",
+      "size_bytes": 324,
+      "sha256": "afe0fd7230d786d5f46f5487547ec25f9cbdf62ead48e5782678a7687fe70b2b"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10077.json",
+      "size_bytes": 325,
+      "sha256": "21624366bd8275140aa0f371676960b5c5fb7e005140cb4cebf0f83811d626de"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10079.json",
+      "size_bytes": 325,
+      "sha256": "6168a3dc63ca22f128bce036f0d76c1e88c047bc18050a6a3348fd4de015188f"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10081.json",
+      "size_bytes": 323,
+      "sha256": "cf7b5169079f73f41e7aac613f5afda879d2355ba61c6dcf4b208001c509cd2e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10082.json",
+      "size_bytes": 326,
+      "sha256": "b68b28b0f8bef50a06777a42b579fefc57becd24e4107c1d4fa983cb63560248"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10083.json",
+      "size_bytes": 324,
+      "sha256": "9f9140a8e2d451431d50d1addbe367f3eca8ed0852c079e6d65a5ce2fa290afe"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10084.json",
+      "size_bytes": 324,
+      "sha256": "e6383346596018c33ef3caaa4b9c8b8011203560ba64a1c1ea87ff517127a11d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10085.json",
+      "size_bytes": 325,
+      "sha256": "fbddc9e553da3f10980d782d6f2f0882a56ab6eb63ed1853cea71e5749f7174b"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10086.json",
+      "size_bytes": 325,
+      "sha256": "b4eb6acf4f4bedc280c744112c428d2cc58811bcab5c0174de90e42cb4e50fa0"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10087.json",
+      "size_bytes": 325,
+      "sha256": "39f94534c5a15e4accd5be52d8da6901b5c204276cce8f611dc41e1ecc3001c8"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10088.json",
+      "size_bytes": 326,
+      "sha256": "b0d2118fcdf9a162772c8dcf6c89bafb267d0efa900ff251cc025f250fd22008"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10089.json",
+      "size_bytes": 324,
+      "sha256": "3453dfdfc18ffdaf5cb8e1ca705a7738ce2bb4dc636963ee11cdff6e8b9c009d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10093.json",
+      "size_bytes": 325,
+      "sha256": "ba911a2089700afcc379cb08ad7116d058c7f400a991cbedd2e5574b6358aac2"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10094.json",
+      "size_bytes": 325,
+      "sha256": "326a7655085ab6814d52b5570c64b3e6afbc70b1545b77152b3332f8b40d46c5"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10095.json",
+      "size_bytes": 324,
+      "sha256": "334aca1c3e2079c2a514efdb57e1f06470fac7079ff17bd2d78cfb2de6374a48"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10096.json",
+      "size_bytes": 323,
+      "sha256": "7a4cfdcffb4bfe25db4ba32a10902016918c5c1e6aa8f848aff465b2016fbbb3"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10098.json",
+      "size_bytes": 324,
+      "sha256": "64b0c485f1f61b9b2c840d9b203a902830a637d8dd3ede86c2ef663be7a1697d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10099.json",
+      "size_bytes": 325,
+      "sha256": "5246007ed32c0af79d15e072ca1ace4b0dbad5736fa751b0e3f09792b2a54faa"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10101.json",
+      "size_bytes": 323,
+      "sha256": "0493c503cf51aa1b35732c30a38a586d04c513bb6dd04a0065306de41bc3ca81"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10102.json",
+      "size_bytes": 325,
+      "sha256": "704ac10abe2803b0355046a87ca9392fce1d907498d17ae8ed339eb06bd0d72d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10106.json",
+      "size_bytes": 326,
+      "sha256": "11f7d5c4a18e6180adb45f7d5dc6e7b5c0d253c19c07d6b666179e26f7c4f58c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10107.json",
+      "size_bytes": 327,
+      "sha256": "8ed2c430bddce29755557dff1ac002c0c08f8a73b2e404794134dab7971de37d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10108.json",
+      "size_bytes": 324,
+      "sha256": "cc6f055eb7dd0aecf9d22712f700f8be8b23c9016112481c76e058ad51b232c1"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10110.json",
+      "size_bytes": 325,
+      "sha256": "c354aefc4556b119cff66de930074e186125c28df811aff255b87ab0b7e4f131"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10111.json",
+      "size_bytes": 326,
+      "sha256": "ee57aab1989e247d1bec1c5eaa9946335ea31552e46e0bc85224a4832d404553"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10112.json",
+      "size_bytes": 326,
+      "sha256": "dd43fa6a0188cb291eb5feb3a209f04c0946b159bba45e0aaf9d5ddeb890da61"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10113.json",
+      "size_bytes": 326,
+      "sha256": "f66152c616eb5b0f9eebb13f315da87e45cdced88c38992c9d82a1c8f27548a5"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10114.json",
+      "size_bytes": 326,
+      "sha256": "3b167b387a1d3390d3e19bd057c5181e217de1a852ac9b3cc9e8da65cd55b10d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10115.json",
+      "size_bytes": 327,
+      "sha256": "d1de6f0ff42c808d7be44d7806889112de7c305f594c8d3f9e2b08dfa1a17725"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10117.json",
+      "size_bytes": 326,
+      "sha256": "2a182057e6a5f37fe0250f40bcff4693d77266a6eccdbd2cbd7bde622d334d1c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10118.json",
+      "size_bytes": 326,
+      "sha256": "7e472cd16a4149338877e1a4ea94db57b02c946760f251ff98be6b80cb6fe708"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10119.json",
+      "size_bytes": 326,
+      "sha256": "dc671342946a52b1226bb779238fdc7ca87738659f46289c1677650c9b3f3026"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10120.json",
+      "size_bytes": 325,
+      "sha256": "d8dd41867a41dfddc8261e9f37efa48a1430379545a660a08c144599676f30b2"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10121.json",
+      "size_bytes": 326,
+      "sha256": "4da560339d15233979e04c0193212bbbf35f07b002354117c39fffa6466b6f95"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10125.json",
+      "size_bytes": 324,
+      "sha256": "39bc2a33ddf08603e6c8de25c9bf5cbb5e886c088d2b4cfd13210a1ce37420e5"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10126.json",
+      "size_bytes": 326,
+      "sha256": "6ecb671045f68205276571c63a84072c919f1678c01f82ba89eab84b63876d9f"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10128.json",
+      "size_bytes": 326,
+      "sha256": "9d34a66c7f14318c5eb5d16a089634233a2847b7b1d6fdd04acfe2cc2bc93561"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10129.json",
+      "size_bytes": 325,
+      "sha256": "bf52b8bc73a007288a0e982a1f2558aa40b465064b75781d141d2a0e0ea00bd1"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10132.json",
+      "size_bytes": 325,
+      "sha256": "88a8f390f2b8c7ac630fede6f26abf4825a21d56cc595b2da7ca7bc121c723cb"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10133.json",
+      "size_bytes": 323,
+      "sha256": "90b392b95cb313e175ea9a2ee881b3759367a15d6eec901fc8ceb1e4ae8e49f3"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10136.json",
+      "size_bytes": 326,
+      "sha256": "c27d3720dc71272b9611dc803608d61eb9f660410c230b1c3fddc9d344089409"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10137.json",
+      "size_bytes": 325,
+      "sha256": "4c2619706a24c9e3f12ab16edc80ffcae2175b5ed9e747a469bc796edd7ed94c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10138.json",
+      "size_bytes": 324,
+      "sha256": "03984b1ed828e27f090aaa1db75d92d9dd2162de6efde010e30e4e07932d5f93"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10139.json",
+      "size_bytes": 327,
+      "sha256": "99b50ef120f59a671f09060b9b33c0d4581f4c73573d8f413a5eafd94ec24790"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10143.json",
+      "size_bytes": 326,
+      "sha256": "64c746ece2a4570aeb7db4f9a156c270a1d40937b156ad0a2b6f5f0b74f9bf19"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10144.json",
+      "size_bytes": 327,
+      "sha256": "ad1b553fd05a4a8fcd43c54f53e39e10cf9cbbb50a67a06d7e0696a5ab442fb7"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10145.json",
+      "size_bytes": 326,
+      "sha256": "8d6a441d51c994551c11737208424fb6e09bc6f8573badfce957909419db3edd"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10146.json",
+      "size_bytes": 323,
+      "sha256": "7262744ada86a99d9b54dc7680c1e63119cda4e3f65f52acfea6fd3e1006fe7e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10148.json",
+      "size_bytes": 326,
+      "sha256": "ae78656c206e309162790ab0cd68caecc539c4a28abe4967839772f34c89d5e6"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10149.json",
+      "size_bytes": 327,
+      "sha256": "bc6484bd8a565a2c7a370ae6caf3400216ae9c9f51d84e847254cf146074cf73"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10150.json",
+      "size_bytes": 326,
+      "sha256": "56c05c7b355dddc892c439eaa0823d20101613971160b7314008e43c748064ef"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10152.json",
+      "size_bytes": 325,
+      "sha256": "42d5f65380610bab1538e14504641fce34b36138d2f185d71c0c1f4932b2eb89"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10154.json",
+      "size_bytes": 325,
+      "sha256": "683aff525710e30532b868a9fb9cc0d5d5195b1cb3faa2fa3b3528a95c8307a6"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10157.json",
+      "size_bytes": 325,
+      "sha256": "95b07a80aee3b5c29e0dce060f0e19ec99182cd8e8c130faf3f2817258c46500"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10158.json",
+      "size_bytes": 327,
+      "sha256": "aae419692cfc7e058b34763d384f377fa518912a49f74adb0fed94c6dfb83be9"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10159.json",
+      "size_bytes": 324,
+      "sha256": "81b15428d9c542ed0c62a20e2985497ffce054bc990f7bcb46d5cf7795631242"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10160.json",
+      "size_bytes": 323,
+      "sha256": "bda2cbee957ad7814e779a4b6672719166dd51a83dc8bc9e2e1a176f5736fc70"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10163.json",
+      "size_bytes": 323,
+      "sha256": "ddc4bdbabae51479549843f65ca383ec830b852f5c6811e957fdee9e1aff55dd"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10164.json",
+      "size_bytes": 324,
+      "sha256": "1ce15e593277593100149c75b333498345c92b8428a7792baacda7f67e7d1dd9"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10165.json",
+      "size_bytes": 326,
+      "sha256": "7e7766b07b9a7e921804e738557490d93abbc19d4416da98d207fe168d19e89a"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10166.json",
+      "size_bytes": 326,
+      "sha256": "065d886b397d26f106de0a24918c22a37c1d858cf3898148efa5991765e71c3e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10168.json",
+      "size_bytes": 326,
+      "sha256": "d968230382b42fe35b899da8ceae85dd9bcc398efc9c280d38d2756986c61f26"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10170.json",
+      "size_bytes": 324,
+      "sha256": "193bb57d98ba064558deee73275f7960f536c15339db86e1413fea660dc240b5"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10171.json",
+      "size_bytes": 325,
+      "sha256": "755a8aa5a031d6a6ebefd1765fb9e0429771701afdf6b3580ae7135df01489f8"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10173.json",
+      "size_bytes": 326,
+      "sha256": "68f563f47921ebadddc8a4ab603e736affa56289a461c31405d28a5452bc377d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10175.json",
+      "size_bytes": 327,
+      "sha256": "510b87c08d2f898c9086551e2d5d877ac3ac027c5cdb77cb6fcc2cae2489f818"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10178.json",
+      "size_bytes": 326,
+      "sha256": "f83ac75b4119031893d410a1aa103c3ecde6c9b2f1a23702e5ea39418729c649"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10184.json",
+      "size_bytes": 323,
+      "sha256": "778d71cbb7e4aae67823d42308a49b5c3117eff116c4ebeb2150a251f84e9cc2"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10185.json",
+      "size_bytes": 322,
+      "sha256": "09988caf561d31798404d3f2b77130788003ef81f7b2c9e5f99c1fbd35aa465a"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10186.json",
+      "size_bytes": 326,
+      "sha256": "fba5a655d7959ec9782d008113f0b33d3b6aa874c63b12c6ab073c2285fbd38c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10188.json",
+      "size_bytes": 325,
+      "sha256": "1b3b7d38efa9bcad128673af08c0df739376bc1db3f204bd26f97c0861d6b660"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10192.json",
+      "size_bytes": 326,
+      "sha256": "10fe33bac858836c35d46291eb7d5ab24ce61521ff3ffa870b0fbfffdb591ac9"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10194.json",
+      "size_bytes": 324,
+      "sha256": "3cab56ad6a4323cea0989417b6e17814a7193697fbf333178ba47e0f50050a19"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10196.json",
+      "size_bytes": 326,
+      "sha256": "f816aed1ae9722081a4a38ae782984863c3c29c0a79180483671d3d15a88d5a6"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10197.json",
+      "size_bytes": 324,
+      "sha256": "738c3318b936a974f4fd0620ac890ffdb6b1aa6353222df278562e31ee6e8fd8"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_GR00T_10198.json",
+      "size_bytes": 324,
+      "sha256": "4ca0bfd6d4a911525f32f2e084f74cd390457f4616e1814135c4ffa1214599a8"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10000.json",
+      "size_bytes": 325,
+      "sha256": "310b213afdb988f9c2e93caa536679c819f177cc2d5d49aa5d95681c361e310a"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10001.json",
+      "size_bytes": 324,
+      "sha256": "b0bf71980d65b8512f3d98ace866b290cfd375bf493c9489bdfff4bac8930790"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10002.json",
+      "size_bytes": 324,
+      "sha256": "f1e76a86da54a69108aa74e2fb699941996878f6c90ce092837afc772717837b"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10004.json",
+      "size_bytes": 323,
+      "sha256": "b36ccd8537e6d24bc94381c684eb99306d0239f9993a4939db06b500c30ae8aa"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10005.json",
+      "size_bytes": 322,
+      "sha256": "24f67c3c07b342aa3597301c195d2ba8453fa555247d6d32f1692df61964fdd5"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10006.json",
+      "size_bytes": 322,
+      "sha256": "522d4163484382cc50fed2dffb419f96309cb8c6bf9ed8c180f4e2d418e47216"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10007.json",
+      "size_bytes": 324,
+      "sha256": "4e4859c7748446a9b636515fa3e231c1605a79662707b3dd59c3080592adbdea"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10008.json",
+      "size_bytes": 324,
+      "sha256": "79ff55f3eebe74c1f3bb391954db58daf7fa8919fe040291c23d84817a5b89c5"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10011.json",
+      "size_bytes": 324,
+      "sha256": "fec2d68f71fa16f9d44d69ab11253d49c527b3315f907a4f6c4586cc1fcc158e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10013.json",
+      "size_bytes": 324,
+      "sha256": "71c1190d7b3dea157a7539857ff82b10cd81a102cb13e8c41268491a894fbb39"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10015.json",
+      "size_bytes": 324,
+      "sha256": "716abfa8dc3d0c204ec3b0b0c7e3c9052aaf09a4d3106871de7e938732c30fea"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10016.json",
+      "size_bytes": 324,
+      "sha256": "f68089ac86f2abf6f6b30cd6e30abeb14e28e5980a322a8baa7e337ce2b48a0c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10017.json",
+      "size_bytes": 323,
+      "sha256": "8711fddbdd5f8eaf3ac694945ba646b5efdf1f69faffa6fa00d5e4694b10dfeb"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10018.json",
+      "size_bytes": 326,
+      "sha256": "5884d09a79e8636ab7ffc165f9cac77bff44592d001602b1e3847c43d65407f3"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10019.json",
+      "size_bytes": 325,
+      "sha256": "2c2f689cd79e432b27e535e5d34f76e8030252bdb3808b0a5d6e79dff97224c6"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10020.json",
+      "size_bytes": 323,
+      "sha256": "84e05350e96558bc5a775be0eeeeda72a1f8ee0761a6f54d90fd539517c2389d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10021.json",
+      "size_bytes": 324,
+      "sha256": "6dfd8d6af929ebba3c4018561dc38812af2a6b18f4a5b14cc4ddfedbd6e6437f"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10022.json",
+      "size_bytes": 324,
+      "sha256": "29b4f7c07753c302d85c6d9d1b486c762bb7247826a225c87bebfbcdbdbbc934"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10023.json",
+      "size_bytes": 323,
+      "sha256": "0aed38c509b543dc77d0f69f30a1deb98db8e84969bb9669354d6dd0594b6f49"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10024.json",
+      "size_bytes": 325,
+      "sha256": "ef5966863a2ed38939aff2de05cf3140314bd4e2b86dfeab06af39255cd741a1"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10026.json",
+      "size_bytes": 324,
+      "sha256": "f3afb8a0dc6be7ed529fd1eea3ce867e28755b0957ebfe87db539e546d9d1c54"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10027.json",
+      "size_bytes": 324,
+      "sha256": "d81fefa10918c6a29b7342b24c2e3ef022199c41432b96eecce4e139afcef853"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10028.json",
+      "size_bytes": 322,
+      "sha256": "c606b799a419ee698fba4599ae32a50f88688c9d71d0419ee621f3a9a4c9bd3d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10029.json",
+      "size_bytes": 324,
+      "sha256": "304e9913f0767085609f0e9bc26ce9da65faddb0eaeba7203aa099c3a6967331"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10030.json",
+      "size_bytes": 322,
+      "sha256": "f1908c7fbd56bab4a79552883dc485e335ed3eecafb341d50a102c597889c729"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10031.json",
+      "size_bytes": 323,
+      "sha256": "b6cab4c6ee7d380179e79e690dd02be4339abf678b1e049d03a9814646aedcc7"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10033.json",
+      "size_bytes": 325,
+      "sha256": "b5b4b723100737f8b65e7ff0ceb20682165d84aead89d85529df791e8e2e5be1"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10034.json",
+      "size_bytes": 324,
+      "sha256": "125817235980fe5b66b5a65dab9fc9140d81c41efe02c4772f3446f4d7e97062"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10035.json",
+      "size_bytes": 326,
+      "sha256": "c17bea016ab19ff8dc02a4659a7d681e8c0ccf0d9542b5c038e6c0c4c0c70da7"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10036.json",
+      "size_bytes": 325,
+      "sha256": "31093c834820fd3b2ceca2ccbbe14c97c291ba51beeec09daca412a24cca8c3f"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10037.json",
+      "size_bytes": 325,
+      "sha256": "efa9d1702defa98f8c401e1e235d47837b0d6237bea0df2a50a87e2f274d4cf3"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10038.json",
+      "size_bytes": 324,
+      "sha256": "60be7bd54be29e3df377de3b9d1c861ff6c3b5c519f181d8648c1e45c32c4cb3"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10039.json",
+      "size_bytes": 324,
+      "sha256": "20cc9e3e9cfb218bed73ed88b196f463ff306aeae72c792b21b8dcdf5b3632ba"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10043.json",
+      "size_bytes": 324,
+      "sha256": "bdb83d2c6a746eb5299367c8e92bb5c80e2b125430862fdadc0cc8d36bb078ac"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10044.json",
+      "size_bytes": 325,
+      "sha256": "77a3c3733a3584b30173eeeac492f7d867d3711514f024499c1f4c8e6d1e4a3a"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10045.json",
+      "size_bytes": 323,
+      "sha256": "cb081140cffb5de208282177e9b777b18f6316c20541e43bc8bc39dccf11ad86"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10046.json",
+      "size_bytes": 322,
+      "sha256": "d4b5454cd6431c6c92716898938551c6ea6575069acc29aeabbf78ee2b052e18"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10049.json",
+      "size_bytes": 325,
+      "sha256": "b7b36d92b0d8f1693c5f2ce72caa9932d93c0aca8cc47f0016008787d3dc92da"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10050.json",
+      "size_bytes": 325,
+      "sha256": "b5a04bd145a13d94de1d63181100b0ac99362379d77bd8ea16522310e28f5a19"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10051.json",
+      "size_bytes": 324,
+      "sha256": "6ff62f46dfd7169943bcab33671b5bfe39c6b61d2dafd69622625d46c8d1210a"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10052.json",
+      "size_bytes": 322,
+      "sha256": "9c7f5150f2b039739cbdeb2550d618c39c452b85597bab4cd47e59ee4f619d7b"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10053.json",
+      "size_bytes": 323,
+      "sha256": "98015dcd4e62d3affd0424f1e2b877c0c51a16110a3b1fac0ae36ca53fef663f"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10055.json",
+      "size_bytes": 321,
+      "sha256": "3c13db83bd0fe42e41a33d18d932fbf3001725d4f3b2e394ad15e47e439297bd"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10056.json",
+      "size_bytes": 324,
+      "sha256": "539fe65a0b42cc2e552d99424e9ff6c02493c3da63a849d9230de522d09a7e5b"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10057.json",
+      "size_bytes": 324,
+      "sha256": "6c8021b313c0e8681e180ff41de6cfefb932b40f9c12547ccbd32921063d296d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10058.json",
+      "size_bytes": 325,
+      "sha256": "1bdb61ea69afd24a53c9078baccae9c7b3f72c18116baab25d1ef3d3934e8491"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10059.json",
+      "size_bytes": 324,
+      "sha256": "0e9a419cfcbd1fbea297ab06cb729b621ffa4e630efdfe5ba26581c5901078af"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10060.json",
+      "size_bytes": 323,
+      "sha256": "9ca91eb0e9373ceafcc6a6773925af353e244678081510a70a6418856d88b6bd"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10061.json",
+      "size_bytes": 323,
+      "sha256": "36635d1066226edae2d999b16ceeab5392e0f865be379b2604e1f6a3f3cf3177"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10062.json",
+      "size_bytes": 324,
+      "sha256": "33d10b0aee7e6b09f9d18c13d7d8b56f80f9533889f4497bf4098406dd33d3e1"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10063.json",
+      "size_bytes": 323,
+      "sha256": "493269a9bafc60a7688cce465e3690c0d63cfaadce1b4454aae65c751acf9efc"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10064.json",
+      "size_bytes": 324,
+      "sha256": "9e853f2d2245a434d1f088c032dc98114b8496bb126acdc538d18d01bc84a8f5"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10065.json",
+      "size_bytes": 325,
+      "sha256": "c8ba4d8ad542d659475bfe24beb49b023900dddae5f025b2fcac38e63e959d39"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10066.json",
+      "size_bytes": 324,
+      "sha256": "9932665b23682df9cb31759acd3ab1e932320698f750a12916f23260f273dee0"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10067.json",
+      "size_bytes": 324,
+      "sha256": "bcab320cf381188415ce4adf630e5277a3d02a564e169df3bf3073062cb019a4"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10068.json",
+      "size_bytes": 323,
+      "sha256": "7bf17e903105e074c7b3d6b9c12fbabdfab95d80d5689a26c8acd384b6fd85e1"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10069.json",
+      "size_bytes": 325,
+      "sha256": "fcc8f1edc827dd6e87efbabcbd8723bf4912acb09472011100513557676b2e19"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10070.json",
+      "size_bytes": 323,
+      "sha256": "f72f0faeba780e90213d4658da7e6251dc61c96ae217a3fab933d7d10dfcb35d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10071.json",
+      "size_bytes": 325,
+      "sha256": "11e08e49187d885ff04afa16e0f693ee36ffe44dbc6adb5cabe7816e32e3a403"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10072.json",
+      "size_bytes": 323,
+      "sha256": "04c6c9145f85daf54f31f3bfa42a79077450cd43fc54d38684ebeee82918c95c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10073.json",
+      "size_bytes": 324,
+      "sha256": "33ec47caf705aac417ee326ab18e5518781711c78f53073208ec545b2888772c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10075.json",
+      "size_bytes": 324,
+      "sha256": "e8db4195c6bf3a4f13f6a21c8e125ada83dd22efada023da1879c03e567358a0"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10076.json",
+      "size_bytes": 324,
+      "sha256": "d2d6b8a19fff72ad6febb30b702e98c72f06c4b3ffed6b74954fd786cc10e1a6"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10077.json",
+      "size_bytes": 323,
+      "sha256": "f744a9f604ec1dca8ab18c3045a811b83cde2fd18d82eb05504d16f937fce1d5"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10078.json",
+      "size_bytes": 324,
+      "sha256": "d178f3cfdc08ca0601a6746fbb2d48a7c8a7d5834925416f6c82af7b32dd9cbe"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10080.json",
+      "size_bytes": 325,
+      "sha256": "89ff69986993ab40efbcec253cb01468357a14562503880182f16672f1a7b68f"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10081.json",
+      "size_bytes": 322,
+      "sha256": "29e4aa8985bff4131eadf7e7efebefcdffcf3f78561acd785ca56ece75ffc0a8"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10082.json",
+      "size_bytes": 324,
+      "sha256": "8146c5e6aaf7b3819ea5511b5fc7aeaa68988f7bd6d8fb9550915bbaa95933da"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10083.json",
+      "size_bytes": 324,
+      "sha256": "6d9a8069d0bf4090489eed8690ba48bff432750718c46a8fa5c92dacac52b0b5"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10084.json",
+      "size_bytes": 322,
+      "sha256": "05e805c99c648870cb66f1fa79f0251dc85bf96b0f7f4af75a6a608ee65dc639"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10085.json",
+      "size_bytes": 322,
+      "sha256": "132016bb3f5182c6e736f1a21528f96ab0e52f5d3491fe93086cf33a8691f817"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10086.json",
+      "size_bytes": 324,
+      "sha256": "6f0b8a2671a19261ac74032b50a6b5df96efe6383ad5daac4c75aa3f12659232"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10087.json",
+      "size_bytes": 324,
+      "sha256": "2b1c3701c27cdd5b115b9ee53981a4bf8a8108c934ad7f30ef0d4119b2e5360c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10088.json",
+      "size_bytes": 325,
+      "sha256": "5d0cad32524ac691c4dc1ce05ebafdc1c82d6b222b5327f431b677b97001b6fe"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10089.json",
+      "size_bytes": 321,
+      "sha256": "45578737457cb0c7ed9fd0142b25a16731f947375643d88f0d5ab31a116a5407"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10092.json",
+      "size_bytes": 324,
+      "sha256": "346cf13fab7f37e38eca3f3d9a4d27990368c3e309c10dd5714ca366fe50248e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10093.json",
+      "size_bytes": 324,
+      "sha256": "87d5e312531ccb323e956465f269b61497a898285a96dbad80dad2f8c338c387"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10094.json",
+      "size_bytes": 325,
+      "sha256": "2da77b5a2301ad2e79a6740fe921912322ed464989187a8b037c9d78ee8ae02e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10095.json",
+      "size_bytes": 325,
+      "sha256": "5475914888dd70db7a38e95be16d15df66269f724310bc14b2c0898f3ab03d87"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10096.json",
+      "size_bytes": 323,
+      "sha256": "773b8dd743fd7cf9f8f31cdf6554cf74133332eccf741a099fb1912e9fb74882"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10097.json",
+      "size_bytes": 324,
+      "sha256": "170cf4106b871a91485004e3132665a3dc5db32269ce646d73894a4a09e4b495"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10098.json",
+      "size_bytes": 323,
+      "sha256": "286dec7a25909d6aab9e3de2c4676aebcad60ec44a3a1c9c6dd98408217e4f60"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10099.json",
+      "size_bytes": 324,
+      "sha256": "c5f905cb8ad85e431e84d434276c3d3606a96d49f0b0476e10d3e746ab242d4e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10101.json",
+      "size_bytes": 323,
+      "sha256": "6ee8976347ea79819310aac3318b84b19518720406f8ce0f1fef1ac0da437cfc"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10102.json",
+      "size_bytes": 324,
+      "sha256": "78d871b6b69139bff862c493fea166142e19aa6ba6b4948f6dd23847b6d39d7b"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10103.json",
+      "size_bytes": 322,
+      "sha256": "f5efbfc8f164d65ce219ce63822d9007386de146d2ac65f9f8e1473275fcd8c0"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10104.json",
+      "size_bytes": 324,
+      "sha256": "8ae0b067fdf682989171ad5749711d261fefc518d4f153ae7f51be2d8a2ea88a"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10105.json",
+      "size_bytes": 324,
+      "sha256": "793ccbd3fd1360d0361b7ca6347781af90aeeae9a77f0f8c68f8a3701069047a"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10106.json",
+      "size_bytes": 323,
+      "sha256": "ad57a25c48acec98856613a6a12703f6dfdeb045eac459ccf977b3007e88ebe2"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10107.json",
+      "size_bytes": 325,
+      "sha256": "a56458a4aa516cd8fb45061af86c2330bf6dd8c1ef7d42b779c034dfa191e570"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10108.json",
+      "size_bytes": 325,
+      "sha256": "cc077011b30639a4eed0d72b757ec9d947ed80b4fe39e2fc51f35bb0f7bb12e0"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10110.json",
+      "size_bytes": 322,
+      "sha256": "7c1cffae62e095e2fcaf05744fd394643cbdd0885da170b11987e910546b1ce9"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10111.json",
+      "size_bytes": 324,
+      "sha256": "b53d1ad50b16c24625c1061c7b84ca235db515bcb14eed98bf6f1f75fdd2b943"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10112.json",
+      "size_bytes": 322,
+      "sha256": "c54ca43a9cd871d6d86fa48841e006320d2de1bad1a904056b3aaf987124e905"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10113.json",
+      "size_bytes": 326,
+      "sha256": "43ba090f60e7cccbbe85309f41655762cf297653e505b6ae4e30d35aff41fb01"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10114.json",
+      "size_bytes": 325,
+      "sha256": "37c9d401be38bb87795a8a7439d8ea6c5a1af2f715af021cd546bddc09fc8628"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10115.json",
+      "size_bytes": 326,
+      "sha256": "e2c46c7851e5021bae3dc18f5645c7df3a19e31f1522db19bad92b61e9f17b21"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10116.json",
+      "size_bytes": 325,
+      "sha256": "be7e7e9d00c24805c6105d60510ee98fbe731d4c5a1849678bd17c77c5e7475e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10117.json",
+      "size_bytes": 322,
+      "sha256": "9ea96bddcf4dce8ae987797f03ac2b4003b494c1858d582d81ff86d629f92122"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10118.json",
+      "size_bytes": 326,
+      "sha256": "1a1b8da9a54f1981a996bd0dd49be3e7145694e4c5b7b524f3a6e40b2165c09a"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10119.json",
+      "size_bytes": 324,
+      "sha256": "f903638da5ec7f9f19942b9b061825314834cefa4df9077099e6ec11eee82273"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10121.json",
+      "size_bytes": 324,
+      "sha256": "fe3f2225d2b8aff3d9a68dbf61098ef46f9c4fbcea9dd56c08e0de4707e51da1"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10123.json",
+      "size_bytes": 324,
+      "sha256": "0c132d39918a32ee925c88181d44d236a971e84a351f91a3eb33f545c1f037c5"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10124.json",
+      "size_bytes": 325,
+      "sha256": "ddc9e3340d1f2a46dc00cf0a73c17f005b0bc72226f18a0d3c38d6cc82e9c983"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10125.json",
+      "size_bytes": 323,
+      "sha256": "722b2c54e9acb0e800d5e9d632a7a9956ffdfbde9f7be1d106b3f929fc4af7b1"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10127.json",
+      "size_bytes": 324,
+      "sha256": "02a4b985c527f9e378dcea4ead82572a0fdef701b500328878f8901a5410f2a0"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10128.json",
+      "size_bytes": 325,
+      "sha256": "b46ffbf67729bf1742a10efae0b659de2f7f41f63a4989d44d2d6078e4bccafb"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10129.json",
+      "size_bytes": 323,
+      "sha256": "b6d2057d7582a05740f3ee5390205f2ba1ffb3c773db61a4e7afcb4a3baea8a6"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10130.json",
+      "size_bytes": 323,
+      "sha256": "c330bf3d0c0381ff7ab38a7cdc18afd1013a957e2bdffab4020a7f480afd0668"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10132.json",
+      "size_bytes": 324,
+      "sha256": "36bcc2913d92f1b8a910f9215c760266bfe90a83821e11ca59f4d820f58050be"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10133.json",
+      "size_bytes": 325,
+      "sha256": "3d27abe6a416e8f5006b9468139700ac65bbdb3ea46067e8a17077b70abe8484"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10134.json",
+      "size_bytes": 324,
+      "sha256": "7fd5a02cee80dd9f792035cc9bcea3561c72b4f8c26a9300b54745094a85fb23"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10135.json",
+      "size_bytes": 325,
+      "sha256": "c88fd1ddce3a52f2b33e8361fb6e41f82f8fabe7b7be6e429ce15fde0f0d40f3"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10136.json",
+      "size_bytes": 326,
+      "sha256": "366f153d57362acebcd213cdfd3e360c38dfe292ecab85e2dae9268bfcd215ba"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10137.json",
+      "size_bytes": 321,
+      "sha256": "519ed31f651f4cbd60a3e697a73302469c59b08c168dc73f630ecad1cc135a0c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10138.json",
+      "size_bytes": 322,
+      "sha256": "d37e7dc52e04749e6df63750bb456e983997dbecff33bacd5d0c89d7fcd9623d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10139.json",
+      "size_bytes": 323,
+      "sha256": "feafaee077132d225553ca2c9fd863a9a762433aab92649d7b48abd12a7d1fde"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10141.json",
+      "size_bytes": 324,
+      "sha256": "de11b0e0c1afd81a59f259e7cc32b6d14e2dc2fa824f0ff2bba85523f3edc64e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10142.json",
+      "size_bytes": 325,
+      "sha256": "41244a6facbafaa5a061640c263035fc81f23a9545f9ef13aad2f3bd55cb0dfc"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10143.json",
+      "size_bytes": 324,
+      "sha256": "57a8252f9a61b620b9f30d070c09eb0e85cf856d1ef3ae365a2f1d2c18c07944"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10144.json",
+      "size_bytes": 325,
+      "sha256": "f4bfccc5240c5bc18479a58e43d7e8cfefaf83522ece1e4b03dd2d8acb00c95c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10146.json",
+      "size_bytes": 322,
+      "sha256": "9ce289915ad6abf8bac49de0c492f57e298b85cb6756a3d377ccc58651e48acb"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10147.json",
+      "size_bytes": 325,
+      "sha256": "7f074562aa110ec32323d74001e5886008a342eb39363f5e4e447cd4c6409fe0"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10148.json",
+      "size_bytes": 325,
+      "sha256": "70ed57f10c7460fe8c3760286d43271ded9415cb578bb6c559a291cf17effc4b"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10149.json",
+      "size_bytes": 324,
+      "sha256": "15b9358df6ba5a167ae8a270984fc9a8b19f5f38bbb30667a86ec2ae91d7e8b4"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10152.json",
+      "size_bytes": 324,
+      "sha256": "95447a4c97c88e2b458d079ddf41810df12e09bb1ffbc6c565e26790b6260bec"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10153.json",
+      "size_bytes": 325,
+      "sha256": "26e87241d063fe649ea71f318d4de41f0c775341fa9609eb147d2fba84feeb06"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10156.json",
+      "size_bytes": 325,
+      "sha256": "cf7020e88f9669154e10d63fd742d368e8c3442863dec964e09a7f52176a0331"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10157.json",
+      "size_bytes": 325,
+      "sha256": "d5545dbee57c04a0adab161bc9271fdeb9ad88475dbe23f3327d242ab11b519c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10158.json",
+      "size_bytes": 325,
+      "sha256": "e6ce28f0168bb28a02d74868b344fa65d40ba6c7ab9e6458ddeb0ac2b31abd75"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10159.json",
+      "size_bytes": 322,
+      "sha256": "01e59fe7adcd47e274b648f01693f99e616d57209c898bbffa850822731eccc1"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10160.json",
+      "size_bytes": 324,
+      "sha256": "520cac38b28a95af8e170d0587e3391c8ffad62fa619e65d9f1e857a3c7de4e5"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10161.json",
+      "size_bytes": 323,
+      "sha256": "60c9b5bdcd333335afde8f7df313cbc3f4413210a8dbc6f7e83c521cc5c76074"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10162.json",
+      "size_bytes": 324,
+      "sha256": "58933ab4402d679bf9dfd28d944b2a350d8e5e8f29978e08a10a9053853d73f9"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10163.json",
+      "size_bytes": 323,
+      "sha256": "a756e340c366dea6a165dd2f88bf4e179c41efdd482e6c387b7ba12a22fe79e2"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10164.json",
+      "size_bytes": 326,
+      "sha256": "eace92ce863f349b446fa47c398629dbad44964968cf6186c46afbd7c56ac56d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10165.json",
+      "size_bytes": 323,
+      "sha256": "43bfa5627934a29d58f220e9d324c3da43cbf73c811c0973dd128c6d5194be23"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10166.json",
+      "size_bytes": 324,
+      "sha256": "1754bbfe706f82340663c4c6b19f7a7848f616581c8c6e520200ab56a8ed21bf"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10167.json",
+      "size_bytes": 322,
+      "sha256": "e0f16b96887d1bf0307e1ef3999962b22a044512005ee3487328c18e902283da"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10168.json",
+      "size_bytes": 325,
+      "sha256": "952d4ca95b196b13ace9c5305c2d204d4ce47bdcf59046a246078a0ac5ade061"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10169.json",
+      "size_bytes": 325,
+      "sha256": "0246a99771c7c5849126c8ca495ab610a19e2563dfc2e438b55596b75a00a1c9"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10170.json",
+      "size_bytes": 324,
+      "sha256": "09678c90bfa0f7cf261b96ab7e264ff2c149a615d1df9a9c5cedff4c33cece84"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10171.json",
+      "size_bytes": 323,
+      "sha256": "e541263e1ef823030bf6aacd7279c9b6854d5c816053c6d6ce921c6a3b5524cb"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10172.json",
+      "size_bytes": 322,
+      "sha256": "e26e7d12eb7012dfc92e0219b2589fd81ade39c9bbab94ddfa045cfb1a51e020"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10173.json",
+      "size_bytes": 321,
+      "sha256": "ea3a04a3de13c421d2051dcf91bda661c210e50d1ac763e5c1cb8e1f2e1419e3"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10174.json",
+      "size_bytes": 324,
+      "sha256": "e80c6d7ac3f45368ceaaefb9438c1fc74600012248e5f7d9d5b5a9c39aa7a0e1"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10175.json",
+      "size_bytes": 325,
+      "sha256": "ab1b759a1391ae7d5b693fb1eff3c3c6341e268741082c88b2ebdabebd779ed7"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10178.json",
+      "size_bytes": 326,
+      "sha256": "2611de75d9543fa650d31a1fc7b02ce599be9ca72a90af6ce0ea579f283c6265"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10181.json",
+      "size_bytes": 324,
+      "sha256": "6198022471156a13c441ce700a9ce04b246227426827aced0074cf62934e1b59"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10182.json",
+      "size_bytes": 325,
+      "sha256": "cd3887bfce347d0f04424e7270e9f0be3fe4a2d8aac9e05baa364edbe29dc008"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10183.json",
+      "size_bytes": 324,
+      "sha256": "e8f654e9ebc4991f5028efd7b6784ce1d2fd335a414a854e68e5465320240278"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10184.json",
+      "size_bytes": 325,
+      "sha256": "1ddc88a17fe15651554af4df8fd321ca5c411b71d16ee5a29cfc0c5a8eba6766"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10185.json",
+      "size_bytes": 324,
+      "sha256": "19d605255bdcb68f9ffb511bcc9f28b4d2600555b9379adf3d9f9e2992cb7927"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10186.json",
+      "size_bytes": 324,
+      "sha256": "830fdee41661bbbcc9e7a5eb6fad9d6f74ad3c0cee124d5fc0fb8bb7fae39f3c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10189.json",
+      "size_bytes": 322,
+      "sha256": "52fc61f86144905df92283c676b27fea4da75fc93949e4b4ea8b2ebe7a441345"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10190.json",
+      "size_bytes": 324,
+      "sha256": "f950fd500b1d64f204b4622fe181b1fa7d0d0c4bab4d988327ff83ad54b8fccb"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10191.json",
+      "size_bytes": 322,
+      "sha256": "ead5d413a6703964a31cdba130e84cec753dc0845bb1c3183d6f5aca53e9a482"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10192.json",
+      "size_bytes": 324,
+      "sha256": "aec76b05984f370f6d06b5b062d02d4de3afd678d0334fe502157c0f1e5702db"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10193.json",
+      "size_bytes": 325,
+      "sha256": "3a3466424443545201e38d4c737779f9e330d74c849e3f3903e7294fdda2170b"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10194.json",
+      "size_bytes": 324,
+      "sha256": "821f361de5b418b9f118a334cabfc77b16bbc4d76833ee418412a871088c4bd6"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10195.json",
+      "size_bytes": 323,
+      "sha256": "b82fae865f9dddd98760f5ec31e71738cb882f6565f1959e7a69ff8bf002a2f5"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10196.json",
+      "size_bytes": 325,
+      "sha256": "ef8507c1ad6cb71876a16a4d01761fdf24329246de862d5d0f83f5413f57447e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10197.json",
+      "size_bytes": 324,
+      "sha256": "90f1c770082a8eda04cba54a32cdf737f7c26f1cb70d247c0a663fc475970304"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s4_Qwen_10198.json",
+      "size_bytes": 323,
+      "sha256": "3bd6305d8a115c50ebe0e7a8eec0f153f12c385d3d374679b1b4687c9f2a12a1"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10009.json",
+      "size_bytes": 325,
+      "sha256": "9e9d42885c6205ff65f45f4de65279522bd43bcda307c0d6916542963ebcc542"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10010.json",
+      "size_bytes": 324,
+      "sha256": "1e358b8f044937e01a00fcf3c05f44a457d002c12692c3c09a1c074905a1afdd"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10012.json",
+      "size_bytes": 326,
+      "sha256": "3682508dbe6debc79a021b6d2d810fed8dc6addca328627b95b8805654afc2ff"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10013.json",
+      "size_bytes": 326,
+      "sha256": "1092ba3abf144f8b9d36bec992211bfada68925ef5ce0822653dee9da551ca76"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10014.json",
+      "size_bytes": 323,
+      "sha256": "3bcea6a615cf312dfff22d9a3b41b6bf766ad1c25df6cc005b3d61951f78f47e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10015.json",
+      "size_bytes": 325,
+      "sha256": "75b924f8b68ecf5fdae4b5a51fd73a28c79353f3e69caa52f6188efcb50b5dcb"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10017.json",
+      "size_bytes": 324,
+      "sha256": "575281658f963a729f3882908223c858657515fec067566c56e1017de0bc70e0"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10018.json",
+      "size_bytes": 324,
+      "sha256": "e88669b4ca0e39b24c5e2cb1c5aef638522609bd50d8914f53003a7cd2830351"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10019.json",
+      "size_bytes": 325,
+      "sha256": "b8a312420451267e80d9df1792b513e589038893a2d9ee964abaaad9c5745a2d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10021.json",
+      "size_bytes": 323,
+      "sha256": "51a37026333616ec446112dbd6e0e88165ce86d6145c42db237053177ae100c9"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10026.json",
+      "size_bytes": 324,
+      "sha256": "e3dec429f721bcf4e5d8b04cedcd370da7345e44757698d935d4c1a63f71eac0"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10029.json",
+      "size_bytes": 325,
+      "sha256": "41f86c2da614294ff067873b4dbaec6136000bb3f5c47848e881650514db3e06"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10030.json",
+      "size_bytes": 325,
+      "sha256": "9ac46e1ed1f38916a537d4a6e30782793d62286e761da31e09d396018de6850b"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10035.json",
+      "size_bytes": 327,
+      "sha256": "b98f6a483c598f2db04abc6e8fc3d6e8651e11822860f0e6a65a30e247e3c12e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10038.json",
+      "size_bytes": 325,
+      "sha256": "c324d9f6f0c47472fce352886c39c1f2abb8bb42f3fe91612cd66e4349837399"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10039.json",
+      "size_bytes": 325,
+      "sha256": "c458fba6308c9a715558fe7bf5b63b817ce2e1ab6040b572d479fd9e79e0c128"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10043.json",
+      "size_bytes": 325,
+      "sha256": "16bc2a5cfcacbddc01d665fd2b0b5cfe271602fdd22ca182c9be3fdbd0731259"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10045.json",
+      "size_bytes": 325,
+      "sha256": "85ff006baef917f390813caaed1ec39bcfa804af43e5f261cf731a6c6d37a199"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10050.json",
+      "size_bytes": 324,
+      "sha256": "de451febb975c8624d3c1f9953212d6c180d26dded11b8ebbda835b7a7745041"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10052.json",
+      "size_bytes": 323,
+      "sha256": "4efa1334ffdd26b7959d36a6d97c8b9658af95c515e05224e5cc535089bff216"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10058.json",
+      "size_bytes": 327,
+      "sha256": "08a37ae94d916b186bed63a77299cc0b1b1bda1bec6cd2c521367bb3573252aa"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10059.json",
+      "size_bytes": 325,
+      "sha256": "e66db0e2b22062bb131b6e325ee3db95bdfce71c1c4ff1ce565bfeb344aab8c1"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10062.json",
+      "size_bytes": 325,
+      "sha256": "f83153d37ee977f54a72a13028bff37ab48633e353d15f8018f8cc2d6d14b228"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10063.json",
+      "size_bytes": 325,
+      "sha256": "4f963b0fd5af5aaca2726300ef108ac1cb406ef11e3e1c921a5b2d9ac6121491"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10068.json",
+      "size_bytes": 326,
+      "sha256": "9f625ce4f03d49d7f73146c394240547370b5f60e66ca483858ba47e2e3098ff"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10069.json",
+      "size_bytes": 322,
+      "sha256": "637d504d9de7583d2c56e0b77128fc25899f78863b4052ccecfa848c1b4718f1"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10070.json",
+      "size_bytes": 324,
+      "sha256": "798b819d6d899f89941cb534dafa6ea3b8d4ecda62d4fa5ca9782cfde3f301a8"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10071.json",
+      "size_bytes": 324,
+      "sha256": "640fb667ccb763c8a687cf4a4b4bdd5ebca66b966a0d294e6f5edbd319cdbeeb"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10077.json",
+      "size_bytes": 324,
+      "sha256": "887f440026f908ab27ca1d33ac9aeee96e61e70902b9acee186ae87985b20e1e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10079.json",
+      "size_bytes": 324,
+      "sha256": "d5a6f0d634143f71ce4ebbeefad9686539cf5da6b520df34ddde4b8770a280e2"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10081.json",
+      "size_bytes": 324,
+      "sha256": "7998903df8842316cdf5218c39a93e65409f1c5614717ff3b564ee0f1eee45da"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10083.json",
+      "size_bytes": 324,
+      "sha256": "6b61acc5c805c506f1763dc9dceb487a71eaaf4784adf4f51680df11a8ba644c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10084.json",
+      "size_bytes": 325,
+      "sha256": "0401d8960729ed06d44b8fe27e78b558089f000d461f776b1253d1f18201de85"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10085.json",
+      "size_bytes": 325,
+      "sha256": "32c0d9a73977048a2c446c83c4e8725e88b1fe3ca38ce3f0ae0dddac1d363f8c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10086.json",
+      "size_bytes": 325,
+      "sha256": "9b65df699b0d5ba24b194c58f032562cfc945d1913412a2b864bd44cccaf97c0"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10087.json",
+      "size_bytes": 324,
+      "sha256": "bb260774a946a0c65f83a6f42b8eef815f3c21ce4698facc60d4979d36ca094f"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10089.json",
+      "size_bytes": 326,
+      "sha256": "e815b6e12cb19f1d0dae69fc2f1474e00829a0049395bd055d4516bbe39fd4b2"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10093.json",
+      "size_bytes": 324,
+      "sha256": "a8e3b1bace846674cc7cd38a8001f52749a59c4e347bc080a9130cd4d7cb28a4"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10096.json",
+      "size_bytes": 325,
+      "sha256": "5a707378d4bc8661358d5c0dc6f09f0f594e6f59c21d6617e6b177d35df49081"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10099.json",
+      "size_bytes": 324,
+      "sha256": "ea858caed1b63b3a28b1ab30d46c7cb38ddbdb24b3c5c4fdc27236ff50dcbad0"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10104.json",
+      "size_bytes": 324,
+      "sha256": "5e643d80f30db5ab844faa6dfef1a0f034ee6639aa128997c9e597ce437dfa51"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10105.json",
+      "size_bytes": 326,
+      "sha256": "b794d9b060acd3d2cebdbfcd048efa4e2a921594650a81c48804d7fdd06e1c41"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10110.json",
+      "size_bytes": 323,
+      "sha256": "b1eccd2184b5138cb7c1029e4aa218424a9d32bc5cfb8d93cd7f8d2314537965"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10111.json",
+      "size_bytes": 326,
+      "sha256": "947330b0ee1534c46ed496c65abd9d6a025794c5f38cec935abe5fdc9d2370fc"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10112.json",
+      "size_bytes": 323,
+      "sha256": "8535e477bd5afffd86767a84161240a5cd741d4ce9b73df7080d468afbdb0cca"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10116.json",
+      "size_bytes": 325,
+      "sha256": "fca35e65f46b51f74948f0a82ed9f6a8047e9dfbaebae92c92d3d24df343552b"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10118.json",
+      "size_bytes": 326,
+      "sha256": "c9d6d86867d1c984dd9eafa8bde6b07a0f9b6e2e94ac0f9ce67797300068d571"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10119.json",
+      "size_bytes": 325,
+      "sha256": "b5a343af8bdc0f73cb2bc1829c195def768f90e85af1d46b8f94a26bcec6448d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10126.json",
+      "size_bytes": 324,
+      "sha256": "65df1b1991c2c16a594fa82cc5c6a32e18c263e29c95b0d2dc58ddbe398f6655"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10128.json",
+      "size_bytes": 325,
+      "sha256": "d4e7e4db558c411eb0acf3462eb69baf783927f856c27bdb61ce7967ce288b9e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10132.json",
+      "size_bytes": 325,
+      "sha256": "45b924d3a086419ef56d828ea092d58a95d2144ba566fa21ef6bd5131086178c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10135.json",
+      "size_bytes": 326,
+      "sha256": "64300c4055d7b03c60056090f8ec4c940a5d7fb222841cd13c4a30341a2c47bd"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10137.json",
+      "size_bytes": 325,
+      "sha256": "3026c9f91f1b1d46f1ae730d8bee3bf92b62a582043408e9d1d5faaf234ff452"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10138.json",
+      "size_bytes": 325,
+      "sha256": "b938664edf44caf5e1730f21274ec257305390e3e225951b68ddc3e3d8b2fa16"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10141.json",
+      "size_bytes": 324,
+      "sha256": "32ed9537d996fc1c54f1f63a25aba70c0b8ffe8fc6617e6049d5727669b42181"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10146.json",
+      "size_bytes": 324,
+      "sha256": "05c414170cf922ddf33e69e0367b0364b72b73aff962dd2b5ce305c6300b80a7"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10152.json",
+      "size_bytes": 324,
+      "sha256": "6b83e41600f244f0e3c447fdbabb35fa6582742efb74dd97d1a53211c314e851"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10163.json",
+      "size_bytes": 323,
+      "sha256": "ab2571035fd39c09471ebc50b40c3ffed813ea9db16de35dcf46fd375ed08e88"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10164.json",
+      "size_bytes": 323,
+      "sha256": "0200b089a05618fb89d6c2fbd3bbedc8122b12a1f31fc0966443969cfcc0e8b0"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10166.json",
+      "size_bytes": 323,
+      "sha256": "20a81d5163fc375ad140a313449b2cedb72ce119c65fa4e72494bb468447a156"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10168.json",
+      "size_bytes": 326,
+      "sha256": "bc27853e4a6a26b4c9029a548e670ce97fa7ec4403575f12e1c55e3eeb37129a"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10170.json",
+      "size_bytes": 323,
+      "sha256": "bc45a29c053bd4ac5358a9602eb50acc89f3474fb04aa527ef04a6678d4d0c6e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10175.json",
+      "size_bytes": 326,
+      "sha256": "de60edf678cf0b1cc52dddb3aaa4c9ebabba0fe2bb1eff5d94d14e31ac52501a"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10178.json",
+      "size_bytes": 326,
+      "sha256": "bfa148fb597c5da71f2c0ca205e6ced0f6c10d5cb5ded2ca87b55dea1be09695"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10179.json",
+      "size_bytes": 323,
+      "sha256": "125c01b3926d8522abe3126d624ae93b6203b802da9821e5ed43cdbf6b10c1ed"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10185.json",
+      "size_bytes": 326,
+      "sha256": "ea46696f96d9b5c3d9ab6c65f27452d53dfac15f76f1081a87e000c4aa9b36b1"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10186.json",
+      "size_bytes": 325,
+      "sha256": "f390d92282c1b43fa09c1a0f7621517494b5a2a1bb0e9d5a4c2169a22d31fa75"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10190.json",
+      "size_bytes": 324,
+      "sha256": "a64cf4273478cc4c93fb247291207f71f615dca6f1edd0f8e920bf82291a0f23"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10191.json",
+      "size_bytes": 325,
+      "sha256": "155f65e88991db0dfcc1b6a243b61044ec7904f730d256fad7d6d772e024579e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10192.json",
+      "size_bytes": 324,
+      "sha256": "e9ad988b6a9524ae05819e9332263be26330bb203f5390820953fd36c91774f6"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_GR00T_10194.json",
+      "size_bytes": 325,
+      "sha256": "f7252f39836752ea2924a173f5df8dc5bf3a03f57c20e9fdb43af5d134e14fb0"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10000.json",
+      "size_bytes": 326,
+      "sha256": "2f322d84a6b9ef92da4f0b3c8ee2e1682a0973946775119b1526816725098b59"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10001.json",
+      "size_bytes": 325,
+      "sha256": "ce721db144f83a1aa677e33101a7779d5a1cc34fc47c0e547e8e6aa680fe5ab4"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10002.json",
+      "size_bytes": 326,
+      "sha256": "3d9c755b92634f0c82ce2751ffb87390c7c701280815a4d338d765820d2e5557"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10004.json",
+      "size_bytes": 324,
+      "sha256": "256376e142c0c33692e524b87362f4d8c569916c78dad7bf9e3129bad80ecd77"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10005.json",
+      "size_bytes": 322,
+      "sha256": "efa8f4e28b97fd7cf46e0b49db1d0bf60a5b4a781f77ecca4c073dfb2fd1c0b9"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10006.json",
+      "size_bytes": 323,
+      "sha256": "d3f3bdc564b8894e91fc6db481a5176a851154a6e4e570f5a2cd3ccf5d63313c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10008.json",
+      "size_bytes": 323,
+      "sha256": "f6bae07529eb5c1c5df39fa3dbba7df9a739f21210f707c96b17cd4671acc13e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10009.json",
+      "size_bytes": 322,
+      "sha256": "cb51ffdce7970ccfd990602126e47054bfe4e1d9a3b0a46d5c5e719018ec6003"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10010.json",
+      "size_bytes": 326,
+      "sha256": "1edd0afd7a8b800275ec575af511b00168151a1d0a42aa5fee6da4bb9b135f3c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10011.json",
+      "size_bytes": 323,
+      "sha256": "9d83eaf6df5d1ddce333a2075cc9f319179c99fbb54a4e780467fcbffda75fb7"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10013.json",
+      "size_bytes": 323,
+      "sha256": "1354246151d01dbc7e601ccaaae250627df986bc7b3af644c242f6df9d306d7c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10015.json",
+      "size_bytes": 321,
+      "sha256": "a827ed480599a5eaf0e326798dcc23c6cecc36cf644633902205e7fa1a41d238"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10016.json",
+      "size_bytes": 322,
+      "sha256": "24a3cad2590d5cd487be304092f2c99778d1b750185ad5b323afacee965fbf97"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10017.json",
+      "size_bytes": 323,
+      "sha256": "5a1af776ba53730e0223910986e0c12a004d10640e3326f6cdfef97715de349f"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10018.json",
+      "size_bytes": 326,
+      "sha256": "f392532eb92cd04c685d39549e3b764027d4c08ad4f8ed9b2ec35fb7631a5d05"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10019.json",
+      "size_bytes": 325,
+      "sha256": "df863682deacf97d09a9da1a58d91a5436e254ae6fc046e4e5ab6da6915c5f74"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10020.json",
+      "size_bytes": 323,
+      "sha256": "5e63789bc3a3d528f0fa2de1f80320e605fa988737639ef60e0ef649f636b57d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10021.json",
+      "size_bytes": 322,
+      "sha256": "6f4af51c95e570803a73b4684fce282670c5673e2a33af233d5e4735080eb756"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10022.json",
+      "size_bytes": 321,
+      "sha256": "18b142ce3c491321e36ff4c6f482d312a5353646d732a73c1f365a9b58b752cd"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10023.json",
+      "size_bytes": 322,
+      "sha256": "2a1ced9b4de637a27618548b4003f2ac5f8688be647e03b4029b0afec760e07e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10024.json",
+      "size_bytes": 321,
+      "sha256": "dee05cccaf307b8083681761c1efcd42e7293e41d3770b7a7417012d73753d02"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10026.json",
+      "size_bytes": 324,
+      "sha256": "d1fcdf6a9ae0cb7e765155b29b95307c9d6690a68ba6dbcdae3a8eee5c94dfef"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10028.json",
+      "size_bytes": 323,
+      "sha256": "d09716a482edfdb73524abeb9852c6da08a50a3f3a007f46262c37e05ff3d3cc"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10029.json",
+      "size_bytes": 325,
+      "sha256": "c0bad8a6c647ef73c6e1240fcc91ab8a9472034db99f694e6267040661f027dc"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10030.json",
+      "size_bytes": 323,
+      "sha256": "09d729fefca8080713bdf54f73014153e9476c6bd000092fbdd09d12fe8ad7d8"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10034.json",
+      "size_bytes": 325,
+      "sha256": "0e9ef542ebb88e995929ca5b1c47ef46922453c00c4ca5f3d190d82533f5af4c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10035.json",
+      "size_bytes": 325,
+      "sha256": "cf5b21480ee19d06f24d6484e414d9bc07fefd47aad75cd9fa325f753d00d7dc"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10037.json",
+      "size_bytes": 323,
+      "sha256": "14e0266470c0d78070f0d78557c7b2faffb231ac57f2824e6ed54e392feee303"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10038.json",
+      "size_bytes": 322,
+      "sha256": "a1ca8ccaec2e6d2ee37f084bdf7e211bfbd3fd2603bc406cdcb4ba6e9c586117"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10039.json",
+      "size_bytes": 324,
+      "sha256": "35be46c1fce6bf70444144a2f3b1a7e77262d99c8f6331cd3f2c86f5607f0e5e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10041.json",
+      "size_bytes": 325,
+      "sha256": "4206490bb243c49966f006feea9fb761401cf70a15b9afa637be93c8e2bd0b12"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10044.json",
+      "size_bytes": 322,
+      "sha256": "c06eb84f99bd35c4bb87e765858ee4705dd8ae5d73788df680e2c10ae6518283"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10045.json",
+      "size_bytes": 322,
+      "sha256": "2047e340c14424db2b4593d1fecebee6625e8143cc43dd7e69439d37cb3dcf40"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10049.json",
+      "size_bytes": 325,
+      "sha256": "8708c6a69c0082b4281aa396664f595e8e3049d9972ce17f1d2b513cea4e79aa"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10050.json",
+      "size_bytes": 324,
+      "sha256": "f42991ecd71154cb1793c3bf9fe551a2ca3a3e8ab5fd7ad5252ca627f450ff0a"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10051.json",
+      "size_bytes": 326,
+      "sha256": "67391c192dafa1ef90e271e7b6098856489b1c249249e98af181de6a7bbe2a2f"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10052.json",
+      "size_bytes": 322,
+      "sha256": "adce64c045d7f6ccf568a1fb5e5f105e76bb8d17e9f051559b0c8313fe70e3de"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10053.json",
+      "size_bytes": 322,
+      "sha256": "72ffc9754fbe177ccfcfaaa07b60ebc0f1c614c5da14a9add81d887098c1c3c2"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10054.json",
+      "size_bytes": 323,
+      "sha256": "2da90f539a79944965299cc00657fd9854a5b4bc940d9025e4c065b354cd3053"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10055.json",
+      "size_bytes": 323,
+      "sha256": "ea8f1609d7826fd236b168d4350dfc5a928044090bca16c94e023e72ff4b77bf"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10056.json",
+      "size_bytes": 324,
+      "sha256": "c8a655070d0a11fe6662719d96dd008908bd9266b1a025c0592fca3363c01cf6"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10058.json",
+      "size_bytes": 323,
+      "sha256": "15d7414f1a4dbced75e73c72e2f137fce0a1f96d9cb998cd3e241ee64a1ff9b7"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10060.json",
+      "size_bytes": 325,
+      "sha256": "0ac0ded7ba9f0fbe2c07a42a8b8c17b56c5d5108d6cf7ba17840e33b4ca39894"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10062.json",
+      "size_bytes": 325,
+      "sha256": "1a9504daff9ec990839bc677bb48e6f32de7e32da10798397d4ac645605e54ee"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10063.json",
+      "size_bytes": 326,
+      "sha256": "16ba8c0d8ac1ad55216b539455c516a0bd07b5923d30614eafce14016731f7e5"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10064.json",
+      "size_bytes": 325,
+      "sha256": "fdaae7d40d8f7e86e243c6072193e17ac5e8bcf7dbbf091105a8e131b4a44d11"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10065.json",
+      "size_bytes": 325,
+      "sha256": "4e1a42fda8d97b4e89326e8164707c11a3955c3a73b8d6d4615727c92b987e6c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10066.json",
+      "size_bytes": 325,
+      "sha256": "f31a3956cb710aa6b35e9d1a842d1ca1fc14c2e119c6108224fb0f8988c14866"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10069.json",
+      "size_bytes": 325,
+      "sha256": "2d7e60f25870416cab7e7bb9f5654277b0445605f42def448094bbe1d38bf163"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10070.json",
+      "size_bytes": 324,
+      "sha256": "1d6ef814593a412d896451d1c0921e94eb6b6dee043f4b6bb0c47c8eadf8c066"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10071.json",
+      "size_bytes": 325,
+      "sha256": "791359ff3715c87b01df73b948aa103ff28716301313c4fa7381253fea0210c7"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10073.json",
+      "size_bytes": 322,
+      "sha256": "4d55346e098556a14d531b216d9fb54859438b1f070a483a0adc1c264c8fc169"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10074.json",
+      "size_bytes": 326,
+      "sha256": "1b8acf5529dab8c0e2abe8f412bb3f3b924a7abd6639596691355a4c106f8cb1"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10075.json",
+      "size_bytes": 322,
+      "sha256": "7b3071dc9a5aa7e19f2bcef2831d27f5c7dc6cfe6dc0fe3b02327352c40692aa"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10076.json",
+      "size_bytes": 324,
+      "sha256": "d9fe1cb769137df30d6ba43904c06da75f7fe927bb6349e246923befc6b3762c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10077.json",
+      "size_bytes": 325,
+      "sha256": "4b0e0b9460d95553e8cd8f187860dfcf38ee5e629dd97fc2de4b41498545d284"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10078.json",
+      "size_bytes": 323,
+      "sha256": "cc10c72effbb83deb927c7ff436e4092eb211545055d4748082d9671be30d10a"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10080.json",
+      "size_bytes": 322,
+      "sha256": "899cae31f4652523ac4680f4787a3d55d67b66ec8526d4c2b5ed47688dc2add6"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10081.json",
+      "size_bytes": 323,
+      "sha256": "5033f64f5fa8796ca77a881b1c95710bf975620d536527f3bc27028409cdcf31"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10083.json",
+      "size_bytes": 322,
+      "sha256": "0ed7deb0c17dcd87b6204ef830fe09486430f7f56d7f2f0bda844fc7434eddd3"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10085.json",
+      "size_bytes": 322,
+      "sha256": "105a163b29e27c50d625aecf4bc48364fdd052a1fc9dca87b1fb02d4a4b52565"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10086.json",
+      "size_bytes": 324,
+      "sha256": "0c459f5158b9c1f9a0c5cc88290e53f74519d591ed5eec05058e9908824b5233"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10087.json",
+      "size_bytes": 322,
+      "sha256": "91e917eae336330b2d6c0675fa58fa1e414f0a87a1360729176c6c9a3acf6bff"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10089.json",
+      "size_bytes": 322,
+      "sha256": "c78b04f23b24ef6f998fe266644803511532b69ed1190de606815ea232f6c562"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10093.json",
+      "size_bytes": 326,
+      "sha256": "253cc0076f90ee6737e94ff9dead8da733bf742a022affc8eb0d3861b768e419"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10094.json",
+      "size_bytes": 326,
+      "sha256": "4462a3e130c8142c0a904da8b8507bae65006f3f4a87c004566a8dc7ae1cabfd"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10095.json",
+      "size_bytes": 323,
+      "sha256": "43ec2ed491c00fe6ee58fc12f426a39241cf151c2d123e1c3f1af222d2fd5c6d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10099.json",
+      "size_bytes": 324,
+      "sha256": "8c142ce06b96e42de2d43e87fbef87ade212e0b1ffe9b592e36aeda34761bc01"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10101.json",
+      "size_bytes": 324,
+      "sha256": "381e65c86e97b06f1e057cc7a6dc0143f241f79f2255371d68f19a517eb3dacf"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10106.json",
+      "size_bytes": 325,
+      "sha256": "56de80c363505e97351a7c5036a3a04bc68db931932c4ca9a2a54c62719a53cd"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10107.json",
+      "size_bytes": 324,
+      "sha256": "b4f0b0a508315d2a286825a9d66194c16ac4e60c036a59c4d3382298a925d7c6"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10108.json",
+      "size_bytes": 323,
+      "sha256": "54354b51179294da5d7b0d18b7ddd170bc719e8679b4e2649104545dbca752da"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10110.json",
+      "size_bytes": 322,
+      "sha256": "52328c6e5729735f59ee15903980da77d247bbbdd1ee649b05fbcfaba6d32535"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10112.json",
+      "size_bytes": 323,
+      "sha256": "8e24e92aad9ac4375a78d771e7a19866cfe9d8fbcd32708ce6ab19aeeab9999d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10113.json",
+      "size_bytes": 325,
+      "sha256": "31997c4186c439de99d93efb1d29046c320c7a2fc88697623b40ab930a7be57d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10114.json",
+      "size_bytes": 325,
+      "sha256": "35280ec062a88141bb752cd8a5061c6418c8f5e5bd582973fd150666f7f5bf62"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10115.json",
+      "size_bytes": 323,
+      "sha256": "8351e209631fb1ced3a4df6c41926ac7e35823c736ffce5e5a57f0fd8d389566"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10116.json",
+      "size_bytes": 323,
+      "sha256": "130482a3ceebbe081aab65ecc989a6999b77e4e56b07b06a422ad695ec015f1c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10117.json",
+      "size_bytes": 323,
+      "sha256": "e8bf04e724e6fdebd199f46076564fc2cae8d66fe6e45c22e2d09cc5da69585c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10118.json",
+      "size_bytes": 323,
+      "sha256": "356ab6f618080a67696e00c79fc25f7995db5a893108c9f2a353be8da1da0e91"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10120.json",
+      "size_bytes": 324,
+      "sha256": "ffdf884a55644e1718d248c1b4296465d85bac73beadfa3fe84ddc111b0b7d44"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10124.json",
+      "size_bytes": 325,
+      "sha256": "f36899fb08a8fbb50d199204139223aceeccbabfb0294a8a383248600b4502ef"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10125.json",
+      "size_bytes": 323,
+      "sha256": "1716c3ea72253fec08378adfa5210e76a720f5bed2db8c7429166c4ee25b2158"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10128.json",
+      "size_bytes": 324,
+      "sha256": "924f8da08e96ba0c0efb25b00e6da41341a7fc66a34f194bb7efa0df5f54c24e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10132.json",
+      "size_bytes": 323,
+      "sha256": "91420827ac437cd74704b92d67a6318238254eab6d57165d7051791ef6829ffb"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10133.json",
+      "size_bytes": 325,
+      "sha256": "2e5a8857d0fd2c1234ed955a423982d04620a7d0e94070bb130c43366a5e4d92"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10134.json",
+      "size_bytes": 326,
+      "sha256": "a62a1b53efb70a77118945f68beee7f364e9035f63ac8c5f0c569b762f2e5ad4"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10135.json",
+      "size_bytes": 326,
+      "sha256": "3ebc7c83bf3d2a83a397c27f224e70e7eb830046aba4adc275e27fd323d45b08"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10136.json",
+      "size_bytes": 325,
+      "sha256": "89f003a138e693d29ba2826406466cce3ed0b1e1f5323627c214e74d7101a853"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10137.json",
+      "size_bytes": 326,
+      "sha256": "7abc9283c7254b4441b01167c52e962fc337fdbde5b1296ba30466efd6335f02"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10138.json",
+      "size_bytes": 324,
+      "sha256": "2319e07f8f7707a9fa29ac536ed33eede7265bbc1596c128aff27a12917d00dc"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10139.json",
+      "size_bytes": 326,
+      "sha256": "83f88ecd9e84b7768ba223bf5ec3c9f5e717c8c811ffe45b2ae0c906ae01238c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10141.json",
+      "size_bytes": 325,
+      "sha256": "bc29b9cb64949c78edb2673b6df5eca1a45b6979ae5e6eab033ead23ca24ae27"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10142.json",
+      "size_bytes": 325,
+      "sha256": "e2accecace76ae6410d1fbc2f4c0b4237c05aa0580ca7147cd0dc26eb59cb4ba"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10144.json",
+      "size_bytes": 326,
+      "sha256": "85259c51dbfdcdccb2c1ba946a7b945e8e7817d11c1fa129db8cadc321c8b6f5"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10145.json",
+      "size_bytes": 322,
+      "sha256": "0990643298bea1d6c1b3c4e90b035f12e6dcb4e268b7e78c61482cf52b40ba66"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10148.json",
+      "size_bytes": 325,
+      "sha256": "ab1a8010f73265d82f0323f4e647bfc2c7435b1188838fd4b094d27e35bc9a9f"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10149.json",
+      "size_bytes": 324,
+      "sha256": "858c2c24b4fa94fa7939102824b5feabaec123a481b3ca87c7a5d6ab4c97a4a4"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10151.json",
+      "size_bytes": 323,
+      "sha256": "b45e658804ad3fc6a6f7bf05c536a3b455ba5eccca9f2a4a60f4a0acf0e7e07a"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10153.json",
+      "size_bytes": 325,
+      "sha256": "20723c5b6e9447b30a23cba455760a5be853333cc83c517bd1b9e5c0462534ac"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10154.json",
+      "size_bytes": 323,
+      "sha256": "02379f8771e3e0ce0fd501839d8829732f39c8e59fdf4248e502669d1a1bbc77"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10156.json",
+      "size_bytes": 323,
+      "sha256": "0395a9a4dc39453c2dcd07f4955c3aff7b2711b9fe7b77a3a2a22d4f6ccc9bb7"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10157.json",
+      "size_bytes": 323,
+      "sha256": "2287981ad8f250d8451f0215b63403dd0d7c782e18e29050025cb022b2323882"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10158.json",
+      "size_bytes": 323,
+      "sha256": "c927c68446355e3d262cda84c0376eacadd8fa665d6d3ac8a90722644ce8efcb"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10159.json",
+      "size_bytes": 325,
+      "sha256": "92ea7ad96333938cf3a82704849f3276394e723571de50ba7f1657368b553342"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10160.json",
+      "size_bytes": 326,
+      "sha256": "aefbd18af5768e99985a8087ed1d40efbf8e12e8f2ad9d28fedaa988bf3df2d7"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10161.json",
+      "size_bytes": 323,
+      "sha256": "3dc199572a28fbbaf7e73dc11aad28b3fa64e3a56dcde302f4aba8d56c665e52"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10162.json",
+      "size_bytes": 324,
+      "sha256": "f853297dadfa554fa91326c2329078aa00796ec71457d22f10b9a2c48356c18a"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10163.json",
+      "size_bytes": 326,
+      "sha256": "c65d335147eee39d0ba387deffd4b82ae3679072cd43a9b1d0bcfb00a375c55e"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10164.json",
+      "size_bytes": 326,
+      "sha256": "59aac118b4f052c3050cb84269fd658fa3908cb24dc203fa650343b2ac255b52"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10165.json",
+      "size_bytes": 325,
+      "sha256": "6d70f34ec2d57d3db1c3d2299d6f65e49f8925cc74ad2d4c73f4f5e784ab7cdc"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10166.json",
+      "size_bytes": 322,
+      "sha256": "fa59d6ccc3c1b916e2ec9e7898672cb032dd90b76accee725b71367b463e2e9d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10168.json",
+      "size_bytes": 324,
+      "sha256": "53dfdf75847cf0332d422b404b8a0c63eae1e0ffe03e032c7d3c77850723f0f2"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10170.json",
+      "size_bytes": 325,
+      "sha256": "31ec75799fed586b8e77418c3433768969e321fec69841a93e89ceb5fcc3a42f"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10171.json",
+      "size_bytes": 324,
+      "sha256": "a6286cce521b878e6e8ee3d2dcc383a02b6b69849bfbd13f6b11202407105efc"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10172.json",
+      "size_bytes": 325,
+      "sha256": "fce833ae53ab125a00b2d2d57af50e5f907a71f7c908359b0cf8410a714c854c"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10173.json",
+      "size_bytes": 323,
+      "sha256": "359d74ffa011b6c34637e38299f19da3e2388d22cc8b7b794cee56cf5ee0aebc"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10174.json",
+      "size_bytes": 324,
+      "sha256": "ffe3166e99908c0b978435fbbde4d37a39e05f26a88f07bd04544b114bdbbd3b"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10175.json",
+      "size_bytes": 325,
+      "sha256": "9a4dc30b4983ffe6bf5ef8b5768b4eb2a6bda739cdd05892f97ab524210578e5"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10177.json",
+      "size_bytes": 323,
+      "sha256": "eddd6eb675d69c16487b1c91dd7d3ad411642e8b884f340879a0a343d6b31310"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10178.json",
+      "size_bytes": 326,
+      "sha256": "782441442168b58556db18c080a4e23ebd1ba7ef14939a442e41d52f811739f2"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10180.json",
+      "size_bytes": 325,
+      "sha256": "07629c7d4f3e121dbda51470944fe63b60cdcdc85a78d5bbd6490a240371a8af"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10182.json",
+      "size_bytes": 322,
+      "sha256": "69d184650cfcf00c25a499bd1df37e1287807728afab9b1262a160d48b3ef3df"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10185.json",
+      "size_bytes": 325,
+      "sha256": "cc4b40994ff501dc8e7ffb586dfdd19a9bccf88e7f917219a5499d9e655f1c39"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10186.json",
+      "size_bytes": 325,
+      "sha256": "e38a0ed19d9175109dda317fcb3ff5308b08cf4628ac9fc6c25f2149a1bca636"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10187.json",
+      "size_bytes": 322,
+      "sha256": "8d53e867043518c9ca5dea293906cd5eec10c2640aa5b6ddd540bdbf7002830d"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10190.json",
+      "size_bytes": 322,
+      "sha256": "77be3a6fd5745d1ff7a0d7d4c9a7ef21f072c3b2b588e8bb6d11acd4b644a3e4"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10191.json",
+      "size_bytes": 323,
+      "sha256": "90fcae9dd3099370041d09b52efbdb225a37ef68d72ecc604f2820faca0dc7b5"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10192.json",
+      "size_bytes": 324,
+      "sha256": "5c5a2c3d06ec5b0a7b33a1144e1c582f831e5222e58455b6c709a81087205053"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10194.json",
+      "size_bytes": 324,
+      "sha256": "ce7e4d3f8ba127e1da89aad6704ca8d6a2ef19e615fec2d456e476a813935dbb"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10196.json",
+      "size_bytes": 324,
+      "sha256": "d1d6f90aa079a0fb80d6b76bca70ddbcab337af3702dbedbc6d61fa42435cb8f"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10197.json",
+      "size_bytes": 322,
+      "sha256": "899e9e2541209668e48e88c7aa22cdafdc54e69540a179c1caf04f0a1b50fdb6"
+    },
+    {
+      "path": "asset/durable/aloha/full_horizon_560/aloha_progression_250_v1/records/s5_Qwen_10199.json",
+      "size_bytes": 325,
+      "sha256": "eb28b1cd7c532c06c66319096fe47e9d3ec01c7ef5d18ec4b257e7b834cbafa8"
+    },
+    {
+      "path": "asset/durable/aloha/evaluation_results/aloha_progression_250_v1/415a08a2c6f2/aloha/exp05/seed_003/final_test.json",
+      "size_bytes": 137884,
+      "sha256": "d340f30301298c80f55a933a054f51b9955a675c651548e1842479e6d76e2091"
+    },
+    {
+      "path": "asset/durable/aloha/evaluation_trajectories/aloha_progression_250_v1/415a08a2c6f2/aloha/exp05/seed_003/final_test.npz",
+      "size_bytes": 11371845,
+      "sha256": "4120c04dd92b6c82434f56492730623c5d1fae11ffbd24e311c309e6bd279287"
+    },
+    {
+      "path": "asset/durable/aloha/evaluation_results/aloha_progression_250_v1/415a08a2c6f2/aloha/exp06/seed_003/final_test.json",
+      "size_bytes": 137337,
+      "sha256": "c24d7cb158ce965391c448144661d52f12ec752b3b47f65dee38c6651ce8ff78"
+    },
+    {
+      "path": "asset/durable/aloha/evaluation_trajectories/aloha_progression_250_v1/415a08a2c6f2/aloha/exp06/seed_003/final_test.npz",
+      "size_bytes": 11953930,
+      "sha256": "073cf49ec314153399ba0d84cc9eea2f82f5c96571ad9da7acd69943678ff447"
+    },
+    {
+      "path": "asset/durable/aloha/evaluation_results/aloha_progression_250_v1/415a08a2c6f2/aloha/exp05/seed_004/final_test.json",
+      "size_bytes": 137924,
+      "sha256": "7284cfc19eba65ff49858eb9861bceb512785d5e5c6de47a1f0c57cdf2a80e22"
+    },
+    {
+      "path": "asset/durable/aloha/evaluation_trajectories/aloha_progression_250_v1/415a08a2c6f2/aloha/exp05/seed_004/final_test.npz",
+      "size_bytes": 11622626,
+      "sha256": "40288f078376daa824750e7da42141568e85893647483e60827a94a9e8af301c"
+    },
+    {
+      "path": "asset/durable/aloha/evaluation_results/aloha_progression_250_v1/415a08a2c6f2/aloha/exp06/seed_004/final_test.json",
+      "size_bytes": 137421,
+      "sha256": "803916947afb46e6de53d7d89ceccf875a09b003b2f6f0efeae2635fa847971c"
+    },
+    {
+      "path": "asset/durable/aloha/evaluation_trajectories/aloha_progression_250_v1/415a08a2c6f2/aloha/exp06/seed_004/final_test.npz",
+      "size_bytes": 12231717,
+      "sha256": "c853c08f3782008188d20d0f38d812a382c8c032bfc64aaacbeb3fd03404a8c5"
+    },
+    {
+      "path": "asset/durable/aloha/evaluation_results/aloha_progression_250_v1/415a08a2c6f2/aloha/exp05/seed_005/final_test.json",
+      "size_bytes": 137756,
+      "sha256": "46e7f01108841a6dd745529bac9101643edbf96c2c59dd8fa9fcf126e39554aa"
+    },
+    {
+      "path": "asset/durable/aloha/evaluation_trajectories/aloha_progression_250_v1/415a08a2c6f2/aloha/exp05/seed_005/final_test.npz",
+      "size_bytes": 10833686,
+      "sha256": "ba5264195993f53489e8ef307a30e7d389ae1cfeda1814a4599914eecc03eb74"
+    },
+    {
+      "path": "asset/durable/aloha/evaluation_results/aloha_progression_250_v1/415a08a2c6f2/aloha/exp06/seed_005/final_test.json",
+      "size_bytes": 137251,
+      "sha256": "0a7966c385be13b9f9d5f5e8c85724c8e81e9dcb6f95cd30939dc3e651e8c348"
+    },
+    {
+      "path": "asset/durable/aloha/evaluation_trajectories/aloha_progression_250_v1/415a08a2c6f2/aloha/exp06/seed_005/final_test.npz",
+      "size_bytes": 11950300,
+      "sha256": "025ecb3071c6dc670580f45f8db740a1dbffdafe9653809fa9d9d1d594504f0e"
+    },
+    {
+      "path": "asset/protocols/aloha/97fa699cb307366377cec2eb0f29795d967710f9ffe0fea9d1e1c50108b8d537.json",
+      "size_bytes": 10186,
+      "sha256": "e73f8fd36a31889293699bf7894a638d5a8375d4af850273f8fe22c4936c5284"
+    },
+    {
+      "path": "envs/aloha_env.py",
+      "size_bytes": 12227,
+      "sha256": "4075cb45cfee826fae7aa67d75989f32b1e2e3c1675df1fc9476ddad15be5c96"
+    },
+    {
+      "path": "scripts/analysis/plot_stage2_results.py",
+      "size_bytes": 25567,
+      "sha256": "0068db9335e366041a31eaab6536de8a6bada5db4dc15b6bd05a0736443c986f"
+    },
+    {
+      "path": "C:\\Users\\SK\\miniconda3\\envs\\vla\\Lib\\site-packages\\gym_aloha\\env.py",
+      "size_bytes": 6752,
+      "sha256": "88a06a332ad47de9a40caec1284607772a7c2490697467cb45a815353ee0f63c"
+    },
+    {
+      "path": "C:\\Users\\SK\\miniconda3\\envs\\vla\\Lib\\site-packages\\gym_aloha\\tasks\\sim.py",
+      "size_bytes": 9726,
+      "sha256": "842a8c8d03f425830412e0606a6124ea56f289b2d4a9cb2befc3df8f031caafe"
+    },
+    {
+      "path": "C:\\Users\\SK\\miniconda3\\envs\\vla\\Lib\\site-packages\\gym_aloha\\constants.py",
+      "size_bytes": 4575,
+      "sha256": "76880e66502671296010e16e58c66fa7a0eba668ad2abf60adcd3ef29df32bd6"
+    },
+    {
+      "path": "C:\\Users\\SK\\miniconda3\\envs\\vla\\Lib\\site-packages\\gym_aloha\\assets\\bimanual_viperx_end_effector_insertion.xml",
+      "size_bytes": 3590,
+      "sha256": "511b15561508f33d4ce81809604fb340ca0e6a3c6f8898f136d412ec658c7675"
+    },
+    {
+      "path": "C:\\Users\\SK\\miniconda3\\envs\\vla\\Lib\\site-packages\\gym_aloha\\assets\\bimanual_viperx_end_effector_transfer_cube.xml",
+      "size_bytes": 2314,
+      "sha256": "b2f2461c075b90bf68a4fac74b938ff5c5b91992f9656c269ca8e164cc79f559"
+    },
+    {
+      "path": "C:\\Users\\SK\\miniconda3\\envs\\vla\\Lib\\site-packages\\gym_aloha\\assets\\bimanual_viperx_insertion.xml",
+      "size_bytes": 4262,
+      "sha256": "64ae65114b74aa6d9cd12c27cbd50e961c5cf027792a814898e1ce32661a7fbb"
+    },
+    {
+      "path": "C:\\Users\\SK\\miniconda3\\envs\\vla\\Lib\\site-packages\\gym_aloha\\assets\\bimanual_viperx_transfer_cube.xml",
+      "size_bytes": 2986,
+      "sha256": "f29eda25c5ac8df9388efa743bcbeeea8b3f49cb7126962fb510879f60381317"
+    },
+    {
+      "path": "C:\\Users\\SK\\miniconda3\\envs\\vla\\Lib\\site-packages\\gym_aloha\\assets\\scene.xml",
+      "size_bytes": 1695,
+      "sha256": "90bae8089db54c9f907a50108dd00a5665c7aa6fb959cac89ae2282212016875"
+    },
+    {
+      "path": "C:\\Users\\SK\\miniconda3\\envs\\vla\\Lib\\site-packages\\gym_aloha\\assets\\tabletop.stl",
+      "size_bytes": 684,
+      "sha256": "76a1571d1aa36520f2bd81c268991b99816c2a7819464d718e0fd9976fe30dce"
+    },
+    {
+      "path": "C:\\Users\\SK\\miniconda3\\envs\\vla\\Lib\\site-packages\\gym_aloha\\assets\\vx300s_10_custom_finger_left.stl",
+      "size_bytes": 83384,
+      "sha256": "df73ae5b9058e5d50a6409ac2ab687dade75053a86591bb5e23ab051dbf2d659"
+    },
+    {
+      "path": "C:\\Users\\SK\\miniconda3\\envs\\vla\\Lib\\site-packages\\gym_aloha\\assets\\vx300s_10_custom_finger_right.stl",
+      "size_bytes": 83384,
+      "sha256": "56fb3cc1236d4193106038adf8e457c7252ae9e86c7cee6dabf0578c53666358"
+    },
+    {
+      "path": "C:\\Users\\SK\\miniconda3\\envs\\vla\\Lib\\site-packages\\gym_aloha\\assets\\vx300s_10_gripper_finger.stl",
+      "size_bytes": 42884,
+      "sha256": "a4baacd9a64df1be60ea5e98f50f3c660e1b7a1fe9684aace6004c5058c09483"
+    },
+    {
+      "path": "C:\\Users\\SK\\miniconda3\\envs\\vla\\Lib\\site-packages\\gym_aloha\\assets\\vx300s_11_ar_tag.stl",
+      "size_bytes": 3884,
+      "sha256": "a18a1601074d29ed1d546ead70cd18fbb063f1db7b5b96b9f0365be714f3136a"
+    },
+    {
+      "path": "C:\\Users\\SK\\miniconda3\\envs\\vla\\Lib\\site-packages\\gym_aloha\\assets\\vx300s_1_base.stl",
+      "size_bytes": 99984,
+      "sha256": "d100cafe656671ca8fde98fb6a4cf2d1b746995c51c61c25ad9ea2715635d146"
+    },
+    {
+      "path": "C:\\Users\\SK\\miniconda3\\envs\\vla\\Lib\\site-packages\\gym_aloha\\assets\\vx300s_2_shoulder.stl",
+      "size_bytes": 63884,
+      "sha256": "139745a74055cb0b23430bb5bc032bf68cf7bea5e4975c8f4c04107ae005f7f0"
+    },
+    {
+      "path": "C:\\Users\\SK\\miniconda3\\envs\\vla\\Lib\\site-packages\\gym_aloha\\assets\\vx300s_3_upper_arm.stl",
+      "size_bytes": 102984,
+      "sha256": "900f236320dd3d500870c5fde763b2d47502d51e043a5c377875e70237108729"
+    },
+    {
+      "path": "C:\\Users\\SK\\miniconda3\\envs\\vla\\Lib\\site-packages\\gym_aloha\\assets\\vx300s_4_upper_forearm.stl",
+      "size_bytes": 49584,
+      "sha256": "4104fc54bbfb8a9b533029f1e7e3ade3d54d638372b3195daa0c98f57e0295b5"
+    },
+    {
+      "path": "C:\\Users\\SK\\miniconda3\\envs\\vla\\Lib\\site-packages\\gym_aloha\\assets\\vx300s_5_lower_forearm.stl",
+      "size_bytes": 99884,
+      "sha256": "66814e27fa728056416e25e02e89eb7d34c51d51c51e7c3df873829037ddc6b8"
+    },
+    {
+      "path": "C:\\Users\\SK\\miniconda3\\envs\\vla\\Lib\\site-packages\\gym_aloha\\assets\\vx300s_6_wrist.stl",
+      "size_bytes": 70784,
+      "sha256": "90eb145c85627968c3776ae6de23ccff7e112c9dd713c46bc9acdfdaa859a048"
+    },
+    {
+      "path": "C:\\Users\\SK\\miniconda3\\envs\\vla\\Lib\\site-packages\\gym_aloha\\assets\\vx300s_7_gripper.stl",
+      "size_bytes": 450084,
+      "sha256": "786c1077bfd226f14219581b11d5f19464ca95b17132e0bb7532503568f5af90"
+    },
+    {
+      "path": "C:\\Users\\SK\\miniconda3\\envs\\vla\\Lib\\site-packages\\gym_aloha\\assets\\vx300s_8_gripper_prop.stl",
+      "size_bytes": 31684,
+      "sha256": "d1275a93fe2157c83dbc095617fb7e672888bdd48ec070a35ef4ab9ebd9755b0"
+    },
+    {
+      "path": "C:\\Users\\SK\\miniconda3\\envs\\vla\\Lib\\site-packages\\gym_aloha\\assets\\vx300s_9_gripper_bar.stl",
+      "size_bytes": 379484,
+      "sha256": "a4de62c9a2ed2c78433010e4c05530a1254b1774a7651967f406120c9bf8973e"
+    },
+    {
+      "path": "C:\\Users\\SK\\miniconda3\\envs\\vla\\Lib\\site-packages\\gym_aloha\\assets\\vx300s_dependencies.xml",
+      "size_bytes": 1272,
+      "sha256": "dbd7113066e35fad41f3045cee56f1702b78351d732ed2a75d326ba3e03ba7de"
+    },
+    {
+      "path": "C:\\Users\\SK\\miniconda3\\envs\\vla\\Lib\\site-packages\\gym_aloha\\assets\\vx300s_left.xml",
+      "size_bytes": 6501,
+      "sha256": "31169218b0dc7b7e3c5458037e4063b52aebe110058742204efa6357e8c98abf"
+    },
+    {
+      "path": "C:\\Users\\SK\\miniconda3\\envs\\vla\\Lib\\site-packages\\gym_aloha\\assets\\vx300s_right.xml",
+      "size_bytes": 6556,
+      "sha256": "fff3b7b33b16dd49673bf601d5be2fb6d5c488e1cb06dcd2504ba7d89ae07ddd"
+    },
+    {
+      "path": "asset/tmp_analysis/five_question_followup_v1/aloha/methods_predeclared.md",
+      "size_bytes": 3497,
+      "sha256": "07b5dc7d385fe8c27ec164b1006280d5592837e1fd87da473b5640a64ff10a00"
+    }
+  ],
+  "analysis_script": {
+    "path": "scripts/analysis/audit_aloha_full_horizon_560.py",
+    "size_bytes": 40702,
+    "sha256": "82b84897e5dde1ab5fb215c990ec77d0125faa625c0971c6bff6f0ba62314fa3"
+  },
+  "outputs": [
+    {
+      "path": "docs/analysis/aloha_full_horizon_560/remaining_gap_audit_v1/exact_one_s10_by_loser_contact.csv",
+      "size_bytes": 1626,
+      "sha256": "bf60c74c03e8b68892dfcd3cdf5b079f525ecb09b01728a9d9ecea0f85f68f63"
+    },
+    {
+      "path": "docs/analysis/aloha_full_horizon_560/remaining_gap_audit_v1/exact_one_s10_by_seed_direction.csv",
+      "size_bytes": 365,
+      "sha256": "762bc28a54f47c43e14ef4e717e8ebebccd610bec8b337712283962b87ed6c04"
+    },
+    {
+      "path": "docs/analysis/aloha_full_horizon_560/remaining_gap_audit_v1/exact_one_s10_contact_contributions.csv",
+      "size_bytes": 284,
+      "sha256": "d49b5cab7668823a38eab3a16d7de9a938b610d5b4346891bfc19e75d99b35c1"
+    },
+    {
+      "path": "docs/analysis/aloha_full_horizon_560/remaining_gap_audit_v1/exact_one_s10_pairs.csv",
+      "size_bytes": 18478,
+      "sha256": "96ac46c26e410ea3f0d1af06d04d1667b28532fa4e3bd4c5ecd254601d809b83"
+    },
+    {
+      "path": "docs/analysis/aloha_full_horizon_560/remaining_gap_audit_v1/joined_path_audit.csv",
+      "size_bytes": 138024,
+      "sha256": "463ab066412d92c94005830eb67407a8634d7903238587021975a23ea8ee7e45"
+    },
+    {
+      "path": "docs/analysis/aloha_full_horizon_560/remaining_gap_audit_v1/late_s10_by_model_seed.csv",
+      "size_bytes": 670,
+      "sha256": "47cd8e8a45102b83bbd4f31c13ad3304657b891c193ab8dfa7706f676115e65b"
+    },
+    {
+      "path": "docs/analysis/aloha_full_horizon_560/remaining_gap_audit_v1/late_s10_paths.csv",
+      "size_bytes": 13733,
+      "sha256": "cf06acb85990b93a99c88438e4bd5e32b8ff92834709dfbf4a3b58f438955384"
+    },
+    {
+      "path": "docs/analysis/aloha_full_horizon_560/remaining_gap_audit_v1/remaining_gap_and_late_s10.png",
+      "size_bytes": 194673,
+      "sha256": "620ea12a7fe39ce5de5db2c9eea600f9502f4efba0f5f10462b30ff244be1766"
+    },
+    {
+      "path": "docs/analysis/aloha_full_horizon_560/remaining_gap_audit_v1/report.md",
+      "size_bytes": 7921,
+      "sha256": "f3f159281a54f929506e1b4e1587a49304dd592531c21c7becf1e7dfaf29308f"
+    }
+  ],
+  "reproduction": "python scripts/analysis/audit_aloha_full_horizon_560.py"
+}

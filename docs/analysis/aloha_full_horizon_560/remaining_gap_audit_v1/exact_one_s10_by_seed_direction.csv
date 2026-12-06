@@ -1,0 +1,9 @@
+seed,s10_winner,exactly_one_s10_pairs,both_R4,GR00T-only_R4,Qwen-only_R4,neither_R4,groot_r4,qwen_r4,groot_minus_qwen_r4
+all,GR00T,152,0,135,0,17,135,0,135
+all,Qwen,81,0,0,53,28,0,53,-53
+3,GR00T,45,0,38,0,7,38,0,38
+3,Qwen,22,0,0,16,6,0,16,-16
+4,GR00T,54,0,52,0,2,52,0,52
+4,Qwen,36,0,0,19,17,0,19,-19
+5,GR00T,53,0,45,0,8,45,0,45
+5,Qwen,23,0,0,18,5,0,18,-18

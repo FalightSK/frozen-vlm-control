@@ -1,31 +1,35 @@
-# frozen-vlm-control: experiment results
+# frozen-vlm-control results
 
-## Primary held-out comparison
+## Locked benchmark
 
-Both endpoints are frozen at language layer 16. Heads are independently trained with seeds 3, 4, and 5 and matched in architecture within each benchmark. ALOHA final tests use epoch 250 and 200 starts per head; LIBERO final tests use epoch 120 and 400 starts per head. Development probes and selected diagnostics are separate.
+Both backbones expose frozen language layer 16 features. The action-head architecture is matched within each benchmark. Seeds 3, 4, and 5 independently train each backbone's head.
 
-| Benchmark | GR00T seeds 3 / 4 / 5 | Qwen seeds 3 / 4 / 5 | Means: GR00T / Qwen |
-|---|---|---|---|
-| ALOHA | 49.5 / 42.5 / 64.5% | 34.5 / 18.0 / 33.5% | 52.2 / 28.7% |
-| LIBERO-Goal | 89.0 / 88.8 / 91.8% | 89.8 / 91.8 / 88.0% | 89.8 / 89.8% |
+| Benchmark | Checkpoint | Starts per policy | GR00T seeds 3 / 4 / 5 | Qwen seeds 3 / 4 / 5 |
+|---|---|---:|---|---|
+| ALOHA Transfer Cube | Epoch 250 | 200 | 49.5 / 42.5 / 64.5% | 34.5 / 18.0 / 33.5% |
+| LIBERO-Goal | Epoch 120 | 400 | 89.0 / 88.8 / 91.8% | 89.8 / 91.8 / 88.0% |
 
-The three independent training heads are the replication unit. Multiple rollouts or checkpoints from a head are dependent training observations. The paired-start bootstrap intervals describe reset-cohort uncertainty conditional on the trained heads. Equal LIBERO means are not an equivalence test.
+GR00T leads in all three ALOHA seed pairs, with means of 52.2% and 28.7%. LIBERO means are both 89.8%, with mixed seed directions. The independent training replicates are the trained heads. Paired resets measure variation conditional on those heads. Equal means do not establish equivalence. [Benchmark data](analysis/stage1/stage1_results.json) · [Integrity audit](analysis/provenance/progression_integrity_audit.json)
 
-Sources: [seed summary](analysis/stage1/stage1_results.json), [checkpoint/record integrity audit](analysis/provenance/progression_integrity_audit.json), and [per-task counts](analysis/stage2/libero_task_seed_counts.csv).
+## ALOHA pickup
 
-## Behavioral findings
+At the separate 560-action cap, GR00T completed 376 transfers and Qwen completed 277. Starts where only one policy sustained pickup account for 82 of the net 99 difference. Sustained pickup means ten consecutive off-table steps with the designated donor-finger contact. When both policies sustained pickup and received 160 actions afterward, they finished 194/220 and 195/220 transfers, respectively. [Extended-horizon audit](analysis/aloha_full_horizon_560/remaining_gap_audit_v1/report.md) · [Equal-window analysis](analysis/aloha_equal_pickup_time/report.md)
 
-- **ALOHA stage completion:** among episodes reaching reward 2, the shares later reaching reward 4 are GR00T/Qwen 60.7/42.3%, 55.6/25.4%, and 69.0/47.5% for seeds 3–5. Reward stages are simulator predicates.
-- **ALOHA timing:** on matched starts where both reach reward 2 but only GR00T succeeds, median paired Qwen-minus-GR00T delays are 34, 61, and 124 steps (35, 39, and 39 starts). Two selected Qwen timeouts succeed at steps 489 and 465 after extension beyond 400 steps. These samples do not estimate recovery prevalence or establish a causal timing effect.
-- **LIBERO familiar goals:** the two-scene comparisons favor Qwen on wine-to-rack and GR00T or a tie on cheese-to-bowl. Task 6's original goal is cheese-to-bowl; its swapped goal is wine-to-rack. Task 9 has the reverse mapping. Object and destination change together.
-- **Action and feature probes:** matched observations can produce different gripper predictions, with differences varying by seed and state. Alternative predictions were not executed. Selected image masks affect features and actions but do not explain the backbone success gap.
+On 29 selected local pickup disagreements, replacing the first eight executed commands transferred the pickup outcome in both directions. A later intervention copied cube-and-gripper visual feature vectors from first contact into the pre-contact features. Command predictions changed, but replaying them yielded the same total pickups as the background patch within each policy. The tested feature patch did not isolate the source of GR00T's advantage. [Command swaps](analysis/aloha_sustained_pickup/command_swap/analysis_v1/report.md) · [Temporal feature patch](analysis/aloha_sustained_pickup/temporal_feature_patch.md)
 
-The [manuscript](../manuscript/main.tex) reports the selected LIBERO repeat audit separately; its 72 diagnostic episodes do not change the locked final tests.
+## LIBERO instruction wording
 
-## Offline loss
+| Policy | Canonical wording | Earlier near rewrite | Additional rewrite |
+|---|---:|---:|---:|
+| GR00T | 58/60 | 55/60 | 26/60 |
+| Qwen | 57/60 | 53/60 | 24/60 |
 
-Validation flow loss reaches its minimum at epoch 25 for all twelve heads, while development success often improves later. Loss alone did not reliably rank checkpoint success in these runs. See [anchor data](analysis/stage5/checkpoint_anchor_alignment.csv). These curves do not prove overfitting or establish held-out test performance at every anchor.
+The wording test repeats two held-out starts per task across the three trained seeds for all ten tasks. Both policies lost success in every seed with the additional rewrites. On a selected bowl-to-stove start, both rewritten instructions changed the first action and both rollouts satisfied the bowl-on-cabinet goal. Two middle-drawer rewrites reached none of the ten official goals. These four replays describe particular failures. The full test measures robustness to the tested formulations. [Wording results](analysis/libero_paraphrases/strong/report.md) · [Selected diagnostic](analysis/libero_paraphrases/README.md)
 
-## Earlier evidence
+## Offline validation
 
-The earlier epoch-100 ALOHA comparison averages 49.3% versus 39.8%, with one seed pair favoring Qwen. The earlier LIBERO seed-3 comparison favors Qwen 91.5% versus 84.25% with unequal development-selected budgets. Neither is pooled with the progression campaign. The older component-ablation narrative is retained as a [historical record](archive/historical_results.md), not as the current paper's conclusion.
+Saved anchor validation loss is lowest at epoch 25 for all twelve heads. Later development rollouts often improve after that anchor. The loss curves and rollout comparisons use development checkpoints. [Aligned anchors](analysis/stage5/checkpoint_anchor_alignment.csv)
+
+## Publication status
+
+The accepted manuscript and oral deck are previous-version snapshots. This results page records repository follow-up evidence separately. The earlier epoch-100 ALOHA and single-seed LIBERO comparisons are historical evidence sets.

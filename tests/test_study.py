@@ -78,6 +78,8 @@ class StudyTests(unittest.TestCase):
                       "n_episodes": 200, "success_rate": .5, "action_horizon": 16, "inference_horizon": 8,
                       "episodes": [{"initial_state_id": i, "environment_seed": i*137+42,
                                     "policy_sampling_seed": sampling_seed("aloha", 3, 0, i),
+                                    "initial_state_sha256": f"{i:064x}",
+                                    "initial_state_kind": "gym_aloha_mujoco_state_v1",
                                     "is_success": i % 2 == 0} for i in range(10000, 10200)]}
             write_json(j["output"], result)
             self.assertEqual(verify_result(j, plan["datasets"]["aloha"])["successes"], 100)

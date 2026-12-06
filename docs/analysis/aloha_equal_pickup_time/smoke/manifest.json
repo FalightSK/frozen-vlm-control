@@ -1,0 +1,36 @@
+{
+  "study_id": "aloha_progression_250_v1",
+  "plan_id": "415a08a2c6f2",
+  "mode_prefix": "smoke",
+  "script": {
+    "path": "scripts/analysis/run_aloha_equal_pickup_time.py",
+    "sha256": "8e7f67444fcde2773b7e686f6d168d3e368d91f3ed556e5a936e9117a4186486"
+  },
+  "overlay_launcher": {
+    "path": "scripts/analysis/run_aloha_equal_pickup_time_overlay.py",
+    "sha256": "76822b28d989760f1a452d1968470670ad906e65368b7bd834c317bda3d7f642"
+  },
+  "locked_cohort_sha256": "17acf799279f7295cc967e8f19a445da5aab1f72f7d3f58bab999b9608553c96",
+  "resumable_path_record_count": 4,
+  "resumable_path_records": {
+    "s3_start10008_gr00t.json": "f5cf518e1f102c0d15c7eb76f35a4db9b42cb8262686c7e6e6701f2272e2b8e0",
+    "s3_start10008_gr00t.stale_1795665808.json": "dd83b4a8b0c5cd3d76b582a02cd85223e554db8ac92ee2d501fafbe2bbd2507d",
+    "s3_start10008_qwen.json": "5e23f0d6725fcac205e05b892eac60a3c0c3aed82aad67cf6ff61b810497de57",
+    "s3_start10008_qwen.retry_1795665992.json": "22cf80df324eb90082ded7f2b43e87d3f8a773ed889324b814e4600257c4319c"
+  },
+  "runtime": {
+    "python": "3.12.13",
+    "torch": "2.10.0",
+    "transformers": "4.57.6",
+    "huggingface_hub": "0.36.0",
+    "cuda_runtime": "13.0",
+    "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+    "mujoco": "3.8.1",
+    "transformers_source_root": "C:\\Users\\SK\\miniconda3\\envs\\vla_libero\\Lib\\site-packages"
+  },
+  "outputs": {
+    "smoke_paths.csv": "ce769a8ae296027bc8360d4f7262049cb4b41a02fd63d6c0db97d430f8549659",
+    "smoke_status.md": "dba2160d16805926239a5f14d62c47a0b9a933c8849fc593753d946176450320"
+  },
+  "generated_utc": "2026-11-26T04:08:38Z"
+}

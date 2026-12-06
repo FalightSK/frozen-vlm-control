@@ -1,0 +1,7 @@
+study,factor,original_560_winner_group,case_n,physical_reset_hash_n,GR00T_recipient_rescues,GR00T_recipient_losses,Qwen_recipient_rescues,Qwen_recipient_losses,cases_with_any_rescue_and_any_loss
+donor_action_window_29,actions_1_4,Only GR00T picked up,20,18,0,6,16,0,4
+donor_action_window_29,actions_1_4,Only Qwen picked up,9,9,6,0,0,4,3
+donor_action_window_29,actions_5_8,Only GR00T picked up,20,18,0,4,14,0,2
+donor_action_window_29,actions_5_8,Only Qwen picked up,9,9,5,0,0,3,2
+donor_action_window_29,full_8_action_swap,Only GR00T picked up,20,18,0,20,20,0,20
+donor_action_window_29,full_8_action_swap,Only Qwen picked up,9,9,9,0,0,9,9

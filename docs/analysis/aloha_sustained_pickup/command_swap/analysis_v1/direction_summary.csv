@@ -1,0 +1,7 @@
+local_native_winner_group,factor,seed_reset_cases,unique_physical_reset_hashes,native_loser_rescues,native_winner_losses,reciprocal_transfers
+GR00T only,arm_only,20,18,10,6,2
+GR00T only,gripper_only,20,18,14,10,6
+GR00T only,full_8_action_swap,20,18,20,20,20
+Qwen only,arm_only,9,9,6,2,2
+Qwen only,gripper_only,9,9,7,3,3
+Qwen only,full_8_action_swap,9,9,9,9,9

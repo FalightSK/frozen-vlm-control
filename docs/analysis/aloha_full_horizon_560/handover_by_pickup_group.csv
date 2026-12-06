@@ -1,0 +1,17 @@
+seed,pickup_group,matched_comparisons,both_handover,groot_only_handover,qwen_only_handover,neither_handover,groot_handover,qwen_handover,groot_minus_qwen
+all,Both picked up,266,207,34,17,8,241,224,17
+all,Only GR00T picked up,152,0,135,0,17,135,0,135
+all,Only Qwen picked up,81,0,0,53,28,0,53,-53
+all,Neither picked up,101,0,0,0,101,0,0,0
+3,Both picked up,86,74,10,2,0,84,76,8
+3,Only GR00T picked up,45,0,38,0,7,38,0,38
+3,Only Qwen picked up,22,0,0,16,6,0,16,-16
+3,Neither picked up,47,0,0,0,47,0,0,0
+4,Both picked up,71,48,11,6,6,59,54,5
+4,Only GR00T picked up,54,0,52,0,2,52,0,52
+4,Only Qwen picked up,36,0,0,19,17,0,19,-19
+4,Neither picked up,39,0,0,0,39,0,0,0
+5,Both picked up,109,85,13,9,2,98,94,4
+5,Only GR00T picked up,53,0,45,0,8,45,0,45
+5,Only Qwen picked up,23,0,0,18,5,0,18,-18
+5,Neither picked up,15,0,0,0,15,0,0,0

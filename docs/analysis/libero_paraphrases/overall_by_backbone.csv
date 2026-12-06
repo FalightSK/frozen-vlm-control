@@ -1,0 +1,3 @@
+model,n_pairs,canonical_success_n,near_success_n,near_minus_canonical_n,both_success,canonical_only,near_only,both_fail,canonical_replay_agree_n,canonical_replay_mismatch_n
+GR00T,60,58,55,-3,54,4,1,1,60,0
+Qwen,60,57,53,-4,52,5,1,2,60,0

@@ -1,0 +1,21 @@
+model,task,task_name,n_pairs,canonical_success_n,near_success_n,near_minus_canonical_n,both_success,canonical_only,near_only,both_fail,canonical_replay_agree_n,canonical_replay_mismatch_n
+GR00T,0,open the middle drawer of the cabinet,6,6,6,0,6,0,0,0,6,0
+Qwen,0,open the middle drawer of the cabinet,6,6,6,0,6,0,0,0,6,0
+GR00T,1,put the bowl on the stove,6,6,6,0,6,0,0,0,6,0
+Qwen,1,put the bowl on the stove,6,6,6,0,6,0,0,0,6,0
+GR00T,2,put the wine bottle on top of the cabinet,6,6,6,0,6,0,0,0,6,0
+Qwen,2,put the wine bottle on top of the cabinet,6,6,6,0,6,0,0,0,6,0
+GR00T,3,open the top drawer and put the bowl inside,6,6,6,0,6,0,0,0,6,0
+Qwen,3,open the top drawer and put the bowl inside,6,6,6,0,6,0,0,0,6,0
+GR00T,4,put the bowl on top of the cabinet,6,6,6,0,6,0,0,0,6,0
+Qwen,4,put the bowl on top of the cabinet,6,6,6,0,6,0,0,0,6,0
+GR00T,5,push the plate to the front of the stove,6,5,6,1,5,0,1,0,6,0
+Qwen,5,push the plate to the front of the stove,6,6,6,0,6,0,0,0,6,0
+GR00T,6,put the cream cheese in the bowl,6,6,4,-2,4,2,0,0,6,0
+Qwen,6,put the cream cheese in the bowl,6,5,3,-2,3,2,0,1,6,0
+GR00T,7,turn on the stove,6,6,4,-2,4,2,0,0,6,0
+Qwen,7,turn on the stove,6,6,4,-2,4,2,0,0,6,0
+GR00T,8,put the bowl on the plate,6,6,6,0,6,0,0,0,6,0
+Qwen,8,put the bowl on the plate,6,5,5,0,4,1,1,0,6,0
+GR00T,9,put the wine bottle on the rack,6,5,5,0,5,0,0,1,6,0
+Qwen,9,put the wine bottle on the rack,6,5,5,0,5,0,0,1,6,0

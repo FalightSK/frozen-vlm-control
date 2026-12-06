@@ -175,7 +175,7 @@ def verify_result(job, settings):
             raise ValueError("Primary LIBERO test must use only canonical instructions")
     if records.keys() != expected:
         raise ValueError("Test starts differ from the predeclared cohort")
-    for (task, start), (_, env_seed, policy_seed) in records.items():
+    for (task, start), (_, env_seed, policy_seed, _state_hash, _state_kind) in records.items():
         expected_env = start * 137 + 42 if job["dataset"] == "aloha" else start
         if (env_seed != expected_env or policy_seed != sampling_seed(job["dataset"], job["training_seed"], task, start)):
             raise ValueError("Environment or policy-sampling seed differs from plan")

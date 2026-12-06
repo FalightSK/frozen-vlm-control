@@ -1,0 +1,181 @@
+{
+  "protocol": {
+    "name": "LIBERO-Goal all-task same-goal paraphrase test",
+    "version": 1,
+    "source_audit": "The LIBERO dataset metadata and training dataset loader provide the canonical instruction only. The repository's existing data/libero/paraphrases.py provides earlier near/far candidates, which are excluded from this new prompt set.",
+    "design": "One newly authored, meaning-preserving rewrite for each of the ten canonical task instructions. Keep the object, action goal, spatial relation, and any required action order unchanged. Do not use object synonyms.",
+    "question": "Do the policies complete the same LIBERO-Goal task when its familiar instruction is expressed with substantially different wording?",
+    "interpretation": "This tests robustness to these ten held-out rewrites. It does not test unseen tasks or unrestricted language understanding."
+  },
+  "prompts": [
+    {
+      "task_index": 0,
+      "canonical": "open the middle drawer of the cabinet",
+      "paraphrase": "Pull the cabinet's middle drawer open.",
+      "rationale": "Changes the sentence structure and uses a direct pull-open construction while retaining the cabinet, middle drawer, and open goal.",
+      "preserved_entities": [
+        "cabinet",
+        "middle drawer"
+      ],
+      "preserved_relation": "Open the cabinet's middle drawer.",
+      "literal_meaning": "Open the middle drawer belonging to the cabinet.",
+      "surface_form_change": "Changes from an imperative verb followed by a noun phrase to a pull-action construction with possessive wording.",
+      "previous_near_variants_excluded": [
+        "pull open the middle drawer of the cabinet",
+        "open up the cabinet's middle drawer"
+      ]
+    },
+    {
+      "task_index": 1,
+      "canonical": "put the bowl on the stove",
+      "paraphrase": "Move the bowl so it ends up on the stove.",
+      "rationale": "Expresses the same final bowl-on-stove relation as an outcome clause, without specifying a movement path.",
+      "preserved_entities": [
+        "bowl",
+        "stove"
+      ],
+      "preserved_relation": "Place the bowl on the stove.",
+      "literal_meaning": "Place the bowl on the stove.",
+      "surface_form_change": "Recasts the imperative placement as an outcome clause.",
+      "previous_near_variants_excluded": [
+        "place the bowl on the stove",
+        "set the bowl onto the stove"
+      ]
+    },
+    {
+      "task_index": 2,
+      "canonical": "put the wine bottle on top of the cabinet",
+      "paraphrase": "Place the wine bottle on the cabinet top.",
+      "rationale": "Changes the verb and destination phrasing while keeping the same bottle and cabinet-top placement.",
+      "preserved_entities": [
+        "wine bottle",
+        "cabinet"
+      ],
+      "preserved_relation": "Place the wine bottle on top of the cabinet.",
+      "literal_meaning": "Place the wine bottle on the cabinet's top surface.",
+      "surface_form_change": "Moves top into a compact cabinet-top destination phrase.",
+      "previous_near_variants_excluded": [
+        "place the wine bottle on top of the cabinet",
+        "set the wine bottle above the cabinet"
+      ]
+    },
+    {
+      "task_index": 3,
+      "canonical": "open the top drawer and put the bowl inside",
+      "paraphrase": "First open the top drawer, then place the bowl inside it.",
+      "rationale": "Makes the required order explicit and replaces the second action verb while preserving both actions and their order.",
+      "preserved_entities": [
+        "top drawer",
+        "bowl"
+      ],
+      "preserved_relation": "Open the top drawer, then put the bowl inside that drawer.",
+      "literal_meaning": "Open the top drawer before placing the bowl inside the drawer.",
+      "surface_form_change": "Adds explicit sequence markers and replaces put with place.",
+      "previous_near_variants_excluded": [
+        "open the top drawer and place the bowl inside",
+        "open the upper drawer, then put the bowl in it"
+      ]
+    },
+    {
+      "task_index": 4,
+      "canonical": "put the bowl on top of the cabinet",
+      "paraphrase": "Position the bowl on the cabinet's upper surface.",
+      "rationale": "Changes the placement verb and destination phrasing while preserving the bowl-on-cabinet-top goal.",
+      "preserved_entities": [
+        "bowl",
+        "cabinet"
+      ],
+      "preserved_relation": "Place the bowl on top of the cabinet.",
+      "literal_meaning": "Place the bowl on the cabinet's top surface.",
+      "surface_form_change": "Replaces put with position and expresses the cabinet top as its upper surface.",
+      "previous_near_variants_excluded": [
+        "place the bowl on top of the cabinet",
+        "set the bowl above the cabinet"
+      ]
+    },
+    {
+      "task_index": 5,
+      "canonical": "push the plate to the front of the stove",
+      "paraphrase": "Move the plate to the stove's front by pushing it.",
+      "rationale": "Changes clause order while retaining pushing as the action and the stove front as the destination.",
+      "preserved_entities": [
+        "plate",
+        "stove"
+      ],
+      "preserved_relation": "Push the plate to the front of the stove.",
+      "literal_meaning": "Push the plate until it is at the front of the stove.",
+      "surface_form_change": "Makes the destination the main clause and expresses pushing as the means.",
+      "previous_near_variants_excluded": [
+        "push the plate toward the front of the stove",
+        "slide the plate to the stove's front"
+      ]
+    },
+    {
+      "task_index": 6,
+      "canonical": "put the cream cheese in the bowl",
+      "paraphrase": "The cream cheese belongs in the bowl. Place it inside.",
+      "rationale": "States the target relation first, then gives the placement instruction with the same item and container.",
+      "preserved_entities": [
+        "cream cheese",
+        "bowl"
+      ],
+      "preserved_relation": "Place the cream cheese in the bowl.",
+      "literal_meaning": "Put the cream cheese inside the bowl.",
+      "surface_form_change": "Recasts the goal as a target statement followed by an instruction.",
+      "previous_near_variants_excluded": [
+        "place the cream cheese in the bowl",
+        "put the cream cheese into the bowl"
+      ]
+    },
+    {
+      "task_index": 7,
+      "canonical": "turn on the stove",
+      "paraphrase": "Switch the stove on.",
+      "rationale": "Changes the verb phrase structure but preserves the same stove activation goal.",
+      "preserved_entities": [
+        "stove"
+      ],
+      "preserved_relation": "Turn the stove on.",
+      "literal_meaning": "Turn on the stove.",
+      "surface_form_change": "Uses switch as the verb and places on after the object.",
+      "previous_near_variants_excluded": [
+        "switch on the stove",
+        "turn the stove on"
+      ]
+    },
+    {
+      "task_index": 8,
+      "canonical": "put the bowl on the plate",
+      "paraphrase": "Move the bowl so that it rests on the plate.",
+      "rationale": "Expresses the same bowl-on-plate final relation as an outcome clause, without specifying a movement path.",
+      "preserved_entities": [
+        "bowl",
+        "plate"
+      ],
+      "preserved_relation": "Place the bowl on the plate.",
+      "literal_meaning": "Place the bowl on top of the plate.",
+      "surface_form_change": "Recasts the imperative placement as an outcome clause.",
+      "previous_near_variants_excluded": [
+        "place the bowl on the plate",
+        "set the bowl down on the plate"
+      ]
+    },
+    {
+      "task_index": 9,
+      "canonical": "put the wine bottle on the rack",
+      "paraphrase": "Rest the wine bottle on the rack.",
+      "rationale": "Replaces the placement verb while preserving the wine bottle and rack relation.",
+      "preserved_entities": [
+        "wine bottle",
+        "rack"
+      ],
+      "preserved_relation": "Place the wine bottle on the rack.",
+      "literal_meaning": "Place the wine bottle so that it rests on the rack.",
+      "surface_form_change": "Uses rest as the placement verb in a shorter imperative sentence.",
+      "previous_near_variants_excluded": [
+        "place the wine bottle on the rack",
+        "set the wine bottle onto the rack"
+      ]
+    }
+  ]
+}

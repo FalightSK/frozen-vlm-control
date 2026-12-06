@@ -1,0 +1,3490 @@
+[
+  {
+    "case": "s3_start10078_gr00t",
+    "native_winner": "GR00T",
+    "recipient": "Qwen",
+    "clip": "s3_start10078_gr00t_Qwen_four_branches.gif",
+    "parity_checks": {
+      "native": [
+        {
+          "step_1based": 1,
+          "integration_state_sha256": "a4e013b262be2363ccc4c17e3b66d002d015799bb7cc53534452f61b88accf0f",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.1838110837162829,
+            0.49638528615827665,
+            0.023753211678118148
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "f55c4fd00a6f6094fed917465503e4ab06d1fa1dd40d9ab4dbe2700d52474b53"
+        },
+        {
+          "step_1based": 2,
+          "integration_state_sha256": "6a59a6d7d877cc3b5c914178970a6f9c8fc7f3600733572a2bc5d0167c6f715d",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.18381110957255956,
+            0.4963834105458417,
+            0.023752069083375193
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "6e96b73cf1c66ee90c28c4cdf42c7f747249bb35255ca2f3a25e36202888062e"
+        },
+        {
+          "step_1based": 3,
+          "integration_state_sha256": "bdd6756097f69481cdf7e5578d1392864077079fb61dd2b918779efa7a396455",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.18381113514537098,
+            0.49638155557674907,
+            0.023750893176481058
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "1955a053dc5bbd870d3027221a843abe4ff56b99b5ec893d9defffd2ae75ba99"
+        },
+        {
+          "step_1based": 4,
+          "integration_state_sha256": "5bbd8233c7e7b2ea1e94b5fb4dabfdcd857f66780102e56eada2789752e5ac83",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.18369594497992733,
+            0.49616612544874283,
+            0.023815524025157093
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "64bf24f21ec823e357cb1e493e4f7fb4aefab87f4c2503c6bf5f63cca49e781a"
+        },
+        {
+          "step_1based": 5,
+          "integration_state_sha256": "b2dcd1c7a335d8f680d0d3176d40df579e6f052c568fe776ad8ec19ce8132e6e",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.1832159888585662,
+            0.494581694914153,
+            0.02355035925546361
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "ff5a8dbcbbb0c141efccc0e6e4545c3660091b5e3fc504ddf687962c41cc2308"
+        },
+        {
+          "step_1based": 6,
+          "integration_state_sha256": "81229f339014f05846873b61e2363e9a10efd256bd47fe671de1f599884ce3cd",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.18270228816400882,
+            0.49353575062156657,
+            0.02366714414696706
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "218be7c41fb53fc4b8d601c4480c655531583ba44122021c931169276c931255"
+        },
+        {
+          "step_1based": 7,
+          "integration_state_sha256": "8c931f24f1583788c9d830a8313281fd14bb8a2e050d1fbd9bb916feb008c33d",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.18224123994406807,
+            0.49259334944146677,
+            0.02353731110536456
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "7df7bc3ae0202d4ef4ad9508a68f83bd638bf7e0dae80a61ee53e41ee794e997"
+        },
+        {
+          "step_1based": 8,
+          "integration_state_sha256": "7093ece30907a73b8fe17103b86e29fc8add884b3c51660107134cfd40d246df",
+          "reward": 1,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.18166849451960515,
+            0.4912978293904258,
+            0.023245244403173305
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "14f86ada56bb9e42c491c16d25c4407af385aae88aa3d85260adba19a43c9763"
+        },
+        {
+          "step_1based": 9,
+          "integration_state_sha256": "dfe6cbb0a7ced5134883031c005b05c963fe15da6785cd141aa1a2aba7578f18",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.18073173482695387,
+            0.48891920941067935,
+            0.02361121724883059
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "933ce7e3aedead5295e8785bae0a553aae27f62eb050c08656a1222ff925edf4"
+        },
+        {
+          "step_1based": 10,
+          "integration_state_sha256": "670ff10fd08fae4481929f35078ec407695d5a69eb4c714264a09cb947fe51cc",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.17955074508634764,
+            0.48781483074260523,
+            0.024763926962859437
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "9d319bfe04799147e7a5c7a02bd567efbab1ed42b0dd0fa34f2b03609f773a35"
+        },
+        {
+          "step_1based": 11,
+          "integration_state_sha256": "be5ca611c14e74b66b5392d3c6686b377f5006f3896d1fc11dc27a7e128e286d",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.17828529961748085,
+            0.4875930329998258,
+            0.026826900505685404
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "21e3b9fe2a9e9892ed6eb945ec9a8152e95fc3a53d377db7b0afa3b0172357b8"
+        },
+        {
+          "step_1based": 12,
+          "integration_state_sha256": "38676509fadccc044edd0ee6a4806fa5ed4413630a0cabd5f5623b3911b5b763",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.1767957129216835,
+            0.487616980163722,
+            0.02935331024176867
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "c6cab06dca73d1c38e5a8fc6b6bebe26483aaee037266f436d1686aa6c65762b"
+        },
+        {
+          "step_1based": 13,
+          "integration_state_sha256": "a7e6984823f0c1aeb6a4a43035295a03430863c45672a0d4edc7f9b86121c385",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.17521082088020123,
+            0.4875098336539371,
+            0.03144956230662416
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "331f9f1cc4dd76a4f2d957687c58c67752862d99ec2677f15be8589a51eb719b"
+        },
+        {
+          "step_1based": 14,
+          "integration_state_sha256": "a628761dbedaea0b66612cc7db500aebbc4aafc166678e0e26ddd4f7e76e67e0",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.17346258135534226,
+            0.48780675249444994,
+            0.03506119797971067
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "eefcbc2d1d62267e4b9bbc7460cbf486fa2e4fc07b443c874cd70b00b510796c"
+        },
+        {
+          "step_1based": 15,
+          "integration_state_sha256": "657cd02396c0287f2b794c2479ec908ffaed4c4ce6a17bf3d41843527cd945a4",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.17141405167120496,
+            0.4881074275089611,
+            0.038969555095539975
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "9679bb72326f3fd6fdb0265ccadaabe8e4bf8ed925308b70747695d98dc4f589"
+        },
+        {
+          "step_1based": 16,
+          "integration_state_sha256": "17ddf63a0a40cb56fba57ef18b454ea8168e3333c29d85109848a9bf0c8d57b0",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.16901367170698156,
+            0.48823078684447246,
+            0.044389122596042996
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "804dedde5552cda7f8d133213507289b11a0763d48b9929abb842cafcb24dcbd"
+        },
+        {
+          "step_1based": 17,
+          "integration_state_sha256": "c859598cf09cb9e4b27833143d813bed89ddaf0770dce7b7d1858a86b86658b4",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.16669881706142287,
+            0.48820684057812286,
+            0.04692200464870144
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "392c47fb23d5b4064cae01c07dd14762ae636de0b6fa9cfcd1467781e36b8084"
+        },
+        {
+          "step_1based": 18,
+          "integration_state_sha256": "99fb6bdd4b323b95dc39177d0db8ac87da07709d635d64a8ca7863872a6daf7c",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.16446387227301432,
+            0.48820380179939626,
+            0.04556556449259175
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "fcceb8f5f6ec802fe3e39b0c6d3afe741bd1438645131666432e3532f9e8d230"
+        },
+        {
+          "step_1based": 19,
+          "integration_state_sha256": "3791d1048ed2d8733dcf7223c4452a8e944b193dc3e411d7ef692e1c48656d24",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.16230892748460574,
+            0.48820342994726385,
+            0.04036512433648205
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "67093d7afa1056d12f39d05b59b1bf793c937319b2afbd0af1cd53fdcf0ce793"
+        },
+        {
+          "step_1based": 20,
+          "integration_state_sha256": "ed92a8bd037705e5731e2464e4b18995bf830eac5efd479a5d4debeba0aced27",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.16023398269619718,
+            0.48820338444411254,
+            0.03132068418037235
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "83bc2ae822599df8bc0853633058ecdc24f21c927c20358b4b32d9d139817b02"
+        },
+        {
+          "step_1based": 21,
+          "integration_state_sha256": "5bd4209b16ce9881187c37d0cf912619c3f1fd16aa3f8207b37aa6de7699bcb3",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.15849066848028706,
+            0.4881860084253716,
+            0.0205885208113795
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "d55431812a0f6e6249d4cd309cf47ef022d83c0fccf34c789eeeaf03726c0875"
+        },
+        {
+          "step_1based": 22,
+          "integration_state_sha256": "bff6ef963c16511d18a9bded85afa234839ce91e8e7cde234f0033f3b4808360",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.1582026689858412,
+            0.4880687539650138,
+            0.02074786912963247
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "2814cf81f26cca0653b5eed5a2140f5af0f58795fc3ec76849497e0f6d7fb288"
+        },
+        {
+          "step_1based": 23,
+          "integration_state_sha256": "3ab32a49c26fd4fb16051e3fda1823145a61c42e88fa3ad7ff5caa512560a1f1",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.15810779398863312,
+            0.48794422999589165,
+            0.021916010939346278
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "ab6e680e513fe7bf907828361ba6d7a4283b21c7a4e01b545bc6ab40c6445fc7"
+        },
+        {
+          "step_1based": 24,
+          "integration_state_sha256": "66b65b8a656633288fc43546e49e621330ed41d21ab25f4b8ef2260272fc263b",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.15803254120757465,
+            0.4878273638713953,
+            0.02240789918910626
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "af7c907079b7ccdff1d51f6dc08f803b243ee783d9c9c8b06fce6a50214f5940"
+        }
+      ],
+      "arm_only": [
+        {
+          "step_1based": 1,
+          "integration_state_sha256": "776aefb23ac9e30f5e9990bae1ab596a2c56336959e654e0bcdca223f6eb494f",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.1838110837162829,
+            0.49638528615827665,
+            0.023753211678118148
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "a463a2c940ecb863b4896aa49e3706b3170274c6d31aa61c54f1403875b88a2b"
+        },
+        {
+          "step_1based": 2,
+          "integration_state_sha256": "725d0ec062a5f5aebf928088dfe453cb61e2b9291d4283509fdbf00867146eb3",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.183643024436057,
+            0.49613206132680365,
+            0.023839742220214004
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "e6c3bac950385c38b3d17ae93c58d8ee29c32de991e970bac7942b5486fa6e82"
+        },
+        {
+          "step_1based": 3,
+          "integration_state_sha256": "c7ab093b0d00dbd12a93c8fdfbc3b6a9327d0276eed1ceec666f3bf122727922",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.1828907278857618,
+            0.49418954904994006,
+            0.023534791836341756
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "bf4661c477837ec0e8196bd8cd63778ff9ba2fe423299a6143b6a36da0045093"
+        },
+        {
+          "step_1based": 4,
+          "integration_state_sha256": "f60b530dd55ce58d1b88f4dabfe74d6f35497c806c83602ad984ef842f49d44e",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.18247186573045396,
+            0.4934982984036136,
+            0.023790652821427054
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "cd336ff4d23897007156f021b85c53a96d9f4dfddad890422b6b9225a9a1b809"
+        },
+        {
+          "step_1based": 5,
+          "integration_state_sha256": "24257e0ef21c460a3671418d5a593abb46be65106f6d69069e82ef2e717aac93",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.18181950882110293,
+            0.49230884769964955,
+            0.02333536938117954
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "398f3df9a6fc141692ee22e9e17bb9b43d5698c6348a936bc8571c2c9597a5a1"
+        },
+        {
+          "step_1based": 6,
+          "integration_state_sha256": "a0092d6c7b4a5c2ed3e9d8ada936a887d041345842edd8f0622997167b342d34",
+          "reward": 1,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.1817163990080392,
+            0.4919768854438169,
+            0.023413694544828813
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "45fc599392967deb2d694bc561088d69de1769864c031b91112d76ab3aebb3c6"
+        },
+        {
+          "step_1based": 7,
+          "integration_state_sha256": "98ed83521bf23e609c1fc51ecf705f9ac00b03f6c41c050b29f03682ad48108b",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.18139395169083836,
+            0.49070756835959206,
+            0.023206886365224232
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "75e4f6e37016455a37bd0dd4466c40ccfc20ef31cfaa8987abf232e581cb8742"
+        },
+        {
+          "step_1based": 8,
+          "integration_state_sha256": "a4b8bf687bb29f2c44d5098a5c087a1c29907f86677f406add1cc38838ce0d75",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.18114191697870757,
+            0.489630037838528,
+            0.023492951471133155
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "0656db5e9677d9ca7927fe2dc54e67a609761281f72fb181853d1772a2990fc0"
+        },
+        {
+          "step_1based": 9,
+          "integration_state_sha256": "80b800ed5fe0e58d8a91fe412d4150b4fb5f7c0e69f53430b8d74fa9ad02e68d",
+          "reward": 1,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.1807049251410233,
+            0.48737002791505396,
+            0.023043627812487134
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "63265f318e8b2eb60a9b136cf8f1a4b3183925b385e2a44e4478926dcb3237ec"
+        },
+        {
+          "step_1based": 10,
+          "integration_state_sha256": "ade649809982f884891d5c26d1f4f6de5b6c1eb879281f7f5d498ee8203a2c73",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.1799485744540878,
+            0.48705705381388714,
+            0.024088911185488816
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "770a17b7e898d05056f7f18a2b40cad1c13ca64ba4097c50f6825dabe1206ac6"
+        },
+        {
+          "step_1based": 11,
+          "integration_state_sha256": "82e10c94ac2ed97e97ad8eb15a7d8d9cc00052d43e9283ed5619019ff6f58b00",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.1791272603639445,
+            0.48704679288278474,
+            0.025449560608719085
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "0b8fc18e6d8be016061b12e2b340de383fbe68c94e8e9e76e4170813fd23e616"
+        },
+        {
+          "step_1based": 12,
+          "integration_state_sha256": "6a2c5ca427027994e7e5eed372557ad9467d497b548a79e32db71bb7aa12eda5",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.17808684068290068,
+            0.4871531189382348,
+            0.027150536046923225
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "ac0bd55c6f1c41738bd3be5bb1ccb8afdfe7ab4a9cc188908c185de565aaf950"
+        },
+        {
+          "step_1based": 13,
+          "integration_state_sha256": "c44c98a5c49e2cd11de6404af64d25246dcd45cace220b0749e1f2ca4829f0e2",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.17679872110254508,
+            0.4870255621529004,
+            0.029018217038791486
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "ee51a568f73a88233794bfcf9c870d305741d7cfa5c54ebc6db8ebe2ec24993e"
+        },
+        {
+          "step_1based": 14,
+          "integration_state_sha256": "61eb1222bfd83005a155cf82f91a00ce0c35b7469d2bc189fbeff7b317472ce8",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.17521460413672268,
+            0.4872700167570267,
+            0.03225271661583952
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "f1391c2ffcbab283b9fda4dd72643d709cbd2341fc06aeef536fe298001998e2"
+        },
+        {
+          "step_1based": 15,
+          "integration_state_sha256": "c192c0f73eceb473b48d0d0dbf462438906121c423b3d34271aea59ce05848b5",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.1732763431852001,
+            0.48765390582747303,
+            0.03629009119921573
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "f16e7d174c3c85a8ed2feefae158ae4b9e4dcef24287830df1dccb0bab95ae79"
+        },
+        {
+          "step_1based": 16,
+          "integration_state_sha256": "d625174b950e0b288633e87432a5ce557f1a989f859e8bd97aedf3f403b39663",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.17076660034062915,
+            0.4879595039524099,
+            0.04162558917992232
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "e727198efd2269e887382d0b65e6329308e1f072c8679b1ff8f13cdb23c4b94c"
+        },
+        {
+          "step_1based": 17,
+          "integration_state_sha256": "d878f41fb0f09a467a41290858855de6b8dbc071a3766de79d03a856edffb370",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.16801041151358365,
+            0.48799720589808426,
+            0.04384754577532774
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "5678669dfdd706ade2b028bda7ebf568e5f5e78b641dec7924ebef1f420579d8"
+        },
+        {
+          "step_1based": 18,
+          "integration_state_sha256": "5ec4b60630e8e4bc0517a262b6c7404aff48564cc8628a09f0ae71479079ede6",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.16533422268653816,
+            0.4880022188712536,
+            0.04219190237073316
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "cba6aade55696b62c5cbaef662cb7628913a485c8c8fa24767d3bc8529d98b75"
+        },
+        {
+          "step_1based": 19,
+          "integration_state_sha256": "bd84ec643a8911b608d36d8fb8504037dbe2492e24a0d2a2a4bb1b3b6bbe30d1",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.16273803385949268,
+            0.48800283230346775,
+            0.03669225896613858
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "476ea8f35859c3856ebdc3b8877f278c3907e41c5a3b80843cbc02f874ee7fe0"
+        },
+        {
+          "step_1based": 20,
+          "integration_state_sha256": "18e4efb05ccc54cdb299ec8a821d94e63ee68e9a57e3537a7749725b64105a33",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.16022184503244719,
+            0.48800290736851776,
+            0.027348615561544
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "e4d668cb8b4122da9cc291ad46d85fb9779fc9dc1730a090b52ef9d14c259121"
+        },
+        {
+          "step_1based": 21,
+          "integration_state_sha256": "3714f430492d8e4e0ce7a502596ddf72f8a0a2cc816e918ba4e7bb54d5b42a94",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.15836579487442728,
+            0.4880461382815921,
+            0.01872228779160018
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "9f854de4ef85d575e0e7646ec9b1bf1e7cf8c37df49a97e3bc9bf51ad2ccb036"
+        },
+        {
+          "step_1based": 22,
+          "integration_state_sha256": "0175e69131c6845bd4a6775a067af83ee3ea0f0c2f8f13909bfa76bb2a1e7011",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.15788983391556144,
+            0.48807520894971584,
+            0.019555387348633678
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "f2408d3618fa102478ff1bf17266b04035647ba90845210bcd7e8f26937724ae"
+        },
+        {
+          "step_1based": 23,
+          "integration_state_sha256": "b9028868834a9f1ed7fefd4a2aa7d7ca7bddbbd9fb99d33993685fd56711aa3e",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.1575824264804026,
+            0.48788607359644365,
+            0.020691993403914873
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "e348a4eecb8092ac178746664fcea9f21a47498ce35c9ba53220ca649590e51f"
+        },
+        {
+          "step_1based": 24,
+          "integration_state_sha256": "77905f8b9b6f2a46e9d3a5f6fcfb8a567042ba7a0171d6fb964b1334c155b373",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.15738950161948534,
+            0.4877118635627414,
+            0.021151138585572077
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "91c86afb84a3b5246af437f4c661fbbf462a049f7d6cf3c9243f939cccce7435"
+        }
+      ],
+      "gripper_only": [
+        {
+          "step_1based": 1,
+          "integration_state_sha256": "4a9d094f6617476e2d09b4fa1f9653d2ee1d1cab5f98e4c547cfeb643701eca5",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.1838110837162829,
+            0.49638528615827665,
+            0.023753211678118148
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "dc0878407d5dd4da5bff0207355aa7268be268ff12282ec0619db1bf458b69de"
+        },
+        {
+          "step_1based": 2,
+          "integration_state_sha256": "1dc9a7444829753350d9db47c16b6abcffdec777ed673c9032e6a8e6ae9ab71e",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.18381110957255956,
+            0.4963834105458417,
+            0.023752069083375193
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "d7ae8f5a9b3448db62f5acdf0b0e74423b113fa1e7894dc220988d9159dacb91"
+        },
+        {
+          "step_1based": 3,
+          "integration_state_sha256": "4c492332b9744007f74cd9ff817af9a502948811c397fadef365b076f19a27cf",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.18381113514537098,
+            0.49638155557674907,
+            0.023750893176481058
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "9ed666f783a3c9cb69fc51959714c6f06ea836db5088067d64d99fa2c97659b6"
+        },
+        {
+          "step_1based": 4,
+          "integration_state_sha256": "bbf3d08e37f226c0f8cbc330befd8204b6a1dd9be2ef3eba7b2ea798e565d95a",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.18358126785637863,
+            0.4958189076803382,
+            0.023853373983458354
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "0cf2c5eb2f030c0ae762125e104af2f1e5d71bbb1e2d4b5a0d6e3f3861a0a9de"
+        },
+        {
+          "step_1based": 5,
+          "integration_state_sha256": "471f1d3272aeec5577068bd9dcf60b9a3f7e1c08e8ece8410a01050aa0ae978e",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.18273739651663537,
+            0.4927469452459344,
+            0.02349023898846879
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "723e0151341ab8e83babc9084a32e4acaafbe1ab1cdd64dfbdcbd608efa0c76b"
+        },
+        {
+          "step_1based": 6,
+          "integration_state_sha256": "7c431deba86cd164d111d949e3ac44e22f9282bf7910359804e525a102f14427",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.18198243758682411,
+            0.4912330742097937,
+            0.023729974552169
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "1bb36812c2522905856cc2d0ed00dbeedf1a055a30b03236350caaa172a886c3"
+        },
+        {
+          "step_1based": 7,
+          "integration_state_sha256": "dd46d4e39c33babe8be49139e1e8bbd46cd8859ce8d36a50f0ba70814e32dcc7",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.1810959791028901,
+            0.49108330649682624,
+            0.024094542127850758
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "18d52fa963e5a3e93551abeed0f6907678181114cc235af5d9b28bdced850139"
+        },
+        {
+          "step_1based": 8,
+          "integration_state_sha256": "cdbe064a9ba25527bdad3de0bda1779088e66980839f4a1329efa952098a871e",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.18026193545140326,
+            0.49078770458956017,
+            0.024436340438942113
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "0e028d0264041e7ba23ecea1f47a5e055104d1cc9648a3ffdcc3b9ef45a3f6fb"
+        },
+        {
+          "step_1based": 9,
+          "integration_state_sha256": "25b6d6072b5df213983650fa72dff00815c37cf8f9cccbb7084f88b5a3e1c1db",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.17928356001415807,
+            0.4899193819149716,
+            0.02519817461763873
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "484c0722ecee3922013239a993f1875e1a190fb7ae1da3dbf3373eacf4106e5a"
+        },
+        {
+          "step_1based": 10,
+          "integration_state_sha256": "5ec67db9ae6ab88e3f73174797e7d454b19083e1c37b8524a935fdaac12b2d33",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.17790133143301945,
+            0.48927412272905346,
+            0.027420902078587602
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "6521492f624f63224ae5c0fa77b076738acc7f0e8310c37ea12accd88bc7e676"
+        },
+        {
+          "step_1based": 11,
+          "integration_state_sha256": "f725efe4fcbf7a7e6eeef8d917605294d56c90e8b5c91c5c8bad5eb5983bd5fd",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.17643742883729188,
+            0.4891898641096904,
+            0.02941672210876513
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "fe71d688ae8a9ef3084837f7ac3e74c6a8d64f95375204ed3718d1c7f94f857f"
+        },
+        {
+          "step_1based": 12,
+          "integration_state_sha256": "f5e6d04d12eca3284a2ba2b93912836f8b22982340a4af1ff0da8a8a8b9c088c",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.1748561200718758,
+            0.48935780283788044,
+            0.03179973402127889
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "6c23ad19b6e8d681d84a204d18357403ef0f52095fecd9a77c395762bd605ac6"
+        },
+        {
+          "step_1based": 13,
+          "integration_state_sha256": "4d29725ceb1ee54ceded320a02f9a894fae658078dd4c8581636cdbc2235fb7b",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.17327832801270796,
+            0.4892092885932603,
+            0.033983808152812316
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "56074d74070de0ad29ceb310b1681e937a08ab7192cb3333865481fd51b5646f"
+        },
+        {
+          "step_1based": 14,
+          "integration_state_sha256": "c8538d78b30aad2652cbe38d3ad1fc1ac177c6a04dc0152203e249fa2fd2bacc",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.17191878556327106,
+            0.48936076215128954,
+            0.03821283733863628
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "8ef4cbe0fc5eaf079a66df585cf1729b48c0a5dcb497916c6f23cb972d26f662"
+        },
+        {
+          "step_1based": 15,
+          "integration_state_sha256": "4699fb9e34b2865c85087df5ddb85075029cd3ca2db9e027667280f6cf915e7f",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.17023666782791969,
+            0.489401984988534,
+            0.04264593931261313
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "79e149e0bdbfbf6d9c394b360d06f424b382a9f4972a85feb37fa70d5465a4d7"
+        },
+        {
+          "step_1based": 16,
+          "integration_state_sha256": "8ea2fe3abd1686985f19a59e62d82201f746e109952a3ecda45c09f70152ffad",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.1681097854814476,
+            0.4894124137791912,
+            0.0484623283252406
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "ff711080c154e13c49ac86eebeadd8f01835848ef23d5cf4cc9ad21f7e77a713"
+        },
+        {
+          "step_1based": 17,
+          "integration_state_sha256": "47d813c0717e3928a0c33e9886ce4c9ff2e2ef6b01f69a05ca5326afe854c3ee",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.16576388522372387,
+            0.4893559958541567,
+            0.05120324316495801
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "0827ab7513adca867caa539e2cb8111324ab95dae2eadaf845708794ca16fdac"
+        },
+        {
+          "step_1based": 18,
+          "integration_state_sha256": "eb5c34d99288e77a4c2308275845576d56e9547309f363e3ed07eb78679133ee",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.16349798496600015,
+            0.48934713372850175,
+            0.05005535800467542
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "7d395be7fa1c398f0a0e23259f41d219adebc5a94b4c3cf01ad7f6264aaa6fe9"
+        },
+        {
+          "step_1based": 19,
+          "integration_state_sha256": "15505154b3ae32d83ce149b23ad4819994bbd73dc496685b4bbecfcaa0231acc",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.16131208470827643,
+            0.4893460492795772,
+            0.045063472844392834
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "3f664e585553151a4396061789533d2b81164604bcdd3ba655296e797b6542c5"
+        },
+        {
+          "step_1based": 20,
+          "integration_state_sha256": "431fd4e2f249549e6d6b453be9e6cb7633564c079d85198f59938a7b0d896949",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.15920618445055273,
+            0.4893459165767116,
+            0.036227587684110246
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "af6d8589656dd4745dc80fe4f44aab3924eb75066b52071b340d814cf175c36b"
+        },
+        {
+          "step_1based": 21,
+          "integration_state_sha256": "177a21792655200c985bd5937e1343d40837896ab68b0b8c73d32a6308e0a1a5",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.157180284192829,
+            0.48934590033800257,
+            0.02354770252382766
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "7174a24e7c570e86754328d717f70d549026d7adaa4c2e6e7343cd4c9a250b13"
+        },
+        {
+          "step_1based": 22,
+          "integration_state_sha256": "a91847ec2abc4d43fd4084f9224429ad6272ed68dcbc8b0f0d15fb73ae781ef8",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.15657912362167786,
+            0.48924512812470755,
+            0.021087387683835
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "e402e12b59f5e7db9e5777da5e140e0404b80e017794fc37f86bd1a96ea55de0"
+        },
+        {
+          "step_1based": 23,
+          "integration_state_sha256": "33a7e4599731bd364c09ccda791bd01a71477d1e2216fa8eb0597161fb5f4b24",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.1564515402365844,
+            0.48911469051287115,
+            0.022559715856503293
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "12b721c573d021804651486d56aefef0735d6abeca1f074c9ec2864226cfcef5"
+        },
+        {
+          "step_1based": 24,
+          "integration_state_sha256": "e45d3ef21a195162bb803a79e189617605b1543d971cae34e887dbc3226b8228",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.15636042437063188,
+            0.4889917992090296,
+            0.02332038578329899
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "bc969bb59e77a2e55e5d97c5e85a3ad6b1c62ba3970dfe216def2f62c21b480e"
+        }
+      ],
+      "full_8_action_swap": [
+        {
+          "step_1based": 1,
+          "integration_state_sha256": "34a14ac9c97409d220c71859a617c30a3e4a6d130382c89453d0529d77c493cf",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.1838110837162829,
+            0.49638528615827665,
+            0.023753211678118148
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "7c2eaa0ef980f610a2840d9e2bf3ed4c744134d5a2d9c0e8e2e9870b5983fcd0"
+        },
+        {
+          "step_1based": 2,
+          "integration_state_sha256": "f0f3b18ad821c8695c3609e56f00dc0d4550d3a307e50445f5b7e05047f64241",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.18321544719349664,
+            0.49504203489948284,
+            0.02393305855485907
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "163a6095da8c3f482a4044984a9aeec51d0f9bcf30f9958badef01eea8b52cea"
+        },
+        {
+          "step_1based": 3,
+          "integration_state_sha256": "724a40e242a87677610b10bb942eb7cae696a6e187e34effce86d3a95fd16348",
+          "reward": 1,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.18226912995533015,
+            0.49244241723209187,
+            0.023535904496496896
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "df899aa53b4f6f176927991781fdfe02c617bf812e96ec9021e50764698c9b16"
+        },
+        {
+          "step_1based": 4,
+          "integration_state_sha256": "b79f39419deb622c48af8355c15f5232516e6125ba7c35280118365a36fb451c",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.18103126852602083,
+            0.49017654338711314,
+            0.023733817788624524
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "e05034b628ca78e6b540dd19fb21ee85ae84ac791898baa129cebe7246078eef"
+        },
+        {
+          "step_1based": 5,
+          "integration_state_sha256": "07b3777f8578bcf87fa7fba2870d7d700f17698fcd82a7087fc8b42cdc1f9e3a",
+          "reward": 1,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.1804418704966436,
+            0.48886100599412863,
+            0.023004713491908874
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "72a04460bc0afde46a94f1a1568b830b8724a2c6d69927db81feb01f975c3753"
+        },
+        {
+          "step_1based": 6,
+          "integration_state_sha256": "91fc6868dffe5ef4b8e1b214b907e183463a23d12710bfd0b7d5b6ada5597fc0",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.18007868299161967,
+            0.4885519004269324,
+            0.023574680231510582
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "0bbb7e29586e7f137d99b552312e017bfcd43014795f259445886af4143adae3"
+        },
+        {
+          "step_1based": 7,
+          "integration_state_sha256": "6ad01f9d105ae7bc8ea6487c367f9509aa0212278bb258a81b0dd181f07d4364",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.17969698254480762,
+            0.4886100224660567,
+            0.024125411041943715
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "9c9d04bdcffd642e6547d7ac04dcba89b5ee541942d9cba207593a10ac87f5ff"
+        },
+        {
+          "step_1based": 8,
+          "integration_state_sha256": "ec662da3f3b9f6b1f59a170ae1650a5235e9b0422fc033f6160415a8844c3dea",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.17926980241445606,
+            0.4886564422487486,
+            0.024720753945495506
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "803076e088aec414f2693940a454a05604aed48aae9c141881c3d4d375a5760b"
+        },
+        {
+          "step_1based": 9,
+          "integration_state_sha256": "3caff651b3c0d3a006708ecd9b14b4949bc8b74c1e740aad8dc9059d678f8f87",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.17871291108610393,
+            0.48827879443470723,
+            0.02527510117169404
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "d9de2cf9ceba825d3e2a938a42c94bafa4c0abaee1444ac65fe8c7dc459c5b5b"
+        },
+        {
+          "step_1based": 10,
+          "integration_state_sha256": "04139008b4790f112c60d80802dd7c52de7e4b65748231d042b569d39ad2e8b7",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.17785466956661644,
+            0.4880219324278555,
+            0.026238179180999365
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "28108b5f568b1c302d376a40cc42ab7ed551c42ab25a26992241083f1e5a1693"
+        },
+        {
+          "step_1based": 11,
+          "integration_state_sha256": "4436740a5e2bd04387afe5f9d5d0c88452f47d8d6cc9901e43da0ca70dfba600",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.17689045967228686,
+            0.4881322679640287,
+            0.02747206783646661
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "452ca7aef12a88a8fee88761a9f2387c3d1aa3e8bf18bcc4d1df3a1a293a27cd"
+        },
+        {
+          "step_1based": 12,
+          "integration_state_sha256": "40959f4b249eb3770f5a5198bd61a118d9e1644cfdb4ba8308bf1ced7eff20a4",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.17576835276308414,
+            0.48836889694618335,
+            0.029073629429092536
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "2959b21c776e1693c3bd3e1fef78ff3ddccb3d0f18a1d16b9cc4c17277bbfb04"
+        },
+        {
+          "step_1based": 13,
+          "integration_state_sha256": "917bba9179db89a923ff08e9d5d3c1fd28c0912c18ef64baed798e529d584545",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.17456789631863937,
+            0.4882368254767083,
+            0.031016414614670973
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "4659d0054f04d2de0ec46343436a44d1eed7b1050a3106bcede57777eebf3abc"
+        },
+        {
+          "step_1based": 14,
+          "integration_state_sha256": "c741ae8ab3f3995740e3b29b88d2e41bb72aa267434a9cba5d23ec67b3542080",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.17334120965788086,
+            0.4883325173763619,
+            0.0348424451058199
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "a786f0ec550b1830ef97d9a96f43e39db4d99328cf64cf1a1acd449db16c860f"
+        },
+        {
+          "step_1based": 15,
+          "integration_state_sha256": "76d41a9e07438dbb8a3be24322f1a55e89d7eaf95b42b479c289cb89c607ade7",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.17161479027530213,
+            0.48840029255320805,
+            0.039416800178398964
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "e07b107135ea862b39924602ec9250b437771426690efb68c1879e552e8b3764"
+        },
+        {
+          "step_1based": 16,
+          "integration_state_sha256": "525dced2f642dbb8bbef3c2826784b2c24784decae0651ee496a57f871c9d5a0",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.169254395298572,
+            0.4884427794397407,
+            0.04547551250522541
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "626b87939ef8c209f8cd88b26dcd86b77d5ea2af6f8d89ae24f3638f7a39058a"
+        },
+        {
+          "step_1based": 17,
+          "integration_state_sha256": "8038d1d58c1e24a6c6aac91cb060e453eaa5730fb127f8374cf60de7e51880f1",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.16680621475764287,
+            0.4883913446011848,
+            0.04824762041566326
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "ed6e4505abbb14d57622fe3aa6d57db443a7cf5c7cdcabafe4708919921aa12b"
+        },
+        {
+          "step_1based": 18,
+          "integration_state_sha256": "d53969b896d838feede4458dcb87bf6d496b684818225fb367997217b26547a3",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.1644380342167137,
+            0.48838365144932994,
+            0.04713092832610111
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "f38d3d72e6b9a5bcf6e054f36b6817adc24a572a7d57a15466dbf5887dbe7662"
+        },
+        {
+          "step_1based": 19,
+          "integration_state_sha256": "0502b7e75d2702d2c80b173c3069eb1250988e97f3d2cd7d531a5d0fe234f7eb",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.16214985367578455,
+            0.4883827100464905,
+            0.042170236236538955
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "5c9f650dc5efdbe7817ef4a17861e7fe8233b5a191332f99a5bbc5c83e85cd9c"
+        },
+        {
+          "step_1based": 20,
+          "integration_state_sha256": "0564af2e1a6914eefcca57fa0e0965d80aeafcf9cce2e26b71e724d48ff28974",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.15994167313485544,
+            0.48838259484802266,
+            0.033365544146976796
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "28e621e74f22e1487d584d61420f76e18d6d9988bb4cf4243d5ce32b873bbfcc"
+        },
+        {
+          "step_1based": 21,
+          "integration_state_sha256": "2af968ddd105f5b859d2f975e57474f8ac67266a7ba821e2f0d4198d1e94176e",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.15796255614006133,
+            0.4883729663856782,
+            0.021874988932227262
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "ad0d9d013626e0d0dc85e5c37d3c11c7e4b045135688b7f33864677eebe9fb41"
+        },
+        {
+          "step_1based": 22,
+          "integration_state_sha256": "60c364802be5acc8b9677d5e55eb19e243b0cfa16d132a56a02736c224e1dad0",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.1576026959047742,
+            0.4882594818218919,
+            0.021361160536623763
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "2f8f7f560f7393732efbae9882a1cb9981c5bb6e58e6d3e3aad3087f55f506ff"
+        },
+        {
+          "step_1based": 23,
+          "integration_state_sha256": "12382402eeee4c114d5270e043e6402ac60e8b4ee94a3f737a3b684adc6116a0",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.15752050769690473,
+            0.4881338155288799,
+            0.022573495436897968
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "d2e943f136fcc814cf6ef5f778d9c19c6ac60dcb269a6309db085d1e352f6381"
+        },
+        {
+          "step_1based": 24,
+          "integration_state_sha256": "f3d2b1399a0bbebe4f3e82499a1c93011de820684c7b00b1e5d0b998197c947d",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.15746379445303463,
+            0.4880162046703825,
+            0.023129770097191568
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "97f204194cc4ff8a940a9caae1af4ffca599d8b768ea379fa509690cf0e44c28"
+        }
+      ]
+    }
+  },
+  {
+    "case": "s3_start10056_qwen",
+    "native_winner": "Qwen",
+    "recipient": "GR00T",
+    "clip": "s3_start10056_qwen_GR00T_four_branches.gif",
+    "parity_checks": {
+      "native": [
+        {
+          "step_1based": 1,
+          "integration_state_sha256": "59cae7bd3e4ae2cdb8d107e930d3ae47f34ab9997a64acf7bc0a75e19166db5e",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.0571887483453559,
+            0.44517491990990204,
+            0.021833040215010334
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "78592c0298edc6098c42ae713a22508feee4b65398f91dfd8530e607423b32a2"
+        },
+        {
+          "step_1based": 2,
+          "integration_state_sha256": "cc370764c7d8807dd91bcd4031b90ac0b0a42e11e6c75662ddcc8f7daddd228a",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05608298036796979,
+            0.44551473426241417,
+            0.02449410374953199
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "b525d675e443e2d8fc01b3574c2755dd7266d7c5e6da3b82c950b3b804952461"
+        },
+        {
+          "step_1based": 3,
+          "integration_state_sha256": "4b0790ba159a3881bdddf5a21471768bef6b2bbcb646bb0048f9f4004f10357c",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05521641183394994,
+            0.4457604049061815,
+            0.02718710632865473
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "a32c37e0e7d18b977efacfcec9bc4e8aa4cb5884daa44606fdb1f28190a755e9"
+        },
+        {
+          "step_1based": 4,
+          "integration_state_sha256": "09ce7393a48adbaf2eb5b4016135e05636160096be4e76c99080c265db1e65e4",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.054353915316497164,
+            0.446019847118874,
+            0.030230836130041936
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "aa356e62bcd2022374d064b229dcbe906d3c8dd43a829bdd9e82cd091064546d"
+        },
+        {
+          "step_1based": 5,
+          "integration_state_sha256": "a7788824dfefc1baaf9df6b58aca4c6349b432589851298c19c8fa352e3330b6",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.053494922632834875,
+            0.44617192556413177,
+            0.033946829452854994
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "23ce6b917f9617233f103aa384d082492fffa718879df5306f882fd8cd1cdb35"
+        },
+        {
+          "step_1based": 6,
+          "integration_state_sha256": "6da5c8afbfa13a12dbce3211dcc4a198d37334f00b4c1485e10d6168094e72e6",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.052596169431311596,
+            0.4461964645435802,
+            0.04004415149948426
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "335056c3b87b05a647599687f240f0ea0229a46c2f82f2d5d456693c9db3c6f3"
+        },
+        {
+          "step_1based": 7,
+          "integration_state_sha256": "9b5cb944e5581765748013edc0be0d263a38653e7a6b623ced0b72dd55d9a2f0",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05130584737959331,
+            0.446201448478267,
+            0.048041503175139666
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "0f77a994faa1d74db777de1844e6a9813e3d7d04e699a3661b3b5aed88bff8e9"
+        },
+        {
+          "step_1based": 8,
+          "integration_state_sha256": "4ed66a28022e2188bb86d19e36bdcb5a1026914cfdc280d632d352d61361f57c",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.049726340176149374,
+            0.44602328527050916,
+            0.05608573826864234
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "ea356f789a6c9696e564c8015a998af240a7f108cdac06636f171e8706768f79"
+        },
+        {
+          "step_1based": 9,
+          "integration_state_sha256": "d99e3bc06c1c1de5a98614237604fadb62cf702d47ba9a6197ece703e33dcaa3",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.050236374356024585,
+            0.44479016150186607,
+            0.08504781706964842
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "c48d92682afa334231ae4cb8f0355a92f13f4439158982b7614616efd9ea630e"
+        },
+        {
+          "step_1based": 10,
+          "integration_state_sha256": "1b5c4c04b772db44f2bfc23cc39648ca0f8c09c803f7a475e66cf00a3f56b94e",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.050692933451168896,
+            0.44249705326726535,
+            0.1123672878710609
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "f5ff9d15f0b00eb7e3774616b73c24c61a966600ccb2bc29417c6eea687ee733"
+        },
+        {
+          "step_1based": 11,
+          "integration_state_sha256": "37c327e6a8d52497d2da9859653224bfc901dc70ca52830c6175d16d15ec8ffa",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05082542622191648,
+            0.44068913735217374,
+            0.1328358060850385
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "c3b22ecdb52132576607d96d641abca2c9516b4a60fcce074b119b41d955cc02"
+        },
+        {
+          "step_1based": 12,
+          "integration_state_sha256": "e35ff549436f2b252a681c5f6a92a64055313a812e76a2eb319d5ab63ca15b34",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05114240182342973,
+            0.44210535432798787,
+            0.12556162662150736
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "f01437bd9b65bbffec52b34794d59f3d37116a4ebb4fa261d9df2b45b9943d71"
+        },
+        {
+          "step_1based": 13,
+          "integration_state_sha256": "c4a2dec0c7b39cb3c60d612f0c6533a923f29996774a8b4f5fca57239314aa0c",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.052081533952322547,
+            0.44247241018550204,
+            0.11353356667158127
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "8b9edeab28540dbc52e51edbdbc5fc4a5f29f4c47c0e33150c926707765c8157"
+        },
+        {
+          "step_1based": 14,
+          "integration_state_sha256": "79010dd2249f3d0ace1aaca7c7b094825f69d64355996a0a79fb0c1051c16f89",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05294066608121537,
+            0.4427594660430162,
+            0.09766150672165516
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "0f723ede8ccaa0afe0bdd25f774b32aedf45e66e1c3414dac14004cff3c9bd9d"
+        },
+        {
+          "step_1based": 15,
+          "integration_state_sha256": "a8815351ef54380e0d7633ce58e8336ab323ff7cef36d7a076c6af0b10248b9c",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05371979821010819,
+            0.4429665219005303,
+            0.07794544677172907
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "ba1dc773f0eabb01fdcba624db93794666e933d9c362a96fc386f3b92dda5aaa"
+        },
+        {
+          "step_1based": 16,
+          "integration_state_sha256": "33febb2d27be95632f29ef36197d0b4853b4f333ee95859b0ddf21724bb6383e",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05441893033900101,
+            0.4430935777580445,
+            0.05438538682180297
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "7f2849196c273449e776d37128f0903c5011aab4559f0e5b4ca1da775cb63d16"
+        },
+        {
+          "step_1based": 17,
+          "integration_state_sha256": "5cad0ae8ce951b9cae502d38889e690de856d400e332aa9203f4f55a16a7600c",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05503806246789383,
+            0.44314192787852374,
+            0.02698132687187687
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "7ef5daebc91b974137a7740a0c521bbaf55df35d7eaf252b5b9eb8d5dfccaa98"
+        },
+        {
+          "step_1based": 18,
+          "integration_state_sha256": "bf354896ca3c9e4e0bd59a478b780de049b45277dfebea27930c93aa6f8cebd0",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.05507202892700625,
+            0.44318692099405177,
+            0.018175012559913988
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "f2e152d8234f098551f20d103ddb551ac491c9cf5dd48925c82fbb9bfdeae7b8"
+        },
+        {
+          "step_1based": 19,
+          "integration_state_sha256": "31ea3735c71023f6a45fb17c384b6c6c4bd54c1a4350c2942fdc87fdc8b6ca03",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.05482321241487742,
+            0.4432475808746171,
+            0.020765750587871275
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "5a912dafc3f3e09467436e8e94ad845dd3dd194d30150af0ec7561aec932c7ba"
+        },
+        {
+          "step_1based": 20,
+          "integration_state_sha256": "caeb28472631a4b1abbfb83c5db33251908aa482ec189877237a8341fd680aa3",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.05457037242614724,
+            0.4432939197021971,
+            0.022335310556489307
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "703b39a18e6dbb995850cf75cc8309a7ad4c86887310deb3342d2122fdaa31af"
+        },
+        {
+          "step_1based": 21,
+          "integration_state_sha256": "35cab18d0cafa77f5a3d02d4e78917e28e3c85a48efa473af708816a869311c9",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.05432784423972094,
+            0.44332778636319403,
+            0.022890992476912942
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "123a7126d47c361f17197d6ec2bc5cd8ac02690ad073cbef082c8bc36ddf5d5d"
+        },
+        {
+          "step_1based": 22,
+          "integration_state_sha256": "10f0fbdbacfeb14e7922e766850de84e30e6352596af90a7642f6c63df9376ad",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.05409692842634996,
+            0.4433523021662233,
+            0.02298616466363422
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "fe414e64b861f5e52f4a52285bd620da92b18077ea2ef39e955f8a15eddbab5b"
+        },
+        {
+          "step_1based": 23,
+          "integration_state_sha256": "2c4f9f89e5410e3bd4d7a3386b29447884abaf3c0d68af0a0b3484fcf8cc152b",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.053877659352916066,
+            0.44336911518508115,
+            0.02290411300504358
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "d2ea2373ecc694cbf78db3597b9f8353a6fb7236c7d951a222cd8ed843695ac6"
+        },
+        {
+          "step_1based": 24,
+          "integration_state_sha256": "aa99a8baf63fa8966877ffbf75eba157999899a4d6699fda2dedfbaeda7519ed",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.05366823134586466,
+            0.4433801580338191,
+            0.022759261857983805
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "f3fd00d07c85d5d0fd0fd5f03d6782ed304e94edc6aa9e05f8b87ea550ab3b25"
+        }
+      ],
+      "arm_only": [
+        {
+          "step_1based": 1,
+          "integration_state_sha256": "b0465ccad13a032171028006382c4f3dfa969b8ce0309d26c7d8c7f77578d94b",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.057338761341756646,
+            0.4450686866832823,
+            0.023432315515500398
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "39d2dd42fee04d66fd8882695e26f7b44cd1254cc4d3cc12d47d8d5dfbfd803c"
+        },
+        {
+          "step_1based": 2,
+          "integration_state_sha256": "b93616c49a6772d367ae9bdaf0215c96f426ebbba927e74288ac02766b85ba48",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05598054790701058,
+            0.44521319867002335,
+            0.03180674676469176
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "74974d88b6503eff383835228c46872a2e6bf24ab608a1753e8638a8c2eb1bec"
+        },
+        {
+          "step_1based": 3,
+          "integration_state_sha256": "7756b7dcae299a4ac0bb8b8d70fa1210241dfd1b153b9f2ee41b15c2fe2b75e8",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05396975709584593,
+            0.44506827835698676,
+            0.0395340073221376
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "2a39660519c56f0424c9152a90ab3fc4de1614cefec95900ad4c362ccb9bea61"
+        },
+        {
+          "step_1based": 4,
+          "integration_state_sha256": "8ded99ad27ef494e67876bc211f983a560d7927812dda8e2e6e7e1c0fd37d6bc",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05249066077400667,
+            0.4449914984383208,
+            0.04875406337706159
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "9254729f8c9f5bb7b89df891bbfd583491522cb82fba202355ea8d405bd405bb"
+        },
+        {
+          "step_1based": 5,
+          "integration_state_sha256": "b5abc0800e94a8e81d1303505c4e205ff649940dbabdff7cfebb13d52afbe591",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.050876223345562015,
+            0.444863404340341,
+            0.0552841581149571
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "267d565c2e35f82e114f9330a1f7cdb345805e1c3d6bdb4256a6d8f0862bda9f"
+        },
+        {
+          "step_1based": 6,
+          "integration_state_sha256": "5dc8e0750a00c863e21cb451d0c472a11bf8dd7102113b1a336e94888d30708f",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05032917969372924,
+            0.44475823073810483,
+            0.060676987380100814
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "a5d101cb9dadcad38c21cb219add17886efac75870297edd95299a1ffa03987e"
+        },
+        {
+          "step_1based": 7,
+          "integration_state_sha256": "3b0c18b14b2cef766c2eccaaa7c4e1e951758d1a310225ee353ca51e0ff41f88",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05034324882297559,
+            0.44492961038092427,
+            0.07259639204159918
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "da08ea86e187fb2aae6a691f5d48ea586ee7947c403ee92c8c7bb24bb9b77d5a"
+        },
+        {
+          "step_1based": 8,
+          "integration_state_sha256": "28dd50fe4198e0d9f9ba70f8a3d4cb35c44b64a80f97effeafa78e0b64a4bef5",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.04903367555678456,
+            0.4447963471107022,
+            0.08601797702887717
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "45c9c7eaa46b2450101a6c52eef960f5ad1b89ed80de3df0e0d665becb740659"
+        },
+        {
+          "step_1based": 9,
+          "integration_state_sha256": "8faa3f1be80f38359e805d3b99dd88bc307cee77099b28c66065b035772b9cef",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.048293679230987596,
+            0.44510822572286374,
+            0.10261284319784511
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "d7e611d51bcb9ed171eaca23341b060c20773830d31814b4a5678bd7b76f471a"
+        },
+        {
+          "step_1based": 10,
+          "integration_state_sha256": "0d80d299def41d9d9dceb613417c32cf2a34b0e6e6efa0faba11cb22a1eb5dd0",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.04658433817515215,
+            0.445371863658152,
+            0.11485621574459098
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "0110f985c7d89d47ecbe26d9f4b97b277d250dfdd42637c2abfcfba03fbfa339"
+        },
+        {
+          "step_1based": 11,
+          "integration_state_sha256": "b829ffe49242635ef6a34777cdcbff810a216144bf9b343e9a1e636095a0a8c9",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.045315583744696124,
+            0.4460641791711654,
+            0.11999760606949317
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "e67304d158640e00665936aec83ed58a7beef92dece37d8ba8908944815746c8"
+        },
+        {
+          "step_1based": 12,
+          "integration_state_sha256": "1326f29b49227c64f22844ca65c06c78e4daa1b4db1dc3390d634b783d3710e5",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.046214107487386705,
+            0.44756334526486113,
+            0.12928894698823448
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "bd73ac963670a752760e44fcad9fa011ed37a6c5d9cfb14b530f220422e644a1"
+        },
+        {
+          "step_1based": 13,
+          "integration_state_sha256": "4aee10eead6f30ff9457c10f865853befd0910b2a1e990ad6f00066013a91ce9",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.046549230948421304,
+            0.4493057055051458,
+            0.13860265516935355
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "b7694b63d6630e79b021242123f0cf6bcb4e313ef8cdcce4e0298fd5daabc7d5"
+        },
+        {
+          "step_1based": 14,
+          "integration_state_sha256": "b8019fdab762407009362ddd76da88f152c56b7a41a5df7a11f0f6015f0509c6",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.046594194476421415,
+            0.4511292627942606,
+            0.14517567732210762
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "d536e0704ad7957c91c58c9f0430bcf63c5f58a6cab5cbf68a89486c6158cc9a"
+        },
+        {
+          "step_1based": 15,
+          "integration_state_sha256": "91438cb7956aae25c8154181a363f80bffd96fc725c8fd9937fa447811cf291f",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.04704693893796985,
+            0.45305831205616093,
+            0.15131052235777748
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "ea88cd423c7a92f107ff280fbfb15f0e008ea375b1b3899dd0f4067f0dcf721b"
+        },
+        {
+          "step_1based": 16,
+          "integration_state_sha256": "be187fcd5f48fe319cce46e20c51dd4a0e86cad7c8b0c33b965c5d17230ae8d2",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.04821174263261698,
+            0.4556146780770926,
+            0.15945069285453053
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "971dee656001eaeaa8c92661feaf87326641e9af0385eeb7d58ead320a4fd69f"
+        },
+        {
+          "step_1based": 17,
+          "integration_state_sha256": "131a797fdad3ef0b324c78944578ffef94b0e984ec2115b316331dacb6e3213f",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.04897147779922765,
+            0.45816436791920606,
+            0.16812481491104778
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "2594377639c559ed0af256c96d4e3567f4814d2b0b0f5999ac46df093709d290"
+        },
+        {
+          "step_1based": 18,
+          "integration_state_sha256": "9fb02463b30407ec246e552ea654b92b1537bd170e1810e7d163660a87b19b5d",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.04854303920752189,
+            0.46066648881239336,
+            0.17352418756656798
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "62ce85b4229f15a1e67b7c9b0b798abe3824d3ed8fe84336985cf2d51fdd32bf"
+        },
+        {
+          "step_1based": 19,
+          "integration_state_sha256": "ca75f1aed055e13e35405fe369003557590d567e02b4152f5a0039648c67a257",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.049220166333010205,
+            0.463681086443341,
+            0.18075363489190865
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "60b1c7260dd3110e106cfd73e07ebe6d0d0947f955c3aa3005f978010fd52ffd"
+        },
+        {
+          "step_1based": 20,
+          "integration_state_sha256": "d7dbbe95a3ee8d652b47aed8752178ab90603f459ff9460d3d7d2465fa936552",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.04931748261256067,
+            0.4663697259982526,
+            0.18907564084863784
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "070ebe48ff486842d6596d8a99f3e6c5460bf172be4bc6dbab312d623441299f"
+        },
+        {
+          "step_1based": 21,
+          "integration_state_sha256": "0e92d05503a6426303538872c2d8c2039ce59dd389fa635b0b4f93c5e5a026a9",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.04854007232476077,
+            0.4689952576589156,
+            0.196159822300765
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "a97145e694dd85f9afb1ca6ea2229741cac33451546003d13eb03cebcd9720b9"
+        },
+        {
+          "step_1based": 22,
+          "integration_state_sha256": "4c7dbfad8ab4b84cd4f8f9d689e77a9b296aa59e5ee156a756e5445bb4002934",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.04869957904180989,
+            0.47143181602250755,
+            0.20468533627578517
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "3d515a04e762e771722b7f594d267a7eb249915a002b99487daf0ce6c93de8a2"
+        },
+        {
+          "step_1based": 23,
+          "integration_state_sha256": "33e5282d322617ff7e1c2546ea33db2d64bd977886dbf294de4a3675ab7a03fe",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.047976728766459746,
+            0.47354964623546403,
+            0.2125191394137592
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "ef2a1e2ef5345fc8eaf1fc5736badec5db3ed6e6b4cc06b12d73e8f571785714"
+        },
+        {
+          "step_1based": 24,
+          "integration_state_sha256": "090b3f5c4c55abd48850d6e7908b65ce9fcb22865740b6e182a6afaac9e9411e",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.0471138983015518,
+            0.47548428444156215,
+            0.21900288578811883
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "3a4be148c6934105416a5cd306776fc40d96a2614e847bb556262d247296fbf5"
+        }
+      ],
+      "gripper_only": [
+        {
+          "step_1based": 1,
+          "integration_state_sha256": "1d7285af47009e488c69c824f56c40dcad7fc51a32b01777ac1622be98a2add3",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05718788757867767,
+            0.44517604695992075,
+            0.021833668282146244
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "da8202304b325a1d333a59966470eb9be52ef258b0a3a8b6abd627d48d71ec4d"
+        },
+        {
+          "step_1based": 2,
+          "integration_state_sha256": "f333d827fa41d5325ea342dde85bb4bf3f470eca6f0c0741e4b13a492e6a2c85",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05608166311801172,
+            0.4455157842631286,
+            0.02449473696335834
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "952c6fc1cb745e7e87fdd985bda3059db49026470eca065f31167e192629d3a8"
+        },
+        {
+          "step_1based": 3,
+          "integration_state_sha256": "c4d14b36865f575ff262a780a6568cce64bdc83f8abb1016931db6b3a5e3bf15",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.055214574038063645,
+            0.4457613733444979,
+            0.027187928893113007
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "9772605f4167dbbecae44d8e6924076d9e919c0fa1d8bcbb379c8b0e8ef896ca"
+        },
+        {
+          "step_1based": 4,
+          "integration_state_sha256": "540f308bdb1613bf2faa50cdcc74ace322f8c07c74d3d363efb8215aff1c84cb",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05435235776747573,
+            0.4460186488092083,
+            0.03023016460013521
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "518adcc4868945eac6217d248db5069b356125805034a30f4315d272cdf43e28"
+        },
+        {
+          "step_1based": 5,
+          "integration_state_sha256": "da41ed051b22e52614f7235983d10c8746c333eee32dbbc6ac3acd8b6aed03a4",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.053493858698267775,
+            0.44617091326560754,
+            0.033945522148183034
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "f5cc6b968c37807eb23e4f7da398493ca77f37c1c13a34622b0a750d6a02226b"
+        },
+        {
+          "step_1based": 6,
+          "integration_state_sha256": "5818a99e3f9a6eec6a7b4e51574d63ff70c33ec34b2bb9d06c67b5eaa7192559",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05259603395525832,
+            0.4461939106017118,
+            0.040040174911842065
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "85bbc6ddd067c3de4bb38c8a137d42bbb617f63f0eb298ba953dff55af67a9d2"
+        },
+        {
+          "step_1based": 7,
+          "integration_state_sha256": "235a02fe4dec13e956a2731f84fc075e442be94bdc1c8549036c7f181304e4ad",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.0512741987720241,
+            0.4461478895732451,
+            0.04801993627718271
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "57992057528bb2126751465261c5fbb8aabd1133d51ce9e778bc5c064829ec35"
+        },
+        {
+          "step_1based": 8,
+          "integration_state_sha256": "b7fd150639aaf578273bd62f9873a1f48f35ead737e3c99a3e4020b8df3321c9",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.04976079684272036,
+            0.44602272986968927,
+            0.056250310954993214
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "bba4b493a84e03e49bba9e58f34f19c23af740b381b8b8c3539983af8e580fbd"
+        },
+        {
+          "step_1based": 9,
+          "integration_state_sha256": "853c165182c261a2e8d2656e05fbb20964dafb1212c673c852839d6c2f88ab1b",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.050371755724550146,
+            0.4448744494279965,
+            0.08534839339888163
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "9da709f25e1279e44986a41e9078997750021beeca5a1e91fb3f9fc3543de684"
+        },
+        {
+          "step_1based": 10,
+          "integration_state_sha256": "7a364a723544a31bac89f9a6e4788dc9a30670e84a1464be78d05d23740de8bc",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05092966629256862,
+            0.4426534967210882,
+            0.11281747332990255
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "507234047324e28fcda1289a14d35918d33b56d5a6fd80d0031adf232cb97d17"
+        },
+        {
+          "step_1based": 11,
+          "integration_state_sha256": "0db25eeb2e9b3240e7ed3cb60d583644b954878fddba1e2c6d47a6a7ed095c71",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05114292199842905,
+            0.4409062652589365,
+            0.133360675930027
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "09cbc682dc2e069d8da09329869bbda4a38a66f364c93794c30d3c2c62165164"
+        },
+        {
+          "step_1based": 12,
+          "integration_state_sha256": "742efb7c9194dc3a2441d4342ebb063029c457bef61de7f222f224e4e80ba38b",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.051237232620482236,
+            0.4422401344373222,
+            0.1256393893996349
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "cfe5cb98c89e32029d7816a1a81791df4743d90d66023eef3b0e746883111f4d"
+        },
+        {
+          "step_1based": 13,
+          "integration_state_sha256": "76b03edbfbe8c8dfa2c183ee6f23eebaae1c8c81981ebca44447344fdb4095ba",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05160587157581714,
+            0.44337611681608885,
+            0.1129905145462402
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "46f26e81973ce9b145820f878170db7b5036cf28c9bd78c83da6ef4512863c90"
+        },
+        {
+          "step_1based": 14,
+          "integration_state_sha256": "312823b4e459c1e8c82904c789931d0220abfc50675e516075de3afd47cd0bef",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.051894510531152044,
+            0.4444320991948555,
+            0.09649763969284544
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "c0aa91d744c8f643a04fe4c99da2f25294d341f8a90eff4272083209919573ef"
+        },
+        {
+          "step_1based": 15,
+          "integration_state_sha256": "a66865b0bbc55d092aa79f47f532b285ecb844395acb12e7b9ffa8b5fc58d663",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05210314948648695,
+            0.44540808157362216,
+            0.07616076483945075
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "7b30365a9eb11659545d881c0fc6ad14d912d945676743d51aa89258357c7ec7"
+        },
+        {
+          "step_1based": 16,
+          "integration_state_sha256": "6ab4a2b0e32f14663845fa8de23252981dc6e0c09290ed8c0b27b601ecc0faf3",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05223178844182185,
+            0.44630406395238886,
+            0.05197988998605602
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "bf9f6fa61d6fcf3ff6e96d9d9bc6de2143ec9c0f6ca1794e3ca2533aed6b1335"
+        },
+        {
+          "step_1based": 17,
+          "integration_state_sha256": "d6fec656f4d1c605f2c933bbe669ff67b81c3d28d7a418d028a83db46dafcf0c",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05228156334350793,
+            0.44712004633115554,
+            0.02395501513266129
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "4985a7e7edd4e2d239e6cd8cf190b6b7a9c1a68ad9bafa021672a2f49eec9b63"
+        },
+        {
+          "step_1based": 18,
+          "integration_state_sha256": "35b813bf7a10fb9009068801a47629b4d3169df5515c06e0a19b4953500b5259",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.052107551463418805,
+            0.44749097856303816,
+            0.01590075012753845
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "b8c91eac94da8a173db2573d9f8562753863d6578ca8d47634ea7658b5078cc6"
+        },
+        {
+          "step_1based": 19,
+          "integration_state_sha256": "4912b06c7981d4776407bc855e7b8f105985f9c6f1284ab37134797e7710b140",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.05182786129960528,
+            0.4476323572668202,
+            0.019450481713719096
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "8b8f873abf7e78317a4f041525638dcb4d944f1582273e4593c44e635a02c126"
+        },
+        {
+          "step_1based": 20,
+          "integration_state_sha256": "077b94c4224753603af17fbb91fc28279d324fbd228be267df598a92e07fb571",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.051550739164123845,
+            0.447748346784252,
+            0.021414746670356703
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "2eedc5bfaf94805fe9567a9995c6e9bedf6f258d82581062147b9bda2e8a96f7"
+        },
+        {
+          "step_1based": 21,
+          "integration_state_sha256": "858c861871a255beb0d4ff941ea562a7bc3458bbbad02bbeff3955a9551f5725",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.05128397844020607,
+            0.4478527674069771,
+            0.022083074776960893
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "963173a29d2803772aa3086cbbd07dabf8b8679c9b3512272f9a69865ffc1f81"
+        },
+        {
+          "step_1based": 22,
+          "integration_state_sha256": "05f6f96d311178eb17376644e4114bf05eb3ca7163e8c3e5bdaa23ebd57b8c07",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.051028002505004125,
+            0.4479491457439018,
+            0.022168046088026475
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "114d3b1957805c1469c9fae90c5a3d8059ddb8ccdb3b2fde0b340e00c6168186"
+        },
+        {
+          "step_1based": 23,
+          "integration_state_sha256": "11ed8f68cf273aa4114a2eb8652fc7e149f414795586aa6d96c6c8b80e3ca839",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.05078261440933111,
+            0.4480388748466888,
+            0.022025611995641348
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "7922fbf03401710dc8974b8ec27ccf70f0b33ccf771a97fa0f5983c1a8162920"
+        },
+        {
+          "step_1based": 24,
+          "integration_state_sha256": "1617a428fa6fc871424d01e584ab4efed0303b9f970c2f1ed1a754818b7ead8a",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": true,
+          "cube_xyz_m": [
+            0.05054674449093201,
+            0.44812322484630324,
+            0.02180029586529606
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "5cacf8f00c5ab70cf854b17717cb762d81a45f584b6584cce7992109d01cb6ee"
+        }
+      ],
+      "full_8_action_swap": [
+        {
+          "step_1based": 1,
+          "integration_state_sha256": "22cb22556714db473e4a862389bd9e471480080f73222f816057aeeb57d1f119",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05733790106714127,
+            0.4450697188497339,
+            0.023432905675075007
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "9bdc19d04001d9cd32b6ffba0e3e1ae154935701cdb611147bd03d0326d2c981"
+        },
+        {
+          "step_1based": 2,
+          "integration_state_sha256": "2c323701805c8a167c2cf1a8cb63dbf2401cd8145cac458ac862f1fbd45e942e",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05597770709804985,
+            0.44521592309272295,
+            0.031809914182757734
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "409e4b49c3788b68e6a7817c3503e68d5c31c1bc7e9c7024002879f003d0e7f8"
+        },
+        {
+          "step_1based": 3,
+          "integration_state_sha256": "218b5d6f19beb1c8a6a190e269cd8fa97c40e54fbc690985b94fb54bedae77d7",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05399208241954207,
+            0.44506032658935374,
+            0.03954078545426765
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "a05e1aa71d629ea9179afdc670d30443c811124201dcc9ae7d7d676a482c4842"
+        },
+        {
+          "step_1based": 4,
+          "integration_state_sha256": "a52f706d989e4ce858b327bcb63b80f3dd2d098bd1114f568d078ca4029a117a",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05249260688391601,
+            0.4449896285847612,
+            0.04878312597116718
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "f4b7d7c3f79fb01a0754719807e3b52583f1bb628353938af07f880b8cc25aeb"
+        },
+        {
+          "step_1based": 5,
+          "integration_state_sha256": "8df6f7b1a9817575b65e6e0a554be87c8230473a788ab49153e81ec94714b4e4",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.0508761102183576,
+            0.4448583230249133,
+            0.055314141300271534
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "6028c6e14d33a7182f5ccd692ebb3c25596eeb83418012a97a72c9abda48db8b"
+        },
+        {
+          "step_1based": 6,
+          "integration_state_sha256": "36aa47e9f9403a04a1499e9f5a3b2de0c60bf2db60099eb25b5beebfa5441136",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05030191185309595,
+            0.44477888284216105,
+            0.06071700155064549
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "73cd6f404c7803b53c1245df7b8e662789151764a50c1b72fbbc687f49fc5606"
+        },
+        {
+          "step_1based": 7,
+          "integration_state_sha256": "05f443e5b56a515f268c9653c482767b8c1a1bb2c0ffcaba18d71fdfe86942dd",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.05052343120400945,
+            0.44488157910801523,
+            0.07314780470891072
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "52dcda33dd0252be29f289ad7d87b5eb913c3081a59778c7a8b2a0c2d2bd41c8"
+        },
+        {
+          "step_1based": 8,
+          "integration_state_sha256": "aac578614c568926d605ca2a904b06573120f741dccbeb9c3f2c98fe64904e3c",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.04912606110176428,
+            0.44482212639883856,
+            0.08633291227700172
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "44a555b10524c4e19b94d5b05956ed11d794a04f7c0668779f6ddeaf5c963f8f"
+        },
+        {
+          "step_1based": 9,
+          "integration_state_sha256": "132a2e3a4dcaa4eeffaa1837f0b8ca56bb7236a40b06213554b4b3dc60338e1b",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.04760651422922448,
+            0.4450208258279284,
+            0.10212411037120557
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "61d8e216c58ec6b497f389cdbd8e85f4fe76fa06925fa488d2489eb81469b0fd"
+        },
+        {
+          "step_1based": 10,
+          "integration_state_sha256": "aa780e9239ba56e7376826411c1505ecd0f9774f0cb22955750ffefa71a2a5b6",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.04597897203097649,
+            0.44533598928195234,
+            0.11459823248250496
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "6e30681e64f1c1182cd30465089f445a05c51e248bd612216fcf9d09766c3798"
+        },
+        {
+          "step_1based": 11,
+          "integration_state_sha256": "9128c919587e4b5bb97c876e07825b3e3b46d14105e6cb238e947c6dc1f4f4a0",
+          "reward": 0,
+          "right_donor_finger_cube_contact": false,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.04464103280659642,
+            0.44595457898175433,
+            0.11965324888267236
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "839172da71ed98b7a41466251c7caa01e9f424234a4d22faca3bc906df5bfcc9"
+        },
+        {
+          "step_1based": 12,
+          "integration_state_sha256": "4c046a2fa2df9804e1dfca9a3a77a7585d24bb8e81ec31189ba953c0f0a4f6bd",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.04548429604999155,
+            0.4474623521056796,
+            0.12899370888077957
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "06b384b1c5efd639b4dbfc8663964e3515a157e92090d7a07da7d24d37587448"
+        },
+        {
+          "step_1based": 13,
+          "integration_state_sha256": "3b70d542ab37cd69c78ee457fd46d9b97bcb9156dd2c530b47f4732775761961",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.045802480075304665,
+            0.44922879302241175,
+            0.1383432966677639
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "808cd8fcd44b752bc7384a94e481e3be4aed7b608d2a6bab9404b24e0154bd6e"
+        },
+        {
+          "step_1based": 14,
+          "integration_state_sha256": "8a6f2a1fa743b388691d03c5d0cfca89881b810a2c3714314725c15164ad8860",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.045854868491202544,
+            0.45098903533291623,
+            0.14488710347047962
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "8ad491aafbf57c4b1b148ef5999a52a6f9f406332bb0a42b3da05325ccb0c3e2"
+        },
+        {
+          "step_1based": 15,
+          "integration_state_sha256": "c912ec9927f245ba72a01ab70df2796fcac5aef9507e9e71dc40eeeae72347ad",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.04629156544190223,
+            0.452998251694603,
+            0.15100612407652872
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "44983d17148746c5c899fa724cd894b80b209ccfbecc8e1dec1ef14843d6392c"
+        },
+        {
+          "step_1based": 16,
+          "integration_state_sha256": "9af22083c54fb44a7535eef08934eec2a9adcb856e8d91ddfb87ab26c0e5d86c",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.047545788102120866,
+            0.4554873680214379,
+            0.1592827399168521
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "f971a2a98ff3fea71de0628510186f68782b31500713374621840a71873f3a57"
+        },
+        {
+          "step_1based": 17,
+          "integration_state_sha256": "87988d59863edd8fd26b72c72806774ee13e6eb3ac56fe2cfbdda0f19694daff",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.04827189921261867,
+            0.4580330213821852,
+            0.16793300374309875
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "bc9213a4878a1b07f86031ea93cfe4155d482ed649e11ece27c2f15de3fee892"
+        },
+        {
+          "step_1based": 18,
+          "integration_state_sha256": "4be8398197410a22e81296bd1f949a0faa0ede30f13c0a2ee5d320117d224bed",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.04783132713169524,
+            0.4605973526203667,
+            0.1733518796276828
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "59cc5bb8048e30789713096a4ec4d1a79586398d492712776f1d17d232c20e07"
+        },
+        {
+          "step_1based": 19,
+          "integration_state_sha256": "4c6eae0d8dba4062eeab61e6a240263415890ae1fd26324f0c8c23fff57dee3e",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.048507867185825115,
+            0.46345764199028067,
+            0.1804709118860195
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "d006ec47af227d45a709f4dcbf502d488895ec260630f3959301be2240770d87"
+        },
+        {
+          "step_1based": 20,
+          "integration_state_sha256": "e2b2f02d38e03a542dadf016a196b2d73f4c717dd334468ee079f4a6ed598b93",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.0485869859949071,
+            0.46625229948204616,
+            0.18882613091508002
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "ead4b996c7e2a5ea094eeeb98d33b55d1b716689ca55a9b4937ac949a9b975d3"
+        },
+        {
+          "step_1based": 21,
+          "integration_state_sha256": "65a264de964da9926d1fd7a923a2ebfb110420ac815688a2f07b2ca56ad0a268",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.047854977408863485,
+            0.468836483987838,
+            0.19590632364372448
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "dfeb16b6ba59275765bccc5434c872bf7da458ed6a90b9e7c8b747eb1afcf392"
+        },
+        {
+          "step_1based": 22,
+          "integration_state_sha256": "90ed6862854789e52d247ce6ed8b9facbf506fc7ddb81d9adff040e22ee3e4fd",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.04797123453900422,
+            0.47134612167971063,
+            0.20450494479872247
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "f7fa21ab00b5d6260fa511fb0bef7b0de59086fbe669089be4f41e2bde8465f6"
+        },
+        {
+          "step_1based": 23,
+          "integration_state_sha256": "d15767e60c553761ef8f506551404a1e874d8f6a38be826f678810b561a6cbac",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.047258750378499206,
+            0.4733814914267656,
+            0.21233461261310807
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "2cc31a9038264732055336184dfac763299121a5ec68930859851546f1da4bd0"
+        },
+        {
+          "step_1based": 24,
+          "integration_state_sha256": "29f4b5f3cdafa8f11c5af42c6498ac3ba41bea27f7d389a42bd846e96ff7b8c1",
+          "reward": 2,
+          "right_donor_finger_cube_contact": true,
+          "cube_table_contact": false,
+          "cube_xyz_m": [
+            0.046411368298188226,
+            0.47531112553406757,
+            0.21880246562258424
+          ],
+          "render_shape": [
+            480,
+            640,
+            3
+          ],
+          "frame_sha256": "cf751fe285b6ce4a9e7f54a21e5e235c281f714cf9e0294fdf89c881b6dddc76"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,25 @@
+seed,s10_winner,loser_contact_category,pairs,both_R4,GR00T-only_R4,Qwen-only_R4,neither_R4,groot_r4,qwen_r4,groot_minus_qwen_r4
+all,GR00T,No donor contact by 560,62,0,57,0,5,57,0,57
+all,GR00T,Donor contact by 400; no S10 by 560,82,0,70,0,12,70,0,70
+all,GR00T,First donor contact after 400; no S10 by 560,8,0,8,0,0,8,0,8
+all,Qwen,No donor contact by 560,21,0,0,16,5,0,16,-16
+all,Qwen,Donor contact by 400; no S10 by 560,60,0,0,37,23,0,37,-37
+all,Qwen,First donor contact after 400; no S10 by 560,0,0,0,0,0,0,0,0
+3,GR00T,No donor contact by 560,6,0,6,0,0,6,0,6
+3,GR00T,Donor contact by 400; no S10 by 560,38,0,31,0,7,31,0,31
+3,GR00T,First donor contact after 400; no S10 by 560,1,0,1,0,0,1,0,1
+3,Qwen,No donor contact by 560,6,0,0,5,1,0,5,-5
+3,Qwen,Donor contact by 400; no S10 by 560,16,0,0,11,5,0,11,-11
+3,Qwen,First donor contact after 400; no S10 by 560,0,0,0,0,0,0,0,0
+4,GR00T,No donor contact by 560,17,0,16,0,1,16,0,16
+4,GR00T,Donor contact by 400; no S10 by 560,32,0,31,0,1,31,0,31
+4,GR00T,First donor contact after 400; no S10 by 560,5,0,5,0,0,5,0,5
+4,Qwen,No donor contact by 560,13,0,0,10,3,0,10,-10
+4,Qwen,Donor contact by 400; no S10 by 560,23,0,0,9,14,0,9,-9
+4,Qwen,First donor contact after 400; no S10 by 560,0,0,0,0,0,0,0,0
+5,GR00T,No donor contact by 560,39,0,35,0,4,35,0,35
+5,GR00T,Donor contact by 400; no S10 by 560,12,0,8,0,4,8,0,8
+5,GR00T,First donor contact after 400; no S10 by 560,2,0,2,0,0,2,0,2
+5,Qwen,No donor contact by 560,2,0,0,1,1,0,1,-1
+5,Qwen,Donor contact by 400; no S10 by 560,21,0,0,17,4,0,17,-17
+5,Qwen,First donor contact after 400; no S10 by 560,0,0,0,0,0,0,0,0

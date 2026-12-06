@@ -1,0 +1,21 @@
+task,task_name,model,n_pairs,canonical_successes,canonical_rate,near_successes,near_rate,strong_successes,strong_rate,near_gains,near_losses,near_net_change,strong_gains,strong_losses,strong_net_change
+0,middle drawer,GR00T,6,6,1.0,6,1.0,0,0.0,0,0,0,0,6,-6
+0,middle drawer,Qwen,6,6,1.0,6,1.0,0,0.0,0,0,0,0,6,-6
+1,bowl to stove,GR00T,6,6,1.0,6,1.0,1,0.16666666666666666,0,0,0,0,5,-5
+1,bowl to stove,Qwen,6,6,1.0,6,1.0,0,0.0,0,0,0,0,6,-6
+2,wine to cabinet,GR00T,6,6,1.0,6,1.0,3,0.5,0,0,0,0,3,-3
+2,wine to cabinet,Qwen,6,6,1.0,6,1.0,0,0.0,0,0,0,0,6,-6
+3,bowl in drawer,GR00T,6,6,1.0,6,1.0,3,0.5,0,0,0,0,3,-3
+3,bowl in drawer,Qwen,6,6,1.0,6,1.0,4,0.6666666666666666,0,0,0,0,2,-2
+4,bowl to cabinet,GR00T,6,6,1.0,6,1.0,6,1.0,0,0,0,0,0,0
+4,bowl to cabinet,Qwen,6,6,1.0,6,1.0,6,1.0,0,0,0,0,0,0
+5,plate to stove front,GR00T,6,5,0.8333333333333334,6,1.0,5,0.8333333333333334,1,0,1,1,1,0
+5,plate to stove front,Qwen,6,6,1.0,6,1.0,5,0.8333333333333334,0,0,0,0,1,-1
+6,cheese in bowl,GR00T,6,6,1.0,4,0.6666666666666666,1,0.16666666666666666,0,2,-2,0,5,-5
+6,cheese in bowl,Qwen,6,5,0.8333333333333334,3,0.5,2,0.3333333333333333,0,2,-2,0,3,-3
+7,turn on stove,GR00T,6,6,1.0,4,0.6666666666666666,1,0.16666666666666666,0,2,-2,0,5,-5
+7,turn on stove,Qwen,6,6,1.0,4,0.6666666666666666,3,0.5,0,2,-2,0,3,-3
+8,bowl to plate,GR00T,6,6,1.0,6,1.0,1,0.16666666666666666,0,0,0,0,5,-5
+8,bowl to plate,Qwen,6,5,0.8333333333333334,5,0.8333333333333334,0,0.0,1,1,0,0,5,-5
+9,wine to rack,GR00T,6,5,0.8333333333333334,5,0.8333333333333334,5,0.8333333333333334,0,0,0,0,0,0
+9,wine to rack,Qwen,6,5,0.8333333333333334,5,0.8333333333333334,4,0.6666666666666666,0,0,0,0,1,-1

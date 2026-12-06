@@ -1,0 +1,4 @@
+training_seed,pairs_n,baseline_both_r4,baseline_groot_only_r4,baseline_qwen_only_r4,baseline_neither_r4,both_r4,groot_only_r4,qwen_only_r4,neither_r4,censored_pairs,unverified_pairs
+3,69,52,10,6,1,60,3,5,1,0,0
+4,59,25,16,3,15,46,5,4,4,0,0
+5,92,51,26,5,10,71,9,9,3,0,0

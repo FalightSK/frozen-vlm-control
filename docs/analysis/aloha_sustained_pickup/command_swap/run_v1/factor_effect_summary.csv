@@ -1,0 +1,4 @@
+branch_factor,native_disagreement_cases,seed_reset_case_count,unique_physical_reset_hash_count,local_loser_rescued_n,local_winner_lost_n,reciprocal_transfer_n,local_gr00t_only_cases,local_gr00t_only_rescues,local_gr00t_only_losses,local_qwen_only_cases,local_qwen_only_rescues,local_qwen_only_losses
+full_8_action_swap,29,29,27,29,29,29,20,20,20,9,9,9
+arm_only,29,29,27,16,8,4,20,10,6,9,6,2
+gripper_only,29,29,27,21,13,9,20,14,10,9,7,3

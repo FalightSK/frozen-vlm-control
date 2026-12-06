@@ -1,0 +1,9 @@
+model,seed,late_s10_paths,first_donor_contact_by_400,first_donor_contact_after_400,no_donor_contact,r4_by_560,median_contact_to_s10_actions_inclusive,min_contact_to_s10_actions_inclusive,max_contact_to_s10_actions_inclusive,median_actions_remaining_after_s10,min_actions_remaining_after_s10,max_actions_remaining_after_s10
+GR00T,all,11,11,0,0,2,333,299,371,94,41,145
+GR00T,3,5,5,0,0,1,336,307,371,86,62,124
+GR00T,4,1,1,0,0,1,307,307,307,138,138,138
+GR00T,5,5,5,0,0,0,327,299,370,94,41,145
+Qwen,all,66,44,22,0,21,197.5,10,418,107.0,6,158
+Qwen,3,24,19,5,0,10,274.0,10,402,112.0,24,156
+Qwen,4,25,16,9,0,6,286,10,418,82,6,154
+Qwen,5,17,9,8,0,5,89,10,375,114,27,158

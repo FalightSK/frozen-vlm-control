@@ -1,0 +1,601 @@
+seed,start,pickup_group,groot_s10,qwen_s10,groot_r4,qwen_r4
+3,10000,Only Qwen picked up,,221,,300
+3,10001,Both picked up,223,187,367,314
+3,10002,Neither picked up,,,,
+3,10003,Both picked up,202,250,314,368
+3,10004,Only Qwen picked up,,337,,449
+3,10005,Only GR00T picked up,374,,498,
+3,10006,Both picked up,239,247,348,342
+3,10007,Neither picked up,,,,
+3,10008,Both picked up,171,310,380,457
+3,10009,Both picked up,174,219,287,313
+3,10010,Only GR00T picked up,205,,310,
+3,10011,Only GR00T picked up,169,,301,
+3,10012,Only GR00T picked up,168,,303,
+3,10013,Neither picked up,,,,
+3,10014,Only GR00T picked up,483,,,
+3,10015,Neither picked up,,,,
+3,10016,Only GR00T picked up,218,,334,
+3,10017,Only Qwen picked up,,489,,
+3,10018,Neither picked up,,,,
+3,10019,Only Qwen picked up,,164,,277
+3,10020,Both picked up,194,517,354,
+3,10021,Neither picked up,,,,
+3,10022,Both picked up,171,291,277,397
+3,10023,Only GR00T picked up,474,,,
+3,10024,Only GR00T picked up,165,,416,
+3,10025,Only GR00T picked up,180,,315,
+3,10026,Neither picked up,,,,
+3,10027,Only GR00T picked up,322,,443,
+3,10028,Both picked up,205,449,,553
+3,10029,Neither picked up,,,,
+3,10030,Neither picked up,,,,
+3,10031,Both picked up,354,412,505,
+3,10032,Both picked up,180,157,284,278
+3,10033,Only GR00T picked up,180,,286,
+3,10034,Only Qwen picked up,,404,,510
+3,10035,Both picked up,209,493,367,
+3,10036,Only GR00T picked up,193,,,
+3,10037,Both picked up,190,213,321,295
+3,10038,Neither picked up,,,,
+3,10039,Only GR00T picked up,332,,471,
+3,10040,Both picked up,221,424,352,536
+3,10041,Both picked up,202,348,314,456
+3,10042,Neither picked up,,,,
+3,10043,Only GR00T picked up,182,,290,
+3,10044,Neither picked up,,,,
+3,10045,Both picked up,165,259,257,356
+3,10046,Both picked up,158,361,244,452
+3,10047,Only Qwen picked up,,514,,
+3,10048,Both picked up,158,164,304,312
+3,10049,Both picked up,186,198,275,297
+3,10050,Only GR00T picked up,196,,335,
+3,10051,Both picked up,151,224,236,303
+3,10052,Neither picked up,,,,
+3,10053,Only GR00T picked up,161,,244,
+3,10054,Only GR00T picked up,163,,276,
+3,10055,Only Qwen picked up,,452,,
+3,10056,Only Qwen picked up,,298,,391
+3,10057,Only GR00T picked up,234,,401,
+3,10058,Both picked up,251,305,406,425
+3,10059,Neither picked up,,,,
+3,10060,Both picked up,203,248,301,364
+3,10061,Both picked up,191,231,333,342
+3,10062,Neither picked up,,,,
+3,10063,Only Qwen picked up,,260,,343
+3,10064,Only GR00T picked up,157,,,
+3,10065,Only GR00T picked up,152,,277,
+3,10066,Neither picked up,,,,
+3,10067,Both picked up,163,243,326,384
+3,10068,Both picked up,181,193,465,322
+3,10069,Both picked up,282,192,383,266
+3,10070,Both picked up,197,419,321,502
+3,10071,Both picked up,155,190,278,278
+3,10072,Only Qwen picked up,,334,,476
+3,10073,Both picked up,223,291,361,419
+3,10074,Both picked up,177,225,316,296
+3,10075,Both picked up,174,259,291,348
+3,10076,Both picked up,370,253,527,385
+3,10077,Only GR00T picked up,379,,483,
+3,10078,Only GR00T picked up,207,,,
+3,10079,Both picked up,351,156,465,247
+3,10080,Both picked up,156,249,280,375
+3,10081,Neither picked up,,,,
+3,10082,Both picked up,204,203,358,343
+3,10083,Neither picked up,,,,
+3,10084,Neither picked up,,,,
+3,10085,Only GR00T picked up,179,,374,
+3,10086,Only Qwen picked up,,300,,394
+3,10087,Neither picked up,,,,
+3,10088,Both picked up,191,198,319,316
+3,10089,Both picked up,436,407,544,544
+3,10090,Both picked up,172,191,285,278
+3,10091,Both picked up,155,189,274,269
+3,10092,Only GR00T picked up,329,,446,
+3,10093,Neither picked up,,,,
+3,10094,Both picked up,266,324,389,486
+3,10095,Both picked up,227,418,381,515
+3,10096,Only GR00T picked up,400,,559,
+3,10097,Both picked up,159,471,248,
+3,10098,Both picked up,177,252,310,392
+3,10099,Neither picked up,,,,
+3,10100,Both picked up,213,249,370,386
+3,10101,Neither picked up,,,,
+3,10102,Both picked up,179,180,403,329
+3,10103,Only Qwen picked up,,276,,378
+3,10104,Neither picked up,,,,
+3,10105,Both picked up,186,177,351,309
+3,10106,Neither picked up,,,,
+3,10107,Both picked up,194,412,300,529
+3,10108,Only GR00T picked up,209,,360,
+3,10109,Both picked up,158,161,275,266
+3,10110,Only Qwen picked up,,336,,451
+3,10111,Only Qwen picked up,,530,,
+3,10112,Neither picked up,,,,
+3,10113,Both picked up,178,486,272,
+3,10114,Only Qwen picked up,,202,,300
+3,10115,Both picked up,197,229,301,306
+3,10116,Both picked up,179,290,256,330
+3,10117,Both picked up,167,299,251,411
+3,10118,Only Qwen picked up,,536,,
+3,10119,Neither picked up,,,,
+3,10120,Both picked up,229,209,386,396
+3,10121,Both picked up,199,187,337,323
+3,10122,Both picked up,194,193,344,314
+3,10123,Neither picked up,,,,
+3,10124,Both picked up,339,420,471,533
+3,10125,Only GR00T picked up,145,,431,
+3,10126,Only GR00T picked up,194,,302,
+3,10127,Both picked up,186,218,344,375
+3,10128,Only GR00T picked up,303,,442,
+3,10129,Only Qwen picked up,,468,,
+3,10130,Both picked up,161,263,297,394
+3,10131,Both picked up,161,165,242,278
+3,10132,Neither picked up,,,,
+3,10133,Both picked up,214,181,304,296
+3,10134,Only GR00T picked up,182,,314,
+3,10135,Neither picked up,,,,
+3,10136,Both picked up,203,348,308,445
+3,10137,Neither picked up,,,,
+3,10138,Neither picked up,,,,
+3,10139,Both picked up,192,202,302,331
+3,10140,Both picked up,160,253,283,361
+3,10141,Neither picked up,,,,
+3,10142,Neither picked up,,,,
+3,10143,Only GR00T picked up,244,,361,
+3,10144,Neither picked up,,,,
+3,10145,Only Qwen picked up,,206,,340
+3,10146,Neither picked up,,,,
+3,10147,Only GR00T picked up,199,,354,
+3,10148,Only Qwen picked up,,201,,300
+3,10149,Both picked up,168,335,254,419
+3,10150,Only GR00T picked up,192,,322,
+3,10151,Both picked up,226,454,356,
+3,10152,Only Qwen picked up,,278,,402
+3,10153,Neither picked up,,,,
+3,10154,Both picked up,217,245,356,373
+3,10155,Both picked up,262,271,363,382
+3,10156,Only GR00T picked up,233,,368,
+3,10157,Only GR00T picked up,182,,275,
+3,10158,Both picked up,179,404,302,487
+3,10159,Both picked up,166,185,294,277
+3,10160,Both picked up,252,445,417,
+3,10161,Neither picked up,,,,
+3,10162,Both picked up,156,296,247,382
+3,10163,Only GR00T picked up,267,,421,
+3,10164,Neither picked up,,,,
+3,10165,Both picked up,207,231,311,350
+3,10166,Neither picked up,,,,
+3,10167,Both picked up,193,234,321,340
+3,10168,Neither picked up,,,,
+3,10169,Only GR00T picked up,369,,504,
+3,10170,Only Qwen picked up,,446,,546
+3,10171,Neither picked up,,,,
+3,10172,Both picked up,217,258,324,354
+3,10173,Both picked up,150,280,234,357
+3,10174,Only GR00T picked up,210,,339,
+3,10175,Neither picked up,,,,
+3,10176,Both picked up,165,175,291,286
+3,10177,Only GR00T picked up,172,,302,
+3,10178,Neither picked up,,,,
+3,10179,Both picked up,187,269,315,381
+3,10180,Both picked up,169,152,299,284
+3,10181,Both picked up,322,220,464,337
+3,10182,Both picked up,194,387,357,
+3,10183,Only GR00T picked up,452,,,
+3,10184,Neither picked up,,,,
+3,10185,Only GR00T picked up,194,,338,
+3,10186,Both picked up,304,264,435,393
+3,10187,Both picked up,185,447,276,
+3,10188,Both picked up,210,188,355,325
+3,10189,Only Qwen picked up,,196,,322
+3,10190,Only GR00T picked up,364,,,
+3,10191,Both picked up,197,228,309,374
+3,10192,Neither picked up,,,,
+3,10193,Both picked up,195,236,330,
+3,10194,Neither picked up,,,,
+3,10195,Only GR00T picked up,186,,308,
+3,10196,Both picked up,202,190,291,268
+3,10197,Only GR00T picked up,194,,329,
+3,10198,Both picked up,498,256,,378
+3,10199,Only GR00T picked up,271,,376,
+4,10000,Neither picked up,,,,
+4,10001,Neither picked up,,,,
+4,10002,Neither picked up,,,,
+4,10003,Both picked up,182,234,300,372
+4,10004,Both picked up,242,332,454,
+4,10005,Both picked up,240,554,363,
+4,10006,Both picked up,212,354,358,456
+4,10007,Both picked up,165,495,307,
+4,10008,Only GR00T picked up,156,,558,
+4,10009,Both picked up,167,258,304,369
+4,10010,Only Qwen picked up,,210,,314
+4,10011,Only GR00T picked up,257,,400,
+4,10012,Both picked up,158,188,289,311
+4,10013,Only Qwen picked up,,478,,
+4,10014,Both picked up,399,206,,376
+4,10015,Only GR00T picked up,210,,351,
+4,10016,Only GR00T picked up,226,,355,
+4,10017,Both picked up,252,331,,
+4,10018,Only GR00T picked up,369,,502,
+4,10019,Neither picked up,,,,
+4,10020,Only GR00T picked up,219,,382,
+4,10021,Only GR00T picked up,221,,376,
+4,10022,Only Qwen picked up,,545,,
+4,10023,Both picked up,347,371,462,512
+4,10024,Only GR00T picked up,165,,295,
+4,10025,Both picked up,345,206,497,348
+4,10026,Only GR00T picked up,336,,464,
+4,10027,Only GR00T picked up,422,,557,
+4,10028,Only Qwen picked up,,178,,434
+4,10029,Neither picked up,,,,
+4,10030,Both picked up,240,377,,477
+4,10031,Both picked up,301,371,,505
+4,10032,Both picked up,157,162,315,291
+4,10033,Only GR00T picked up,156,,258,
+4,10034,Only GR00T picked up,292,,390,
+4,10035,Neither picked up,,,,
+4,10036,Only GR00T picked up,180,,298,
+4,10037,Only GR00T picked up,252,,376,
+4,10038,Both picked up,313,492,,
+4,10039,Neither picked up,,,,
+4,10040,Both picked up,166,245,275,377
+4,10041,Both picked up,195,201,300,311
+4,10042,Both picked up,200,246,329,393
+4,10043,Neither picked up,,,,
+4,10044,Only GR00T picked up,225,,337,
+4,10045,Both picked up,184,328,320,454
+4,10046,Only Qwen picked up,,387,,517
+4,10047,Both picked up,178,173,272,305
+4,10048,Both picked up,188,188,,341
+4,10049,Neither picked up,,,,
+4,10050,Only GR00T picked up,172,,312,
+4,10051,Only Qwen picked up,,445,,
+4,10052,Both picked up,358,307,464,436
+4,10053,Only Qwen picked up,,442,,535
+4,10054,Both picked up,186,244,311,369
+4,10055,Both picked up,325,342,466,495
+4,10056,Only Qwen picked up,,493,,
+4,10057,Only Qwen picked up,,269,,
+4,10058,Only GR00T picked up,210,,353,
+4,10059,Neither picked up,,,,
+4,10060,Both picked up,270,378,420,506
+4,10061,Both picked up,187,552,323,
+4,10062,Neither picked up,,,,
+4,10063,Both picked up,215,280,336,417
+4,10064,Only GR00T picked up,206,,493,
+4,10065,Only GR00T picked up,164,,287,
+4,10066,Only GR00T picked up,211,,297,
+4,10067,Only Qwen picked up,,172,,
+4,10068,Neither picked up,,,,
+4,10069,Only GR00T picked up,311,,425,
+4,10070,Both picked up,192,387,307,506
+4,10071,Only GR00T picked up,167,,299,
+4,10072,Both picked up,194,268,328,408
+4,10073,Both picked up,244,450,374,
+4,10074,Both picked up,201,230,333,345
+4,10075,Only GR00T picked up,210,,308,
+4,10076,Only GR00T picked up,170,,361,
+4,10077,Only Qwen picked up,,466,,
+4,10078,Only GR00T picked up,242,,378,
+4,10079,Only Qwen picked up,,162,,288
+4,10080,Only GR00T picked up,154,,284,
+4,10081,Both picked up,334,323,453,414
+4,10082,Only Qwen picked up,,176,,
+4,10083,Both picked up,299,444,,
+4,10084,Only Qwen picked up,,432,,536
+4,10085,Only Qwen picked up,,523,,
+4,10086,Neither picked up,,,,
+4,10087,Only GR00T picked up,244,,,
+4,10088,Neither picked up,,,,
+4,10089,Both picked up,309,386,444,505
+4,10090,Both picked up,201,179,329,279
+4,10091,Both picked up,149,167,248,271
+4,10092,Only GR00T picked up,172,,305,
+4,10093,Only Qwen picked up,,285,,
+4,10094,Neither picked up,,,,
+4,10095,Only GR00T picked up,288,,433,
+4,10096,Both picked up,358,322,509,430
+4,10097,Both picked up,199,529,307,
+4,10098,Only Qwen picked up,,160,,
+4,10099,Only Qwen picked up,,352,,
+4,10100,Both picked up,187,205,337,330
+4,10101,Both picked up,155,466,,
+4,10102,Only Qwen picked up,,241,,
+4,10103,Both picked up,183,233,329,402
+4,10104,Only GR00T picked up,196,,328,
+4,10105,Only GR00T picked up,165,,294,
+4,10106,Only Qwen picked up,,479,,
+4,10107,Neither picked up,,,,
+4,10108,Only GR00T picked up,398,,519,
+4,10109,Both picked up,157,168,297,301
+4,10110,Only Qwen picked up,,311,,449
+4,10111,Neither picked up,,,,
+4,10112,Only Qwen picked up,,544,,
+4,10113,Neither picked up,,,,
+4,10114,Neither picked up,,,,
+4,10115,Neither picked up,,,,
+4,10116,Only GR00T picked up,200,,283,
+4,10117,Only Qwen picked up,,358,,470
+4,10118,Neither picked up,,,,
+4,10119,Only Qwen picked up,,397,,
+4,10120,Only Qwen picked up,,198,,322
+4,10121,Neither picked up,,,,
+4,10122,Both picked up,230,203,377,345
+4,10123,Only GR00T picked up,200,,317,
+4,10124,Only GR00T picked up,236,,332,
+4,10125,Both picked up,187,165,,
+4,10126,Only Qwen picked up,,185,,340
+4,10127,Only GR00T picked up,188,,308,
+4,10128,Neither picked up,,,,
+4,10129,Only Qwen picked up,,407,,558
+4,10130,Both picked up,179,346,329,489
+4,10131,Both picked up,147,162,278,291
+4,10132,Neither picked up,,,,
+4,10133,Only GR00T picked up,333,,432,
+4,10134,Both picked up,188,356,312,
+4,10135,Only GR00T picked up,244,,391,
+4,10136,Neither picked up,,,,
+4,10137,Only Qwen picked up,,342,,492
+4,10138,Both picked up,392,539,,
+4,10139,Only Qwen picked up,,357,,498
+4,10140,Both picked up,156,153,288,271
+4,10141,Only GR00T picked up,252,,392,
+4,10142,Only GR00T picked up,172,,314,
+4,10143,Neither picked up,,,,
+4,10144,Neither picked up,,,,
+4,10145,Only Qwen picked up,,225,,354
+4,10146,Both picked up,276,305,407,448
+4,10147,Only GR00T picked up,165,,305,
+4,10148,Neither picked up,,,,
+4,10149,Neither picked up,,,,
+4,10150,Only Qwen picked up,,261,,395
+4,10151,Both picked up,181,186,292,307
+4,10152,Only Qwen picked up,,204,,
+4,10153,Only GR00T picked up,279,,377,
+4,10154,Only Qwen picked up,,249,,387
+4,10155,Both picked up,222,207,325,323
+4,10156,Only GR00T picked up,234,,372,
+4,10157,Neither picked up,,,,
+4,10158,Neither picked up,,,,
+4,10159,Both picked up,361,406,,527
+4,10160,Only GR00T picked up,344,,440,
+4,10161,Both picked up,220,277,340,407
+4,10162,Both picked up,243,507,364,
+4,10163,Only GR00T picked up,215,,434,
+4,10164,Only GR00T picked up,373,,505,
+4,10165,Only Qwen picked up,,411,,539
+4,10166,Neither picked up,,,,
+4,10167,Both picked up,196,306,341,434
+4,10168,Neither picked up,,,,
+4,10169,Only GR00T picked up,206,,338,
+4,10170,Only GR00T picked up,349,,449,
+4,10171,Both picked up,273,365,,468
+4,10172,Both picked up,207,316,342,434
+4,10173,Only Qwen picked up,,445,,556
+4,10174,Only GR00T picked up,217,,370,
+4,10175,Neither picked up,,,,
+4,10176,Both picked up,154,155,269,263
+4,10177,Both picked up,171,185,309,306
+4,10178,Neither picked up,,,,
+4,10179,Both picked up,187,255,315,383
+4,10180,Both picked up,158,182,308,316
+4,10181,Both picked up,173,260,307,
+4,10182,Only GR00T picked up,183,,305,
+4,10183,Both picked up,159,419,281,
+4,10184,Only GR00T picked up,359,,490,
+4,10185,Only GR00T picked up,298,,437,
+4,10186,Neither picked up,,,,
+4,10187,Both picked up,162,158,258,358
+4,10188,Only Qwen picked up,,214,,345
+4,10189,Both picked up,182,267,322,405
+4,10190,Both picked up,262,336,356,
+4,10191,Both picked up,202,284,327,425
+4,10192,Neither picked up,,,,
+4,10193,Only GR00T picked up,176,,285,
+4,10194,Neither picked up,,,,
+4,10195,Both picked up,179,277,265,411
+4,10196,Neither picked up,,,,
+4,10197,Only GR00T picked up,187,,,
+4,10198,Both picked up,262,348,417,501
+4,10199,Both picked up,218,192,307,290
+5,10000,Only GR00T picked up,168,,248,
+5,10001,Only GR00T picked up,220,,375,
+5,10002,Only GR00T picked up,182,,333,
+5,10003,Both picked up,175,192,283,317
+5,10004,Both picked up,158,254,313,
+5,10005,Both picked up,238,328,390,501
+5,10006,Both picked up,194,300,305,429
+5,10007,Both picked up,159,185,321,319
+5,10008,Both picked up,174,518,317,
+5,10009,Only Qwen picked up,,350,,478
+5,10010,Only GR00T picked up,466,,,
+5,10011,Both picked up,161,419,318,
+5,10012,Only Qwen picked up,,200,,345
+5,10013,Only Qwen picked up,,422,,
+5,10014,Both picked up,290,260,431,389
+5,10015,Both picked up,284,261,,422
+5,10016,Both picked up,237,192,365,406
+5,10017,Both picked up,372,282,,439
+5,10018,Only GR00T picked up,375,,510,
+5,10019,Neither picked up,,,,
+5,10020,Both picked up,237,533,366,
+5,10021,Both picked up,486,298,,441
+5,10022,Both picked up,149,366,261,456
+5,10023,Both picked up,258,403,383,526
+5,10024,Only GR00T picked up,164,,311,
+5,10025,Both picked up,170,204,277,337
+5,10026,Only GR00T picked up,346,,451,
+5,10027,Both picked up,162,225,326,368
+5,10028,Both picked up,186,275,314,414
+5,10029,Neither picked up,,,,
+5,10030,Only Qwen picked up,,337,,414
+5,10031,Both picked up,173,296,317,393
+5,10032,Both picked up,156,164,321,280
+5,10033,Both picked up,153,210,272,383
+5,10034,Only GR00T picked up,220,,321,
+5,10035,Neither picked up,,,,
+5,10036,Both picked up,154,210,267,364
+5,10037,Both picked up,185,402,287,542
+5,10038,Only Qwen picked up,,497,,
+5,10039,Neither picked up,,,,
+5,10040,Both picked up,282,176,398,280
+5,10041,Only GR00T picked up,188,,297,
+5,10042,Both picked up,185,181,311,305
+5,10043,Only Qwen picked up,,189,,328
+5,10044,Both picked up,162,416,268,521
+5,10045,Only Qwen picked up,,329,,450
+5,10046,Both picked up,167,198,257,300
+5,10047,Both picked up,167,200,287,322
+5,10048,Both picked up,253,187,394,330
+5,10049,Only GR00T picked up,176,,288,
+5,10050,Only GR00T picked up,203,,,
+5,10051,Only GR00T picked up,155,,293,
+5,10052,Both picked up,415,356,,448
+5,10053,Both picked up,156,307,260,417
+5,10054,Both picked up,210,287,333,439
+5,10055,Both picked up,266,273,374,425
+5,10056,Both picked up,159,484,302,
+5,10057,Both picked up,207,212,312,343
+5,10058,Only Qwen picked up,,273,,
+5,10059,Only Qwen picked up,,222,,337
+5,10060,Only GR00T picked up,169,,305,
+5,10061,Both picked up,192,213,326,353
+5,10062,Neither picked up,,,,
+5,10063,Neither picked up,,,,
+5,10064,Only GR00T picked up,163,,309,
+5,10065,Only GR00T picked up,184,,290,
+5,10066,Only GR00T picked up,159,,259,
+5,10067,Both picked up,170,248,270,388
+5,10068,Only Qwen picked up,,193,,320
+5,10069,Only GR00T picked up,279,,424,
+5,10070,Neither picked up,,,,
+5,10071,Only GR00T picked up,519,,,
+5,10072,Both picked up,163,229,300,388
+5,10073,Both picked up,211,383,371,542
+5,10074,Only GR00T picked up,202,,320,
+5,10075,Both picked up,186,341,319,457
+5,10076,Only GR00T picked up,154,,283,
+5,10077,Only GR00T picked up,307,,,
+5,10078,Both picked up,172,358,328,522
+5,10079,Both picked up,285,181,407,277
+5,10080,Both picked up,148,319,297,465
+5,10081,Both picked up,449,415,,516
+5,10082,Both picked up,179,185,328,322
+5,10083,Both picked up,280,273,,415
+5,10084,Only Qwen picked up,,267,,371
+5,10085,Only Qwen picked up,,323,,473
+5,10086,Neither picked up,,,,
+5,10087,Both picked up,225,364,,502
+5,10088,Both picked up,163,216,296,324
+5,10089,Only Qwen picked up,,386,,510
+5,10090,Both picked up,197,176,275,367
+5,10091,Both picked up,146,159,304,289
+5,10092,Both picked up,179,211,291,339
+5,10093,Only GR00T picked up,303,,413,
+5,10094,Only GR00T picked up,193,,289,
+5,10095,Both picked up,252,354,378,433
+5,10096,Only Qwen picked up,,248,,388
+5,10097,Both picked up,161,230,248,339
+5,10098,Both picked up,194,184,376,330
+5,10099,Only GR00T picked up,345,,,
+5,10100,Both picked up,210,222,321,324
+5,10101,Only GR00T picked up,173,,277,
+5,10102,Both picked up,188,222,292,370
+5,10103,Both picked up,187,187,337,315
+5,10104,Both picked up,250,238,,396
+5,10105,Only Qwen picked up,,216,,345
+5,10106,Only GR00T picked up,247,,379,
+5,10107,Only GR00T picked up,160,,285,
+5,10108,Both picked up,192,510,292,
+5,10109,Both picked up,158,167,260,289
+5,10110,Both picked up,388,355,480,466
+5,10111,Only Qwen picked up,,192,,339
+5,10112,Both picked up,356,251,452,
+5,10113,Only GR00T picked up,172,,270,
+5,10114,Only GR00T picked up,163,,297,
+5,10115,Both picked up,202,394,261,495
+5,10116,Only Qwen picked up,,365,,487
+5,10117,Both picked up,173,372,281,506
+5,10118,Only Qwen picked up,,321,,451
+5,10119,Only Qwen picked up,,186,,335
+5,10120,Both picked up,241,481,375,
+5,10121,Both picked up,180,198,315,331
+5,10122,Both picked up,165,171,306,311
+5,10123,Both picked up,152,225,295,346
+5,10124,Only GR00T picked up,247,,376,
+5,10125,Both picked up,170,523,323,
+5,10126,Only Qwen picked up,,214,,333
+5,10127,Both picked up,170,192,278,327
+5,10128,Neither picked up,,,,
+5,10129,Both picked up,157,231,305,360
+5,10130,Both picked up,171,205,276,313
+5,10131,Both picked up,147,165,291,289
+5,10132,Only Qwen picked up,,323,,
+5,10133,Only GR00T picked up,160,,243,
+5,10134,Only GR00T picked up,157,,265,
+5,10135,Neither picked up,,,,
+5,10136,Only GR00T picked up,188,,334,
+5,10137,Only GR00T picked up,316,,,
+5,10138,Both picked up,294,307,,
+5,10139,Only GR00T picked up,200,,332,
+5,10140,Both picked up,134,158,270,276
+5,10141,Neither picked up,,,,
+5,10142,Only GR00T picked up,145,,286,
+5,10143,Both picked up,181,205,312,328
+5,10144,Only GR00T picked up,208,,367,
+5,10145,Both picked up,177,290,317,432
+5,10146,Both picked up,344,202,,319
+5,10147,Both picked up,173,217,281,324
+5,10148,Only GR00T picked up,201,,320,
+5,10149,Only GR00T picked up,161,,238,
+5,10150,Both picked up,189,225,300,351
+5,10151,Both picked up,176,531,312,
+5,10152,Only Qwen picked up,,172,,304
+5,10153,Only GR00T picked up,178,,315,
+5,10154,Both picked up,206,254,350,401
+5,10155,Both picked up,172,238,274,358
+5,10156,Both picked up,229,335,372,496
+5,10157,Both picked up,181,419,311,530
+5,10158,Both picked up,165,395,289,497
+5,10159,Only GR00T picked up,223,,368,
+5,10160,Only GR00T picked up,145,,243,
+5,10161,Both picked up,180,274,334,417
+5,10162,Both picked up,184,424,309,
+5,10163,Only GR00T picked up,330,,480,
+5,10164,Only GR00T picked up,297,,428,
+5,10165,Only GR00T picked up,177,,325,
+5,10166,Both picked up,322,376,424,
+5,10167,Both picked up,191,230,316,390
+5,10168,Only Qwen picked up,,346,,
+5,10169,Both picked up,200,201,314,307
+5,10170,Only GR00T picked up,319,,434,
+5,10171,Both picked up,252,446,371,
+5,10172,Only GR00T picked up,203,,327,
+5,10173,Both picked up,159,354,259,502
+5,10174,Only GR00T picked up,269,,361,
+5,10175,Neither picked up,,,,
+5,10176,Both picked up,149,166,257,299
+5,10177,Both picked up,161,345,301,502
+5,10178,Neither picked up,,,,
+5,10179,Both picked up,313,201,437,333
+5,10180,Only GR00T picked up,163,,261,
+5,10181,Both picked up,165,195,301,317
+5,10182,Both picked up,160,367,294,516
+5,10183,Both picked up,181,183,301,300
+5,10184,Both picked up,157,240,299,361
+5,10185,Neither picked up,,,,
+5,10186,Only GR00T picked up,277,,,
+5,10187,Both picked up,147,322,249,452
+5,10188,Both picked up,188,194,334,327
+5,10189,Both picked up,184,195,294,340
+5,10190,Both picked up,318,317,411,409
+5,10191,Both picked up,172,352,,
+5,10192,Only GR00T picked up,376,,,
+5,10193,Both picked up,195,182,307,311
+5,10194,Neither picked up,,,,
+5,10195,Both picked up,157,192,281,321
+5,10196,Only GR00T picked up,179,,304,
+5,10197,Both picked up,170,323,321,454
+5,10198,Both picked up,246,223,379,366
+5,10199,Only GR00T picked up,207,,288,

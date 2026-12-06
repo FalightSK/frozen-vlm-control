@@ -1,0 +1,39 @@
+{
+  "schema": "aloha_command_swap_archive_audit_v1",
+  "status": "complete",
+  "inputs": {
+    "command_factor_88": {
+      "size_bytes": 3788,
+      "sha256": "c6f241d3091747b385e516d7b76838b1348b6c74609e3deb8ca196775aeba31e"
+    },
+    "donor_window_29": {
+      "sha256": "21ef9cfb632b16ea75fe38008fc637fe66a4650e8898235907e19fb6630c00f4",
+      "size_bytes": 65820
+    },
+    "lift_pilot_13": {
+      "size_bytes": 89527,
+      "sha256": "b07c477b5b76cad4b3ccecc20ca18223861a4edec68887017c6d70d77447ae83"
+    },
+    "pregrasp_pilot_13": {
+      "sha256": "701b535d76f082a3b6b67d5785a8a6cb76d6603984455a1379d6b1b639fe43d2"
+    }
+  },
+  "outputs": {
+    "donor_window_29_by_factor.csv": {
+      "size_bytes": 644,
+      "sha256": "6337e454406a7cd306428aa5fae69350128362940c30f026a84530c69f567ec7"
+    },
+    "legacy_88_factor_decision_table.csv": {
+      "size_bytes": 3788,
+      "sha256": "c6f241d3091747b385e516d7b76838b1348b6c74609e3deb8ca196775aeba31e"
+    },
+    "legacy_13_pilot_outcomes.csv": {
+      "size_bytes": 1741,
+      "sha256": "f34174df5fa76aac22ddc32f66f93ff55a489da49981108efdb8e08ae363bd0d"
+    },
+    "report.md": {
+      "size_bytes": 4268,
+      "sha256": "55f6cf5c5d91d085bb6cab3974d8d65ae9062669260e3c49474cf4ab2b8e61f4"
+    }
+  }
+}
