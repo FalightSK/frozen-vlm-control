@@ -2,7 +2,7 @@
 
 These are paired clips from completed evaluations. `manifest.json` records the diagnostic rerun outcomes and file provenance. The GIFs are curated previews from completed replays. The manifests retain source-video provenance.
 
-The [LIBERO wording comparison](libero_bowl_to_stove_rewrite.gif) uses GR00T seed 3, task 1, reset 14. It combines the agent-camera frames from the verified original and rewritten [failure diagnostic replays](../../../docs/analysis/LIBERO.md). Both prompts request the bowl on the stove. The original reaches it at action 89, and the rewritten rollout reaches the bowl-on-cabinet predicate at action 278. The preview freezes the original at success and ends the rewrite at the first displayed frame after cabinet placement.
+The four LIBERO previews use seed 3, task 1, and reset 14 for both models. They show agent-camera frames from the verified [failure diagnostic replays](../../../docs/analysis/LIBERO.md). Both prompts request the bowl on the stove. The original reaches it at action 89 for GR00T and 85 for Qwen. The rewrite reaches the bowl-on-cabinet predicate at action 278 for GR00T and 250 for Qwen. The previews stop at the corresponding event or the first captured frame after it.
 
 | ALOHA matched start | GR00T | Qwen |
 |---|---|---|

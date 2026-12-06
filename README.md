@@ -11,17 +11,23 @@ Do frozen features from robot-adapted **GR00T N1.7** help a newly trained action
 
 At a separate 560-action cap, starts with only one sustained pickup accounted for **82 of GR00T's 99 extra transfers**. On the 220 matched starts where both policies achieved sustained pickup and had the same time to finish, GR00T succeeded **194** times and Qwen **195** times. Swapping eight commands changed pickup outcomes on selected starts. A targeted visual feature patch matched the background control in total pickups, leaving the feature mechanism open. [ALOHA analysis](docs/analysis/ALOHA.md)
 
-![Same ALOHA state replayed with native Qwen commands and three GR00T command swaps](evidence/aloha/sustained_pickup/command_swap/example_clips/s3_start10078_gr00t_Qwen_four_branches.gif)
+| ALOHA matched start, seed 3 | GR00T | Qwen |
+|---|---|---|
+| 10097 | **Transfer success**<br>![GR00T transfers the cube](evidence/media/rollouts/aloha_seed3_groot_start10097.gif) | **Transfer failure**<br>![Qwen misses the transfer](evidence/media/rollouts/aloha_seed3_qwen3vl_start10097.gif) |
+| 10086 | **Transfer failure**<br>![GR00T misses the transfer](evidence/media/rollouts/aloha_seed3_groot_start10086.gif) | **Transfer success**<br>![Qwen transfers the cube](evidence/media/rollouts/aloha_seed3_qwen3vl_start10086.gif) |
 
-On this selected start, Qwen's own commands missed sustained pickup. Replacing its first eight gripper commands with GR00T's was enough to reach the ten-action pickup criterion during the replay. The arm-only swap missed it. [Equal-time handover plot](evidence/aloha/equal_pickup_time/equal_window_pair_outcomes.png)
+These two archived starts illustrate opposite benchmark outcomes. [Equal-time handover plot](evidence/aloha/equal_pickup_time/equal_window_pair_outcomes.png) · [Command-swap replay](evidence/aloha/sustained_pickup/command_swap/example_clips/s3_start10078_gr00t_Qwen_four_branches.gif)
 
 ## LIBERO: does the wording matter?
 
 We reworded the instructions for **all ten goals** while holding each goal and start fixed. With the additional rewrites, success fell from **58/60 to 26/60** for GR00T and from **57/60 to 24/60** for Qwen. On selected replays, both policies followed a different goal under the rewrite. [LIBERO analysis and plot](docs/analysis/LIBERO.md)
 
-![GR00T puts the bowl on the stove with the original instruction and on the cabinet with the rewrite](evidence/media/rollouts/libero_bowl_to_stove_rewrite.gif)
+| LIBERO bowl-to-stove, seed 3, reset 14 | GR00T | Qwen |
+|---|---|---|
+| Original instruction | **Bowl on stove**<br>![GR00T puts the bowl on the stove](evidence/media/rollouts/libero_bowl_stove_gr00t_canonical.gif) | **Bowl on stove**<br>![Qwen puts the bowl on the stove](evidence/media/rollouts/libero_bowl_stove_qwen_canonical.gif) |
+| Reworded instruction | **Bowl on cabinet**<br>![GR00T moves the bowl to the cabinet](evidence/media/rollouts/libero_bowl_stove_gr00t_paraphrase.gif) | **Bowl on cabinet**<br>![Qwen moves the bowl to the cabinet](evidence/media/rollouts/libero_bowl_stove_qwen_paraphrase.gif) |
 
-Both clips ask for the bowl on the stove and start from the same reset. Only the wording changes. The original clip pauses at success while the rewrite continues until the bowl reaches the cabinet.
+All four clips start from the same reset and ask for the bowl on the stove. Within each policy, the wording is the only input that changes. Both policies reach the requested goal with the original instruction and the cabinet goal with the rewrite.
 
 <details>
 <summary>Show paired wording results across all ten goals</summary>
