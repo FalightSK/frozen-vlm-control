@@ -22,6 +22,8 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts/analysis"))
 
+from scripts.checkpoint_io import file_sha256 as sha256_file
+
 INPUT_DIR = ROOT / "tmp/aloha_temporal_feature_patch"
 INPUT_MANIFEST = INPUT_DIR / "manifest.json"
 INPUT_ROWS = INPUT_DIR / "observation_inputs.csv"
@@ -36,14 +38,6 @@ ACTION_GROUPS = {
     "right_arm": slice(7, 13), "right_gripper": slice(13, 14),
 }
 PARITY_TOLERANCE = 1e-4
-
-
-def sha256_file(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as stream:
-        for block in iter(lambda: stream.read(1024 * 1024), b""):
-            digest.update(block)
-    return digest.hexdigest()
 
 
 def array_hash(value: np.ndarray) -> str:

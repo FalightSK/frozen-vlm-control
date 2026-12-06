@@ -20,6 +20,8 @@ os.environ.setdefault("MUJOCO_GL", "glfw")
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
+from scripts.checkpoint_io import file_sha256 as sha256_file
+
 import gymnasium as gym
 import gym_aloha  # noqa: F401
 import mujoco
@@ -42,14 +44,6 @@ GROUPS = ("Both", "GR00T_only", "Qwen_only", "Neither")
 TASK_TEXT = "Pick up the cube with the right arm and transfer it to the left arm."
 STATE_TOLERANCE = replay.STATE_TOLERANCE
 VISIBLE_IMAGE_BOUNDS = (0, 95, 640, 385)
-
-
-def sha256_file(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as stream:
-        for block in iter(lambda: stream.read(1024 * 1024), b""):
-            digest.update(block)
-    return digest.hexdigest()
 
 
 def array_sha(value: np.ndarray) -> str:

@@ -22,6 +22,8 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
+from scripts.checkpoint_io import file_sha256 as sha_file
+
 INPUT_DIR = ROOT / "tmp/aloha_temporal_feature_patch"
 INFERENCE_DIR = INPUT_DIR / "inference"
 DEFAULT_OUTPUT = INPUT_DIR / "branches"
@@ -35,14 +37,6 @@ CONDITIONS = {
 S10_STEPS = 10
 ACTION_TOLERANCE = 1e-4
 STATE_TOLERANCE = 1e-6
-
-
-def sha_file(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as stream:
-        for block in iter(lambda: stream.read(8 * 1024 * 1024), b""):
-            digest.update(block)
-    return digest.hexdigest()
 
 
 def array_sha(value: np.ndarray) -> str:

@@ -14,11 +14,10 @@ tracked project files.
 | `asset/durable/<dataset>/` | Durable launcher status/logs; `controller_state/` stores selection and stopping state; `evaluation_tasks/`, `evaluation_status/`, and `evaluation_results/` are the queue, outcomes, and attempt state; `evaluation_checkpoints/` and `evaluation_trajectories/` hold inputs and captured rollouts; `success_studies/<study-id>/` holds cache reports, manifests, and recovery revisions. | Keep completed records and recovery revisions. This is the authoritative local evaluation and resume record. |
 | `asset/eval_worker_local/<task-hash>/` and `asset/evaluation_scratch/<task-hash>/` | Temporary evaluator work files and per-attempt logs; the former is legacy scratch. | A task's scratch is removable only after its durable status is `complete` and its durable result exists. |
 
-The completed ALOHA progression is `asset/runs/aloha_progression_250_v1/`.
-The paused LIBERO campaign stores its verified cache recovery copy, manifests,
-and launcher records at `asset/durable/libero/`. Its working cache is at
-`asset/cache/precomputed/libero/`. New evaluations use
-`asset/evaluation_scratch/<task-hash>/`.
+Both progression campaigns and their locked final evaluations are complete. The
+ALOHA run is `aloha_progression_250_v1` and the LIBERO run is
+`libero_progression_120_v1`. Their completed evaluation records live under
+`asset/durable/aloha/` and `asset/durable/libero/`, respectively.
 
 For new studies, use `<dataset>_progression_<budget>_v1` as the study ID, for
 example `libero_progression_120_v1`. Cache producer IDs such as

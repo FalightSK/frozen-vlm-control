@@ -23,6 +23,8 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts/analysis"))
 
+from scripts.checkpoint_io import file_sha256 as sha_file
+
 SOURCE = ROOT / "docs/analysis/aloha_donor_action_window"
 SELECTION_DIR = SOURCE / "selection"
 FOLLOWUP = SOURCE / "followup"
@@ -58,14 +60,6 @@ FOLLOWUP_STEPS = FOLLOWUP / "per_action.csv"
 FOLLOWUP_SUMMARY = FOLLOWUP / "branch_summary.csv"
 REPORT_README = REPORT / "README.md"
 REPORT_MANIFEST = REPORT / "report_manifest.json"
-
-
-def sha_file(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as stream:
-        for block in iter(lambda: stream.read(1024 * 1024), b""):
-            digest.update(block)
-    return digest.hexdigest()
 
 
 def sha_bytes(value: bytes) -> str:

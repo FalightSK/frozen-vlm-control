@@ -2,8 +2,8 @@
 from __future__ import annotations
 
 import csv
-import hashlib
 import json
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -13,6 +13,10 @@ from matplotlib.patches import Patch
 
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
+
+from scripts.checkpoint_io import file_sha256 as sha256
+
 RUN = ROOT / "evidence/aloha/sustained_pickup/command_swap/run_v1"
 OUT = ROOT / "evidence/aloha/sustained_pickup/command_swap/analysis_v1"
 FACTORS = ("arm_only", "gripper_only", "full_8_action_swap")
@@ -30,14 +34,6 @@ COLORS = {"R": "#238b57", "L": "#c0392b", "S": "#2878a5", "F": "#e2e5e9"}
 def read_csv(path: Path) -> list[dict[str, str]]:
     with path.open(newline="", encoding="utf-8-sig") as stream:
         return list(csv.DictReader(stream))
-
-
-def sha256(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as stream:
-        for block in iter(lambda: stream.read(1024 * 1024), b""):
-            digest.update(block)
-    return digest.hexdigest()
 
 
 def verify_run() -> tuple[dict, list[dict[str, str]], list[dict[str, str]], list[dict[str, str]]]:
