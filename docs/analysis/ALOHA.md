@@ -10,6 +10,8 @@
 
 The equal-time result applies to starts where both reached sustained pickup. The analysis counts actions, and the repeated starts are clustered under three independently trained heads per backbone.
 
+The [before-and-after handover plot](../../evidence/aloha/equal_pickup_time/original_vs_equal_time.png) compares both deadlines on that same cohort. The [cube-position heat map](../../evidence/aloha/pickup_position/training_and_pickup_heatmap.png) pairs the 45 estimated project training positions with the original 400-action pickup counts. Test support is matched across models within each 3×3 cm cell and varies across cells. Rebuild both figures with `python scripts/analysis/plot_aloha_readme.py`.
+
 ## What the interventions show
 
 On 29 selected local disagreements from 27 distinct physical resets, swapping the next eight saved right-arm and gripper commands transferred pickup in both directions on all 29 cases. The arm-only swap rescued 16 losing recipients and the gripper-only swap rescued 21. These groups overlap. All branches used the same 16 saved continuation actions, and 116 native/full controls passed the replay checks. [Branch records and control parity](../../evidence/aloha/sustained_pickup/command_swap/run_v1/) · [Per-case outcomes](../../evidence/aloha/sustained_pickup/command_swap/analysis_v1/per_case_component_outcomes.png)

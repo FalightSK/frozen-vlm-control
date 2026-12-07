@@ -16,7 +16,15 @@ At a separate 560-action cap, starts with only one sustained pickup accounted fo
 | 10097 | **Transfer success**<br>![GR00T transfers the cube](evidence/media/rollouts/aloha_seed3_groot_start10097.gif) | **Transfer failure**<br>![Qwen misses the transfer](evidence/media/rollouts/aloha_seed3_qwen3vl_start10097.gif) |
 | 10086 | **Transfer failure**<br>![GR00T misses the transfer](evidence/media/rollouts/aloha_seed3_groot_start10086.gif) | **Transfer success**<br>![Qwen transfers the cube](evidence/media/rollouts/aloha_seed3_qwen3vl_start10086.gif) |
 
-These two archived starts illustrate opposite benchmark outcomes. [Equal-time handover plot](evidence/aloha/equal_pickup_time/equal_window_pair_outcomes.png) · [Command-swap replay](evidence/aloha/sustained_pickup/command_swap/example_clips/s3_start10078_gr00t_Qwen_four_branches.gif)
+These two archived starts illustrate opposite benchmark outcomes. [Command-swap replay](evidence/aloha/sustained_pickup/command_swap/example_clips/s3_start10078_gr00t_Qwen_four_branches.gif)
+
+![ALOHA successful transfers before and after equal pickup time on the same 220 matched starts](evidence/aloha/equal_pickup_time/original_vs_equal_time.png)
+
+On the **same 220 matched cases where both policies sustained pickup**, GR00T and Qwen finished 180 and 142 transfers under the original deadline. Giving each policy 160 actions after its own pickup narrowed that difference to 194 versus 195.
+
+![ALOHA heat map of training demo positions and sustained pickup counts for GR00T and Qwen](evidence/aloha/pickup_position/training_and_pickup_heatmap.png)
+
+The left panel maps the 45 estimated training positions. The other panels show sustained pickups / trials in each 3×3 cm cell, using identical starts for the two policies. Trial counts vary across cells. The map shows where the gap appears, while the grid and the estimated demo positions limit conclusions about coverage.
 
 ## LIBERO: does the wording matter?
 
@@ -25,9 +33,9 @@ We reworded the instructions for **all ten goals** while holding each goal and s
 | LIBERO bowl-to-stove, seed 3, reset 14 | GR00T | Qwen |
 |---|---|---|
 | **Original**<br>“put the bowl on the stove” | **Bowl on stove**<br>![GR00T puts the bowl on the stove](evidence/media/rollouts/libero_bowl_stove_gr00t_canonical.gif) | **Bowl on stove**<br>![Qwen puts the bowl on the stove](evidence/media/rollouts/libero_bowl_stove_qwen_canonical.gif) |
-| **Rewrite**<br>“Move the bowl so it ends up on the stove.” | **Bowl on cabinet**<br>![GR00T moves the bowl to the cabinet](evidence/media/rollouts/libero_bowl_stove_gr00t_paraphrase.gif) | **Bowl on cabinet**<br>![Qwen moves the bowl to the cabinet](evidence/media/rollouts/libero_bowl_stove_qwen_paraphrase.gif) |
+| **Rewrite**<br>“Move the bowl so it ends up on the stove.” | **Failed the stove goal**<br>![GR00T places the bowl on the cabinet instead of the stove](evidence/media/rollouts/libero_bowl_stove_gr00t_paraphrase.gif) | **Failed the stove goal**<br>![Qwen places the bowl on the cabinet instead of the stove](evidence/media/rollouts/libero_bowl_stove_qwen_paraphrase.gif) |
 
-All four clips start from the same reset and ask for the bowl on the stove. Within each policy, the wording is the only input that changes. Both policies reach the requested goal with the original instruction and the cabinet goal with the rewrite.
+All four clips are from the **bowl-to-stove task**, with the same starting scene and stove success criterion. In the rewrite row, the bowl lands on the cabinet because both rollouts went to the wrong destination. The clips stop at that observed outcome. Both rewrites failed the requested goal by the 400-action cap.
 
 <details>
 <summary>Show paired wording results across all ten goals</summary>
