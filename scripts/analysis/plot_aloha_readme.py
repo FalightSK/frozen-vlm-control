@@ -1,21 +1,17 @@
-"""Render the README's ALOHA plots from archived count tables."""
+"""Render the README's ALOHA coverage and pickup heat map."""
 
 import csv
-import json
 from pathlib import Path
 
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
-from matplotlib.ticker import MaxNLocator
+from matplotlib.colors import LinearSegmentedColormap
 
 
-ALOHA = Path(__file__).resolve().parents[2] / "evidence/aloha"
-POSITION = ALOHA / "pickup_position"
-EQUAL_TIME = ALOHA / "equal_pickup_time"
+POSITION = Path(__file__).resolve().parents[2] / "evidence/aloha/pickup_position"
 MODELS = ("GR00T", "Qwen")
-MODEL_COLORS = ("#2878a5", "#d0792c")
 
 
 def read_rows(name):
@@ -48,50 +44,37 @@ def plot_position():
     if not np.array_equal(trials["GR00T"], trials["Qwen"]):
         raise ValueError("Pickup panels have different support")
 
-    figure, axes = plt.subplots(1, 3, figsize=(11, 4.0), layout="constrained", sharey=True)
-    panels = [training, *(counts[model] for model in MODELS)]
-    titles = [f"Training demos ({len(demos)})", *(f"{m} pickups ({int(counts[m].sum())}/{int(trials[m].sum())})" for m in MODELS)]
-    for index, (axis, grid, title) in enumerate(zip(axes, panels, titles)):
-        support = None if index == 0 else trials[MODELS[index - 1]]
-        values = grid if support is None else np.ma.divide(grid, np.ma.masked_equal(support, 0))
-        limit = grid.max() if index == 0 else 1
-        image = axis.pcolormesh(xs, ys, values, cmap="Greys" if index == 0 else "Blues",
-                                vmin=0, vmax=limit, edgecolors="#dddddd", linewidth=.4)
-        for j, i in np.ndindex(grid.shape):
-            if support is not None and not support[j, i]:
-                continue
-            label = str(int(grid[j, i])) if support is None else f"{int(grid[j, i])}/{int(support[j, i])}"
-            axis.text(xs[i] + dx / 2, ys[j] + dx / 2, label, ha="center", va="center",
-                      fontsize=8, color="white" if values[j, i] > .58 * limit else "#202630")
-        axis.set(xlabel="Starting cube X (cm)", title=title, aspect="equal")
-        if index != 1:
-            figure.colorbar(image, ax=axis if index == 0 else list(axes[1:]), shrink=.76,
-                            label="Demo count" if index == 0 else "Pickup fraction",
-                            ticks=MaxNLocator(integer=True) if index == 0 else [0, .25, .5, .75, 1])
-    axes[0].set_ylabel("Starting cube Y (cm)")
-    figure.suptitle("ALOHA training coverage and sustained pickup by starting position")
+    support = trials["GR00T"]
+    difference = counts["GR00T"] - counts["Qwen"]
+    gap = np.ma.divide(difference, np.ma.masked_equal(support, 0))
+    palette = LinearSegmentedColormap.from_list("pickup_gap", ["#9b4410", "#ffffff", "#145681"])
+    palette.set_bad("#dddddd")
+
+    figure, (left, right) = plt.subplots(1, 2, figsize=(8.6, 4.9), layout="constrained", sharey=True)
+    left.pcolormesh(xs, ys, training, cmap="Greys", vmin=0, vmax=training.max(),
+                    edgecolors="#cccccc", linewidth=.5)
+    image = right.pcolormesh(xs, ys, gap, cmap=palette, vmin=-1, vmax=1,
+                             edgecolors="#cccccc", linewidth=.5)
+    for j, i in np.ndindex(training.shape):
+        x, y = xs[i] + dx / 2, ys[j] + dx / 2
+        left.text(x, y, str(int(training[j, i])), ha="center", va="center",
+                  color="white" if training[j, i] > .55 * training.max() else "#202630", fontsize=9)
+        if support[j, i]:
+            delta = int(difference[j, i])
+            label = f"{delta:+d}" if delta else "0"
+            right.text(x, y, f"{label}\n/{int(support[j, i])}", ha="center", va="center",
+                       color="white" if abs(gap[j, i]) > .65 else "#202630", fontsize=9)
+    left.set(title=f"Training demonstrations ({len(demos)})", ylabel="Starting cube Y (cm)")
+    right.set(title="Extra pickups for GR00T / trials")
+    for axis in (left, right):
+        axis.set(xlabel="Starting cube X (cm)", aspect="equal")
+    bar = figure.colorbar(image, ax=right, orientation="horizontal", shrink=.82, pad=.10,
+                          ticks=[-1, 0, 1])
+    bar.ax.set_xticklabels(["Qwen leads", "Tie", "GR00T leads"])
+    bar.set_label("Difference in pickup fraction")
     figure.savefig(POSITION / "training_and_pickup_heatmap.png", dpi=150)
-    plt.close(figure)
-
-
-def plot_equal_time():
-    receipt = json.loads((EQUAL_TIME / "summary.json").read_text(encoding="utf-8"))
-    n = receipt["pair_count"]
-    figure, axis = plt.subplots(figsize=(7.5, 3.8), layout="constrained")
-    for index, (model, color) in enumerate(zip(MODELS, MODEL_COLORS)):
-        counts = [receipt[field][model] for field in
-                  ("archived_baseline_r4_count_by_backbone", "equal_window_r4_count_by_backbone")]
-        bars = axis.bar(np.arange(2) + (index - .5) * .35, counts, width=.35, color=color, label=model)
-        axis.bar_label(bars, labels=[f"{count}/{n}" for count in counts], padding=4)
-    axis.set(xticks=[0, 1], xticklabels=["Original 400-action cap", "160 actions each after pickup"],
-             ylabel="Successful transfers", ylim=(0, n * 1.13),
-             title=f"ALOHA handover on the same {n} starts where both sustained pickup")
-    axis.legend(frameon=False, loc="upper left")
-    axis.spines[["top", "right"]].set_visible(False)
-    figure.savefig(EQUAL_TIME / "original_vs_equal_time.png", dpi=150)
     plt.close(figure)
 
 
 if __name__ == "__main__":
     plot_position()
-    plot_equal_time()

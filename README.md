@@ -9,7 +9,7 @@ Do frozen features from robot-adapted **GR00T N1.7** help a newly trained action
 
 ## ALOHA: where the transfer gap starts
 
-At a separate 560-action cap, starts with only one sustained pickup accounted for **82 of GR00T's 99 extra transfers**. On the 220 matched starts where both policies achieved sustained pickup and had the same time to finish, GR00T succeeded **194** times and Qwen **195** times. Swapping eight commands changed pickup outcomes on selected starts. A targeted visual feature patch matched the background control in total pickups, leaving the feature mechanism open. [ALOHA analysis](docs/analysis/ALOHA.md)
+At a separate 560-action cap, starts with only one sustained pickup accounted for **82 of GR00T's 99 extra transfers**. Swapping eight commands changed pickup outcomes on selected starts. A targeted visual feature patch matched the background control in total pickups, leaving the feature mechanism open. [ALOHA analysis](docs/analysis/ALOHA.md)
 
 | ALOHA matched start, seed 3 | GR00T | Qwen |
 |---|---|---|
@@ -18,13 +18,20 @@ At a separate 560-action cap, starts with only one sustained pickup accounted fo
 
 These two archived starts illustrate opposite benchmark outcomes. [Command-swap replay](evidence/aloha/sustained_pickup/command_swap/example_clips/s3_start10078_gr00t_Qwen_four_branches.gif)
 
-![ALOHA successful transfers before and after equal pickup time on the same 220 matched starts](evidence/aloha/equal_pickup_time/original_vs_equal_time.png)
+### Equal time after pickup
 
-On the **same 220 matched cases where both policies sustained pickup**, GR00T and Qwen finished 180 and 142 transfers under the original deadline. Giving each policy 160 actions after its own pickup narrowed that difference to 194 versus 195.
+Both rows count completed transfers on the same 220 matched cases where both policies sustained pickup.
 
-![ALOHA heat map of training demo positions and sustained pickup counts for GR00T and Qwen](evidence/aloha/pickup_position/training_and_pickup_heatmap.png)
+| Time budget | GR00T | Qwen | GR00T − Qwen |
+|---|---:|---:|---:|
+| Original deadline of 400 actions from reset | 180/220 | 142/220 | +38 |
+| 160 actions for each policy after its own pickup | **194/220** | **195/220** | −1 |
 
-The left panel counts the 45 estimated training positions. In the policy panels, the same 0–1 color scale represents the fraction of trials with sustained pickup in each 3×3 cm cell. Labels show pickups / trials. The two policies use identical starts within each cell, and trial counts vary across cells.
+### Starting position and pickup
+
+![Training demo counts and the matched pickup gap by starting cube position](evidence/aloha/pickup_position/training_and_pickup_heatmap.png)
+
+The left map counts estimated training demos in each square. The right map compares the policies on identical test starts. **Blue** favors GR00T, **orange** favors Qwen, **white** is a tie, and **gray** has no trials. A label of `+6 / 12` means GR00T made six more sustained pickups out of 12 matched trials. Darker colors indicate a larger gap relative to the number of trials.
 
 ## LIBERO: does the wording matter?
 
@@ -32,8 +39,8 @@ We reworded the instructions for **all ten goals** while holding each goal and s
 
 | LIBERO plate-to-stove-front, seed 3, reset 14 | GR00T | Qwen |
 |---|---|---|
-| **Original**<br>“push the plate to the front of the stove” | **Success**<br>![GR00T succeeds with the original instruction](evidence/media/rollouts/libero_plate_stove_gr00t_canonical.gif) | **Success**<br>![Qwen succeeds with the original instruction](evidence/media/rollouts/libero_plate_stove_qwen_canonical.gif) |
-| **Rewrite**<br>“Move the plate to the stove's front by pushing it.” | **Success**<br>![GR00T succeeds with the reworded instruction](evidence/media/rollouts/libero_plate_stove_gr00t_paraphrase.gif) | **Success**<br>![Qwen succeeds with the reworded instruction](evidence/media/rollouts/libero_plate_stove_qwen_paraphrase.gif) |
+| **Original**<br>“push the plate to the front of the stove” | ![GR00T pushes the plate with the original instruction](evidence/media/rollouts/libero_plate_stove_gr00t_canonical.gif) | ![Qwen pushes the plate with the original instruction](evidence/media/rollouts/libero_plate_stove_qwen_canonical.gif) |
+| **Rewrite**<br>“Move the plate to the stove's front by pushing it.” | ![GR00T pushes the plate with the rewritten instruction](evidence/media/rollouts/libero_plate_stove_gr00t_paraphrase.gif) | ![Qwen pushes the plate with the rewritten instruction](evidence/media/rollouts/libero_plate_stove_qwen_paraphrase.gif) |
 
 The clips show one matched reset where both policies succeeded under both wordings. Across the six trials per policy with this exact rewrite, both succeeded five times. The aggregate results above include all ten goals and show a similar overall drop for the two policies.
 

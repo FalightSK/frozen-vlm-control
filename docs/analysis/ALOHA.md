@@ -10,7 +10,7 @@
 
 The equal-time result applies to starts where both reached sustained pickup. The analysis counts actions, and the repeated starts are clustered under three independently trained heads per backbone.
 
-The [before-and-after handover plot](../../evidence/aloha/equal_pickup_time/original_vs_equal_time.png) compares both deadlines on that same cohort. The [cube-position heat map](../../evidence/aloha/pickup_position/training_and_pickup_heatmap.png) pairs the 45 estimated project training positions with the original 400-action pickup counts. Test support is matched across models within each 3×3 cm cell and varies across cells. Rebuild both figures with `python scripts/analysis/plot_aloha_readme.py`.
+The [before-and-after handover table](../../README.md#equal-time-after-pickup) compares both deadlines on that same cohort. The [cube-position heat map](../../evidence/aloha/pickup_position/training_and_pickup_heatmap.png) pairs the 45 estimated project training positions with the difference in 400-action pickup outcomes. In each 3×3 cm cell, the color shows the GR00T minus Qwen pickup fraction, and the label shows the net pickup count over the number of matched trials. Rebuild it with `python scripts/analysis/plot_aloha_readme.py`.
 
 ## What the interventions show
 
