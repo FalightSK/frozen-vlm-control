@@ -24,18 +24,18 @@ On the **same 220 matched cases where both policies sustained pickup**, GR00T an
 
 ![ALOHA heat map of training demo positions and sustained pickup counts for GR00T and Qwen](evidence/aloha/pickup_position/training_and_pickup_heatmap.png)
 
-The left panel maps the 45 estimated training positions. The other panels show sustained pickups / trials in each 3×3 cm cell, using identical starts for the two policies. Trial counts vary across cells. The map shows where the gap appears, while the grid and the estimated demo positions limit conclusions about coverage.
+The left panel counts the 45 estimated training positions. In the policy panels, the same 0–1 color scale represents the fraction of trials with sustained pickup in each 3×3 cm cell. Labels show pickups / trials. The two policies use identical starts within each cell, and trial counts vary across cells.
 
 ## LIBERO: does the wording matter?
 
 We reworded the instructions for **all ten goals** while holding each goal and start fixed. With the additional rewrites, success fell from **58/60 to 26/60** for GR00T and from **57/60 to 24/60** for Qwen. On selected replays, both policies followed a different goal under the rewrite. [LIBERO analysis and plot](docs/analysis/LIBERO.md)
 
-| LIBERO bowl-to-stove, seed 3, reset 14 | GR00T | Qwen |
+| LIBERO bowl-to-stove, seed 4, reset 14 | GR00T | Qwen |
 |---|---|---|
 | **Original**<br>“put the bowl on the stove” | **Bowl on stove**<br>![GR00T puts the bowl on the stove](evidence/media/rollouts/libero_bowl_stove_gr00t_canonical.gif) | **Bowl on stove**<br>![Qwen puts the bowl on the stove](evidence/media/rollouts/libero_bowl_stove_qwen_canonical.gif) |
-| **Rewrite**<br>“Move the bowl so it ends up on the stove.” | **Failed the stove goal**<br>![GR00T places the bowl on the cabinet instead of the stove](evidence/media/rollouts/libero_bowl_stove_gr00t_paraphrase.gif) | **Failed the stove goal**<br>![Qwen places the bowl on the cabinet instead of the stove](evidence/media/rollouts/libero_bowl_stove_qwen_paraphrase.gif) |
+| **Rewrite**<br>“Move the bowl so it ends up on the stove.” | **Bowl on stove**<br>![GR00T succeeds with the reworded prompt](evidence/media/rollouts/libero_bowl_stove_gr00t_paraphrase.gif) | **Bowl on cabinet**<br>![Qwen places the bowl on the cabinet instead of the stove](evidence/media/rollouts/libero_bowl_stove_qwen_paraphrase.gif) |
 
-All four clips are from the **bowl-to-stove task**, with the same starting scene and stove success criterion. In the rewrite row, the bowl lands on the cabinet because both rollouts went to the wrong destination. The clips stop at that observed outcome. Both rewrites failed the requested goal by the 400-action cap.
+All four clips ask for the bowl on the stove from the same reset. Both policies succeed with the original wording. With the exact rewrite shown, GR00T completes the stove goal and Qwen reaches the cabinet instead. This is the one successful GR00T rollout for this rewrite among the six trials per policy. Qwen had zero.
 
 <details>
 <summary>Show paired wording results across all ten goals</summary>

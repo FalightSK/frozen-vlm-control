@@ -8,12 +8,14 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
+from matplotlib.ticker import MaxNLocator
 
 
 ALOHA = Path(__file__).resolve().parents[2] / "evidence/aloha"
 POSITION = ALOHA / "pickup_position"
 EQUAL_TIME = ALOHA / "equal_pickup_time"
 MODELS = ("GR00T", "Qwen")
+MODEL_COLORS = ("#2878a5", "#d0792c")
 
 
 def read_rows(name):
@@ -48,24 +50,24 @@ def plot_position():
 
     figure, axes = plt.subplots(1, 3, figsize=(11, 4.0), layout="constrained", sharey=True)
     panels = [training, *(counts[model] for model in MODELS)]
-    ceiling = max(grid.max() for grid in counts.values())
     titles = [f"Training demos ({len(demos)})", *(f"{m} pickups ({int(counts[m].sum())}/{int(trials[m].sum())})" for m in MODELS)]
     for index, (axis, grid, title) in enumerate(zip(axes, panels, titles)):
         support = None if index == 0 else trials[MODELS[index - 1]]
-        values = grid if support is None else np.ma.masked_where(support == 0, grid)
-        limit = grid.max() if index == 0 else ceiling
-        image = axis.pcolormesh(xs, ys, values, cmap="Purples" if index == 0 else "Blues",
+        values = grid if support is None else np.ma.divide(grid, np.ma.masked_equal(support, 0))
+        limit = grid.max() if index == 0 else 1
+        image = axis.pcolormesh(xs, ys, values, cmap="Greys" if index == 0 else "Blues",
                                 vmin=0, vmax=limit, edgecolors="#dddddd", linewidth=.4)
         for j, i in np.ndindex(grid.shape):
             if support is not None and not support[j, i]:
                 continue
             label = str(int(grid[j, i])) if support is None else f"{int(grid[j, i])}/{int(support[j, i])}"
             axis.text(xs[i] + dx / 2, ys[j] + dx / 2, label, ha="center", va="center",
-                      fontsize=8, color="white" if grid[j, i] > .58 * limit else "#202630")
+                      fontsize=8, color="white" if values[j, i] > .58 * limit else "#202630")
         axis.set(xlabel="Starting cube X (cm)", title=title, aspect="equal")
         if index != 1:
             figure.colorbar(image, ax=axis if index == 0 else list(axes[1:]), shrink=.76,
-                            label="Demo count" if index == 0 else "Pickup count")
+                            label="Demo count" if index == 0 else "Pickup fraction",
+                            ticks=MaxNLocator(integer=True) if index == 0 else [0, .25, .5, .75, 1])
     axes[0].set_ylabel("Starting cube Y (cm)")
     figure.suptitle("ALOHA training coverage and sustained pickup by starting position")
     figure.savefig(POSITION / "training_and_pickup_heatmap.png", dpi=150)
@@ -76,7 +78,7 @@ def plot_equal_time():
     receipt = json.loads((EQUAL_TIME / "summary.json").read_text(encoding="utf-8"))
     n = receipt["pair_count"]
     figure, axis = plt.subplots(figsize=(7.5, 3.8), layout="constrained")
-    for index, (model, color) in enumerate(zip(MODELS, ("#2878a5", "#d0792c"))):
+    for index, (model, color) in enumerate(zip(MODELS, MODEL_COLORS)):
         counts = [receipt[field][model] for field in
                   ("archived_baseline_r4_count_by_backbone", "equal_window_r4_count_by_backbone")]
         bars = axis.bar(np.arange(2) + (index - .5) * .35, counts, width=.35, color=color, label=model)
