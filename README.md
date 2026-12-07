@@ -30,12 +30,12 @@ The left panel counts the 45 estimated training positions. In the policy panels,
 
 We reworded the instructions for **all ten goals** while holding each goal and start fixed. With the additional rewrites, success fell from **58/60 to 26/60** for GR00T and from **57/60 to 24/60** for Qwen. On selected replays, both policies followed a different goal under the rewrite. [LIBERO analysis and plot](docs/analysis/LIBERO.md)
 
-| LIBERO bowl-to-stove, seed 4, reset 14 | GR00T | Qwen |
+| LIBERO plate-to-stove-front, seed 3, reset 14 | GR00T | Qwen |
 |---|---|---|
-| **Original**<br>“put the bowl on the stove” | **Bowl on stove**<br>![GR00T puts the bowl on the stove](evidence/media/rollouts/libero_bowl_stove_gr00t_canonical.gif) | **Bowl on stove**<br>![Qwen puts the bowl on the stove](evidence/media/rollouts/libero_bowl_stove_qwen_canonical.gif) |
-| **Rewrite**<br>“Move the bowl so it ends up on the stove.” | **Bowl on stove**<br>![GR00T succeeds with the reworded prompt](evidence/media/rollouts/libero_bowl_stove_gr00t_paraphrase.gif) | No successful rollout |
+| **Original**<br>“push the plate to the front of the stove” | **Success**<br>![GR00T succeeds with the original instruction](evidence/media/rollouts/libero_plate_stove_gr00t_canonical.gif) | **Success**<br>![Qwen succeeds with the original instruction](evidence/media/rollouts/libero_plate_stove_qwen_canonical.gif) |
+| **Rewrite**<br>“Move the plate to the stove's front by pushing it.” | **Success**<br>![GR00T succeeds with the reworded instruction](evidence/media/rollouts/libero_plate_stove_gr00t_paraphrase.gif) | **Success**<br>![Qwen succeeds with the reworded instruction](evidence/media/rollouts/libero_plate_stove_qwen_paraphrase.gif) |
 
-The clips show successful stove placements from the same reset. Across the six trials per policy with this exact rewrite, GR00T succeeded once and Qwen never reached the requested goal.
+The clips show one matched reset where both policies succeeded under both wordings. Across the six trials per policy with this exact rewrite, both succeeded five times. The aggregate results above include all ten goals and show a similar overall drop for the two policies.
 
 <details>
 <summary>Show paired wording results across all ten goals</summary>
