@@ -33,9 +33,9 @@ We reworded the instructions for **all ten goals** while holding each goal and s
 | LIBERO bowl-to-stove, seed 4, reset 14 | GR00T | Qwen |
 |---|---|---|
 | **Original**<br>“put the bowl on the stove” | **Bowl on stove**<br>![GR00T puts the bowl on the stove](evidence/media/rollouts/libero_bowl_stove_gr00t_canonical.gif) | **Bowl on stove**<br>![Qwen puts the bowl on the stove](evidence/media/rollouts/libero_bowl_stove_qwen_canonical.gif) |
-| **Rewrite**<br>“Move the bowl so it ends up on the stove.” | **Bowl on stove**<br>![GR00T succeeds with the reworded prompt](evidence/media/rollouts/libero_bowl_stove_gr00t_paraphrase.gif) | **Bowl on cabinet**<br>![Qwen places the bowl on the cabinet instead of the stove](evidence/media/rollouts/libero_bowl_stove_qwen_paraphrase.gif) |
+| **Rewrite**<br>“Move the bowl so it ends up on the stove.” | **Bowl on stove**<br>![GR00T succeeds with the reworded prompt](evidence/media/rollouts/libero_bowl_stove_gr00t_paraphrase.gif) | No successful rollout |
 
-All four clips ask for the bowl on the stove from the same reset. Both policies succeed with the original wording. With the exact rewrite shown, GR00T completes the stove goal and Qwen reaches the cabinet instead. This is the one successful GR00T rollout for this rewrite among the six trials per policy. Qwen had zero.
+The clips show successful stove placements from the same reset. Across the six trials per policy with this exact rewrite, GR00T succeeded once and Qwen never reached the requested goal.
 
 <details>
 <summary>Show paired wording results across all ten goals</summary>
