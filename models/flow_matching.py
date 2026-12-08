@@ -32,6 +32,19 @@ import torch.nn as nn
 import torch.nn.functional as F
 
 
+def _valid_element_mse(pred: torch.Tensor, target: torch.Tensor,
+                       valid_mask: torch.Tensor, *, lerobot_style_l1: bool = False) -> torch.Tensor:
+    if valid_mask.shape != pred.shape:
+        raise ValueError("Expanded valid-action mask must match the prediction shape")
+    if not bool(valid_mask.any()):
+        raise ValueError("A batch cannot have zero valid action dimensions")
+    if lerobot_style_l1:
+        return F.l1_loss(pred, target, reduction="none").masked_fill(~valid_mask, 0).mean()
+    if bool(valid_mask.all()):
+        return F.mse_loss(pred, target)
+    return F.mse_loss(pred, target, reduction="none").masked_select(valid_mask).mean()
+
+
 # ──────────────────────────────────────────────────────────────────────────────
 # Shared building blocks
 # ──────────────────────────────────────────────────────────────────────────────
@@ -115,6 +128,12 @@ class FlowMatchingDecoder(nn.Module):
         return self.out_proj(self.out_norm(h))
 
     def compute_loss(self, actions, cond, vlm_tokens=None):
+        return self._compute_loss(actions, cond, None)
+
+    def compute_masked_loss(self, actions, cond, valid_action_mask, vlm_tokens=None, *, lerobot_style_l1=False):
+        return self._compute_loss(actions, cond, valid_action_mask, lerobot_style_l1)
+
+    def _compute_loss(self, actions, cond, valid_action_mask, lerobot_style_l1=False):
         # actions: (B, action_dim) flat  OR  (B, H, D) — flatten internally
         if actions.ndim == 3:
             actions = actions.view(actions.shape[0], -1)
@@ -123,7 +142,15 @@ class FlowMatchingDecoder(nn.Module):
         x_0  = torch.randn_like(actions)
         x_t  = (1 - t[:, None]) * x_0 + t[:, None] * actions
         pred = self.forward(x_t, t, cond)
-        return F.mse_loss(pred, actions - x_0)
+        target = actions - x_0
+        if valid_action_mask is None:
+            return F.mse_loss(pred, target)
+        mask = torch.as_tensor(valid_action_mask, device=pred.device, dtype=torch.bool)
+        if (mask.ndim != 2 or mask.shape[0] != pred.shape[0] or mask.shape[1] < 1
+                or pred.shape[1] % mask.shape[1]):
+            raise ValueError("valid_action_mask must have shape (batch, action_horizon)")
+        mask = mask.repeat_interleave(pred.shape[1] // mask.shape[1], dim=1)
+        return _valid_element_mse(pred, target, mask, lerobot_style_l1=lerobot_style_l1)
 
     @torch.no_grad()
     def sample(self, cond, num_steps=10, vlm_tokens=None):
@@ -326,12 +353,33 @@ class DiTFlowDecoder(nn.Module):
         cond:       torch.Tensor,          # (B, cond_dim)
         vlm_tokens: torch.Tensor | None = None,
     ) -> torch.Tensor:
+        return self._compute_loss(actions, cond, vlm_tokens, None)
+
+    def compute_masked_loss(
+        self,
+        actions: torch.Tensor,
+        cond: torch.Tensor,
+        valid_action_mask: torch.Tensor,
+        vlm_tokens: torch.Tensor | None = None,
+        *,
+        lerobot_style_l1: bool = False,
+    ) -> torch.Tensor:
+        return self._compute_loss(actions, cond, vlm_tokens, valid_action_mask, lerobot_style_l1)
+
+    def _compute_loss(self, actions, cond, vlm_tokens, valid_action_mask, lerobot_style_l1=False):
         B, device = actions.shape[0], actions.device
         t    = torch.rand(B, device=device, dtype=actions.dtype)
         x_0  = torch.randn_like(actions)
         x_t  = (1 - t[:, None, None]) * x_0 + t[:, None, None] * actions
         pred = self.forward(x_t, t, cond, vlm_tokens)
-        return F.mse_loss(pred, actions - x_0)
+        target = actions - x_0
+        if valid_action_mask is None:
+            return F.mse_loss(pred, target)
+        mask = torch.as_tensor(valid_action_mask, device=pred.device, dtype=torch.bool)
+        if mask.shape != actions.shape[:2]:
+            raise ValueError("valid_action_mask must have shape (batch, action_horizon)")
+        mask = mask.unsqueeze(-1).expand_as(pred)
+        return _valid_element_mse(pred, target, mask, lerobot_style_l1=lerobot_style_l1)
 
     @torch.no_grad()
     def sample(

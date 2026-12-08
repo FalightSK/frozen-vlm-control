@@ -32,6 +32,10 @@ The wording test repeats two held-out starts per task across the three trained s
 
 Saved anchor validation loss is lowest at epoch 25 for all twelve heads. Later development rollouts often improve after that anchor. The loss curves and rollout comparisons use development checkpoints. [Aligned anchors](../evidence/benchmark/checkpoint_anchor_alignment.csv)
 
+## ALOHA loss and ACT follow-up
+
+At epoch 250 and seed 3, masked L1 increased GR00T by 13.5 percentage points and Qwen by 2.0 points relative to their original MSE heads on 200 matched held-out starts each. The separate native ACT evaluation reproduced the released-checkpoint gap on LeRobot's 500 seeds, at 82.0% versus 67.4% locally. [Loss protocol, paired results, and ACT provenance](analysis/ALOHA.md#loss-follow-up)
+
 ## Publication status
 
 The accepted manuscript and oral deck are previous-version snapshots. This results page records repository follow-up evidence separately. The earlier epoch-100 ALOHA and single-seed LIBERO comparisons are historical evidence sets.

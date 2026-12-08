@@ -169,6 +169,10 @@ def main(argv: list[str] | None = None) -> None:
                         help="Experiment ID: exp01, exp02a, exp03, exp04, …")
     parser.add_argument("--cache",      type=str, default=None,
                         help="Override embedding cache path")
+    parser.add_argument("--lerobot-style-l1", action="store_true",
+                        help="Use masked L1 on flow velocity, averaged over all slots (ALOHA)")
+    parser.add_argument("--mask-padded-action-loss", action="store_true",
+                        help="For ALOHA, exclude edge-padded chunk steps from flow-MSE")
     parser.add_argument("--online-encoder", action="store_true",
                         help="Encode frozen VLM features inside each train/validation batch; supports ALOHA and LIBERO")
     parser.add_argument("--profile-online-encoder", action="store_true",
@@ -176,7 +180,7 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--cpu-threads", type=int,
                         help="Override PyTorch intra-op CPU threads (online mode defaults from cgroup quota)")
     parser.add_argument("--epochs", type=int, default=None,
-                        help="Maximum training epochs; configured LR decay horizon is capped to this limit")
+                        help="Maximum training epochs; implicit LR decay follows this limit")
     parser.add_argument("--min-epochs", type=int, default=None,
                         help="Prevent early stopping before this epoch; patience still counts after warmup")
     parser.add_argument("--batch-size", type=int, default=None)
@@ -187,7 +191,7 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--warmup-steps", type=int,
                         help="Override the warmup update count")
     parser.add_argument("--lr-decay-steps", type=int,
-                        help="Set the cosine-decay endpoint directly in optimizer updates")
+                        help="Set the cosine-decay endpoint directly; an explicit horizon may exceed the update budget")
     parser.add_argument("--checkpoint-every-steps", type=int, default=2000,
                         help="Retain two full-state recovery checkpoints at this interval")
     parser.add_argument("--probe-epochs", type=int, nargs="*", default=[],
@@ -227,6 +231,12 @@ def main(argv: list[str] | None = None) -> None:
 
     run_started = time.perf_counter()
     cfg = get_config(args.dataset, args.exp)
+    if args.lerobot_style_l1:
+        cfg.lerobot_style_l1 = True
+    if args.mask_padded_action_loss or args.lerobot_style_l1:
+        cfg.mask_padded_action_loss = True
+    if getattr(cfg, "mask_padded_action_loss", False) and args.dataset != "aloha":
+        raise ValueError("mask_padded_action_loss is supported only for ALOHA")
     rollout_config = None
     rollout_dataset_config = None
     rollout_stopping_config = None
@@ -421,6 +431,14 @@ def main(argv: list[str] | None = None) -> None:
         full_ds = _get_embedding_dataset(args.dataset, cache_path,
                                         expect_layers=cfg.vlm_extract_layers,
                                         protocol=protocol, config=cfg)
+    if getattr(cfg, "mask_padded_action_loss", False):
+        from data.aloha.action_mask import (
+            AlohaActionMaskDataset, build_action_valid_masks,
+            episode_ids_for_training_dataset)
+        episode_ids = episode_ids_for_training_dataset(full_ds, cfg, len(full_ds))
+        full_ds = AlohaActionMaskDataset(
+            full_ds, build_action_valid_masks(episode_ids, cfg.action_horizon)[:len(full_ds)])
+        print("   ALOHA valid-action loss: edge-padded steps excluded")
     log_event("training.dataset_load_complete", samples=len(full_ds),
               feature_mode=feature_mode,
               cache_type=("hdf5" if is_h5 else "memory") if not args.online_encoder else None,
@@ -540,7 +558,19 @@ def main(argv: list[str] | None = None) -> None:
             img_mask = batch.get("img_mask")
             if img_mask is not None:
                 img_mask = img_mask.to(device, non_blocking=on_cuda)
-        return embed, state, actions, img_mask
+        action_valid_mask = batch.get("action_valid_mask")
+        if getattr(cfg, "mask_padded_action_loss", False):
+            if action_valid_mask is None:
+                raise ValueError("Masked ALOHA loss requested, but this batch has no action mask")
+            action_valid_mask = action_valid_mask.to(device, non_blocking=on_cuda).bool()
+        else:
+            action_valid_mask = None
+        return embed, state, actions, img_mask, action_valid_mask
+
+    def compute_training_loss(embed, state, actions, img_mask, action_valid_mask):
+        if action_valid_mask is None:
+            return model(embed, state, actions, img_mask)
+        return model(embed, state, actions, img_mask, action_valid_mask)
 
     def measure_initial_losses() -> tuple[float, float]:
         """Measure epoch-0 train/validation losses without advancing training RNGs."""
@@ -553,16 +583,21 @@ def main(argv: list[str] | None = None) -> None:
             model.train()
             with fixed_rng(4242), torch.no_grad():
                 for batch in train_loader:
-                    embed, state, actions, img_mask = model_batch(batch)
+                    embed, state, actions, img_mask, action_valid_mask = model_batch(batch)
                     count = len(state)
-                    train_loss += model(embed, state, actions, img_mask).item() * count
-                    train_count += count
+                    loss = compute_training_loss(embed, state, actions, img_mask, action_valid_mask)
+                    weight = (int(action_valid_mask.sum()) * cfg.action_dim
+                              if action_valid_mask is not None and not cfg.lerobot_style_l1 else count)
+                    train_loss += loss.item() * weight
+                    train_count += weight
                 model.eval()
                 for batch in val_loader:
-                    embed, state, actions, img_mask = model_batch(batch)
-                    count = len(state)
-                    validation_loss += model(embed, state, actions, img_mask).item() * count
-                    validation_count += count
+                    embed, state, actions, img_mask, action_valid_mask = model_batch(batch)
+                    loss = compute_training_loss(embed, state, actions, img_mask, action_valid_mask)
+                    weight = (int(action_valid_mask.sum()) * cfg.action_dim
+                              if action_valid_mask is not None and not cfg.lerobot_style_l1 else len(state))
+                    validation_loss += loss.item() * weight
+                    validation_count += weight
         finally:
             for generator, state in zip(generators, generator_states):
                 if generator is not None:
@@ -585,11 +620,14 @@ def main(argv: list[str] | None = None) -> None:
         raise ValueError("steps-per-epoch did not produce the requested full-batch count")
     if rollout_config is not None:
         decay_steps = int(rollout_config["reference_optimizer_updates"])
-        decay_epochs = decay_steps // len(train_loader)
+        decay_epochs = decay_steps / len(train_loader)
+    elif args.lr_decay_steps is not None:
+        decay_steps = args.lr_decay_steps
+        decay_epochs = decay_steps / len(train_loader)
     else:
         decay_epochs = min(cfg.num_epochs, cfg.lr_decay_epochs or cfg.num_epochs)
-        decay_steps = args.lr_decay_steps or decay_epochs * len(train_loader)
-    if rollout_config is None and decay_steps > total_steps:
+        decay_steps = int(decay_epochs * len(train_loader))
+    if rollout_config is None and decay_steps > total_steps and args.lr_decay_steps is None:
         raise ValueError("Learning-rate decay endpoint cannot exceed the fixed training budget")
     if decay_steps <= cfg.warmup_steps:
         raise ValueError("LR decay horizon needs more steps than warmup_steps")
@@ -829,6 +867,11 @@ def main(argv: list[str] | None = None) -> None:
     restore_durable_recovery_if_newer()
     if last_path.exists() and not args.fresh:
         ck = torch.load(last_path, map_location=device, weights_only=False)
+        saved_masked_loss = bool(getattr(
+            ck.get("cfg"), "mask_padded_action_loss", False))
+        if (saved_masked_loss != bool(getattr(cfg, "mask_padded_action_loss", False))
+                or bool(getattr(ck.get("cfg"), "lerobot_style_l1", False)) != cfg.lerobot_style_l1):
+            raise ValueError("Resume action-loss objective mismatch; use a new output directory")
         recovery_revision = int(ck.get("recovery_revision", 0))
         validation_metrics = ck.get("validation_metrics", {})
         if (ck.get("lr_schedule") != metadata["lr_schedule"]
@@ -1282,6 +1325,7 @@ def main(argv: list[str] | None = None) -> None:
                         optimizer_step=global_step, total_optimizer_steps=total_steps)
         model.train()
         ep_loss = 0.0
+        ep_loss_weight = 0
         grad_norm_sum = 0.0
         t0 = time.time()
         batch_iter = iter(train_loader)
@@ -1297,10 +1341,10 @@ def main(argv: list[str] | None = None) -> None:
             batch = next(batch_iter)
             data_wait_s = time.perf_counter() - load_started
             step_started = time.perf_counter()
-            embed, state, actions, img_mask = model_batch(batch)
+            embed, state, actions, img_mask, action_valid_mask = model_batch(batch)
 
             optim.zero_grad(set_to_none=True)   # frees grad memory rather than zeroing
-            loss = model(embed, state, actions, img_mask)
+            loss = compute_training_loss(embed, state, actions, img_mask, action_valid_mask)
             loss.backward()
             grad_norm = float(nn.utils.clip_grad_norm_(model.parameters(), cfg.grad_clip))
             grad_norm_sum += grad_norm
@@ -1308,7 +1352,10 @@ def main(argv: list[str] | None = None) -> None:
             # Hugging Face cosine would rebound beyond its configured endpoint.
             if global_step < decay_steps:
                 scheduler.step()
-            ep_loss     += loss.item() * len(state)
+            loss_weight = (int(action_valid_mask.sum()) * cfg.action_dim
+                           if action_valid_mask is not None and not cfg.lerobot_style_l1 else len(state))
+            ep_loss     += loss.item() * loss_weight
+            ep_loss_weight += loss_weight
             global_step += 1
             window_steps += 1
             window_loss += float(loss.detach())
@@ -1363,6 +1410,8 @@ def main(argv: list[str] | None = None) -> None:
         update_progress("validation", epoch=epoch, optimizer_step=global_step,
                         validation_samples=len(val_ds))
         validation_samples_done = 0
+        validation_loss_weight = 0
+        validation_action_count = 0
         collect_action_metrics = (epoch in args.probe_epochs or epoch == stop_epoch
                                   or (rollout_controller is not None
                                       and rollout_controller.is_evaluation_epoch(epoch)))
@@ -1370,8 +1419,12 @@ def main(argv: list[str] | None = None) -> None:
         action_absolute_error = torch.zeros(cfg.action_dim, dtype=torch.float64)
         with (fixed_rng(4242) if args.seed is not None else nullcontext()), torch.no_grad():
             for validation_batch, batch in enumerate(val_loader, 1):
-                embed, state, actions, img_mask = model_batch(batch)
-                val_loss += model(embed, state, actions, img_mask).item() * len(state)
+                embed, state, actions, img_mask, action_valid_mask = model_batch(batch)
+                loss = compute_training_loss(embed, state, actions, img_mask, action_valid_mask)
+                loss_weight = (int(action_valid_mask.sum()) * cfg.action_dim
+                               if action_valid_mask is not None and not cfg.lerobot_style_l1 else len(state))
+                val_loss += loss.item() * loss_weight
+                validation_loss_weight += loss_weight
                 if collect_action_metrics:
                     # Restore the flow-loss RNG stream after sampling, so adding
                     # diagnostics cannot change later loss draws or training.
@@ -1379,6 +1432,11 @@ def main(argv: list[str] | None = None) -> None:
                         predicted = model.sample(embed, state, num_steps=cfg.num_flow_steps,
                                                  img_mask=img_mask).reshape_as(actions)
                     error = predicted.float() - actions.float()
+                    if action_valid_mask is not None:
+                        error = error.masked_fill(~action_valid_mask.unsqueeze(-1), 0)
+                        validation_action_count += int(action_valid_mask.sum())
+                    else:
+                        validation_action_count += len(state) * cfg.action_horizon
                     action_squared_error += error.square().sum(dim=(0, 1)).double().cpu()
                     action_absolute_error += error.abs().sum(dim=(0, 1)).double().cpu()
                 validation_samples_done += len(state)
@@ -1392,12 +1450,12 @@ def main(argv: list[str] | None = None) -> None:
                                     validation_batches_total=len(val_loader))
         log_event("training.validation_complete", epoch=epoch,
                   feature_mode=feature_mode,
-                  validation_loss=round(val_loss / len(val_ds), 6),
+                  validation_loss=round(val_loss / validation_loss_weight, 6),
                   elapsed_s=round(time.perf_counter() - validation_started, 3))
 
-        avg_train = ep_loss / (len(train_loader) * cfg.batch_size)
+        avg_train = ep_loss / ep_loss_weight
         avg_grad_norm = grad_norm_sum / len(train_loader)
-        avg_val   = val_loss / len(val_ds)
+        avg_val   = val_loss / validation_loss_weight
         validation_metrics = {
             "flow_matching_loss": avg_val, "n_samples": len(val_ds),
             "protocol_id": protocol["protocol_id"] if protocol else None,
@@ -1406,7 +1464,7 @@ def main(argv: list[str] | None = None) -> None:
             "optimizer_step": global_step,
         }
         if collect_action_metrics:
-            count = len(val_ds) * cfg.action_horizon
+            count = validation_action_count
             validation_metrics.update(
                 action_mse=float(action_squared_error.mean() / count),
                 action_mae=float(action_absolute_error.mean() / count),
@@ -1499,6 +1557,10 @@ def main(argv: list[str] | None = None) -> None:
                                                 optimizer_step=global_step)
         save_recovery_checkpoint(epoch, avg_val)
 
+        if rollout_controller is None and epoch in args.probe_epochs:
+            save_policy_checkpoint(ckpt_dir / f"probe_step_{global_step:08d}.pt",
+                                   epoch, avg_val)
+
         if rollout_controller is None and epoch >= cfg.min_epochs \
                 and no_improve >= cfg.early_stop_patience:
             print(f"\n[Early stop] No improvement for {cfg.early_stop_patience} epochs.")
@@ -1519,10 +1581,7 @@ def main(argv: list[str] | None = None) -> None:
                 break
 
         if rollout_controller is None:
-            if epoch in args.probe_epochs:
-                save_policy_checkpoint(ckpt_dir / f"probe_step_{global_step:08d}.pt",
-                                       epoch, avg_val)
-            elif epoch % cfg.save_every == 0:
+            if epoch not in args.probe_epochs and epoch % cfg.save_every == 0:
                 save_policy_checkpoint(ckpt_dir / f"epoch_{epoch:04d}.pt", epoch, avg_val)
         elif (is_rollout_midpoint_epoch(epoch) and epoch not in args.probe_epochs):
             save_policy_checkpoint(ckpt_dir / f"midpoint_epoch_{epoch:06d}.pt",

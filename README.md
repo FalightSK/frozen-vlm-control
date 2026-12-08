@@ -51,6 +51,10 @@ The clips show one matched reset where both policies succeeded under both wordin
 
 </details>
 
+## ALOHA training-loss follow-up
+
+At seed 3 and epoch 250, LeRobot-style masked L1 raised GR00T from **49.5% to 63.0%** and Qwen from **34.5% to 36.5%** on 200 matched held-out starts per backbone. A separate native evaluation of released ACT checkpoints recovered LeRobot's published advantage over original ACT on LeRobot's own 500 starts. [Methods, matched results, and reproduction details](docs/analysis/ALOHA.md#loss-follow-up)
+
 ## Explore or reproduce
 
 - [Benchmark details, seed-level results, and offline loss](docs/RESULTS.md)

@@ -1,6 +1,6 @@
 # Analysis
 
-- [ALOHA pickup](ALOHA.md) covers the extended deadline, equal-time handover, command swaps, and the visual feature intervention.
+- [ALOHA pickup](ALOHA.md) covers the extended deadline, equal-time handover, command swaps, the visual feature intervention, the seed-3 loss follow-up, and the released ACT reproduction.
 - [LIBERO language](LIBERO.md) covers all ten goals, two wording sets, and selected failure replays.
 - [Benchmark results](../RESULTS.md) lists the final scores and the offline loss finding.
 - [Benchmark audit](provenance/progression_integrity_audit.json) · [paired seed data](../../evidence/benchmark/stage1_results.json) · [offline loss and rollout anchors](../../evidence/benchmark/checkpoint_anchor_alignment.csv)

@@ -1,0 +1,15 @@
+{
+  "checkpoint_repo": "lerobot/act_aloha_sim_transfer_cube_human",
+  "checkpoint_revision": "ba73b2766f1371cdc133ca4efb97eb090d744625",
+  "lerobot_commit": "3c0a209f9fac4d2a57617e686a7f2a2309144ba2",
+  "raw_config_matches_train_config_policy": true,
+  "removed_for_commit_compatibility": [
+    "device",
+    "use_amp"
+  ],
+  "runtime_config_sha256": "5010b9947edac2bbfa65846f8c5606176cab42ab982143fa8ce9c71ef6b2a49b",
+  "raw_config_sha256": "f8bc4fa4ba67255cf7edfef9a20bc5374a53d6abeaad4cbe6201cf3b4889a9aa",
+  "checkpoint_weights_sha256": "42772891cb6eba1e7bc36ad8e12c0fa0723c61f036fa235c725ce6026e6e81df",
+  "published_eval_info_sha256": "566d1661791f6e939efef28826a5cd7f674795d9c94575496d9ce252a11705ba",
+  "runtime_config_equals_published_policy_minus_runtime_fields": true
+}

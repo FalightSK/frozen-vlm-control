@@ -320,13 +320,17 @@ def load_online_dataset(dataset_name: str, cfg, protocol: dict | None = None):
 
 
 def raw_collate(batch: list[dict]) -> dict:
-    return {
+    collated = {
         "images": [item["image"] for item in batch],
         "states": torch.stack([item["state"] for item in batch]),
         "actions": torch.stack([item["actions"] for item in batch]),
         "task_texts": [item["task_text"] for item in batch],
         "idxs": torch.tensor([item["idx"] for item in batch]),
     }
+    if "action_valid_mask" in batch[0]:
+        collated["action_valid_mask"] = torch.stack(
+            [item["action_valid_mask"] for item in batch])
+    return collated
 
 
 def load_frozen_encoder(cfg, device: torch.device):

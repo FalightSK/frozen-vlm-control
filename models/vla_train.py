@@ -93,13 +93,22 @@ class VLATrainModel(nn.Module):
         cond_vec = torch.cat([context, state], dim=-1)
         return cond_vec, vlm_tokens
 
-    def forward(self, embed, state, actions, img_mask=None):
+    def forward(self, embed, state, actions, img_mask=None, action_valid_mask=None):
         cond_vec, vlm_tokens = self._build_cond(embed, state, img_mask)
+        loss_options = {"lerobot_style_l1": True} if getattr(self.cfg, "lerobot_style_l1", False) else {}
         if self.use_dit:
-            return self.decoder.compute_loss(actions, cond_vec, vlm_tokens)
+            if action_valid_mask is None:
+                return self.decoder.compute_loss(actions, cond_vec, vlm_tokens)
+            return self.decoder.compute_masked_loss(
+                actions, cond_vec, action_valid_mask, vlm_tokens,
+                **loss_options)
         else:
             flat = actions.view(actions.shape[0], -1)
-            return self.decoder.compute_loss(flat, cond_vec)
+            if action_valid_mask is None:
+                return self.decoder.compute_loss(flat, cond_vec)
+            return self.decoder.compute_masked_loss(
+                flat, cond_vec, action_valid_mask,
+                **loss_options)
 
     @torch.no_grad()
     def sample(self, embed, state, num_steps=3, img_mask=None):

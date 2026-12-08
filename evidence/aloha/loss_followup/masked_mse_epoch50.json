@@ -1,0 +1,69 @@
+{
+  "scope": "one-seed development pilot; not a held-out test conclusion",
+  "rows": [
+    {
+      "backbone": "groot",
+      "n_matched_development_starts": 50,
+      "official_r4_success": {
+        "unmasked_outcomes": 8,
+        "masked_outcomes": 7,
+        "paired_counts": {
+          "both": 3,
+          "unmasked_only": 5,
+          "masked_only": 4,
+          "neither": 38
+        },
+        "mcnemar_exact_two_sided_p": 1.0
+      },
+      "ever_reached_reward_ge_2": {
+        "unmasked_outcomes": 12,
+        "masked_outcomes": 18,
+        "paired_counts": {
+          "both": 9,
+          "unmasked_only": 3,
+          "masked_only": 9,
+          "neither": 29
+        },
+        "mcnemar_exact_two_sided_p": 0.14599609375
+      },
+      "reward_stage_note": "Ever reaching reward >=2 is not sustained pickup; archived summaries have no per-action trajectory.",
+      "baseline_checkpoint_sha256": "7d85c93220082e72b72403b9e648746b5b0d79a2de3ea4f9e4599eb1547414d6",
+      "masked_checkpoint_sha256": "d205ea1579aefcca32d9b4bbc2446fa70502826d5187ed7d110fa0ded03f1699",
+      "cache_id": "3917c35e47f0615bb0f53e26e673668418fc7442f137a48157a75df1b4fb044c",
+      "protocol_id": "97fa699cb307366377cec2eb0f29795d967710f9ffe0fea9d1e1c50108b8d537",
+      "training_seed": 3
+    },
+    {
+      "backbone": "qwen3vl",
+      "n_matched_development_starts": 50,
+      "official_r4_success": {
+        "unmasked_outcomes": 4,
+        "masked_outcomes": 9,
+        "paired_counts": {
+          "both": 2,
+          "unmasked_only": 2,
+          "masked_only": 7,
+          "neither": 39
+        },
+        "mcnemar_exact_two_sided_p": 0.1796875
+      },
+      "ever_reached_reward_ge_2": {
+        "unmasked_outcomes": 15,
+        "masked_outcomes": 22,
+        "paired_counts": {
+          "both": 12,
+          "unmasked_only": 3,
+          "masked_only": 10,
+          "neither": 25
+        },
+        "mcnemar_exact_two_sided_p": 0.09228515625
+      },
+      "reward_stage_note": "Ever reaching reward >=2 is not sustained pickup; archived summaries have no per-action trajectory.",
+      "baseline_checkpoint_sha256": "6fc7e662cb77cf14f01ec15b7ce680126e35ff39dc5186c3a74427bc5323b64e",
+      "masked_checkpoint_sha256": "a0e189f9d4c21e76553399a597e547a1d54572606531c667f4f8c4a5cb429f0a",
+      "cache_id": "74aae3e13f2dd0a88b95d018476f528a18b37e879a9d5d38347a80cc7dd2af73",
+      "protocol_id": "97fa699cb307366377cec2eb0f29795d967710f9ffe0fea9d1e1c50108b8d537",
+      "training_seed": 3
+    }
+  ]
+}

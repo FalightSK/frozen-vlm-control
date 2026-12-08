@@ -1,0 +1,91 @@
+[
+  {
+    "label": "lerobot_trained_act",
+    "episodes": 500,
+    "published_successes": 415,
+    "rerun_successes": 410,
+    "success_label_matches": 485,
+    "success_mismatch_seeds": [
+      1030,
+      1065,
+      1079,
+      1081,
+      1130,
+      1134,
+      1156,
+      1283,
+      1286,
+      1356,
+      1368,
+      1406,
+      1427,
+      1472,
+      1486
+    ],
+    "published_aggregate": {
+      "avg_sum_reward": 228.508,
+      "avg_max_reward": 3.546,
+      "pc_success": 83.0,
+      "eval_s": 2575.8455674648285,
+      "eval_ep_s": 5.151691135883332
+    },
+    "rerun_aggregate": {
+      "avg_sum_reward": 228.502,
+      "avg_max_reward": 3.54,
+      "pc_success": 82.0,
+      "eval_s": 1416.184536933899,
+      "eval_ep_s": 2.832369073867798
+    },
+    "sum_reward_exact_matches": 51,
+    "sum_reward_mean_absolute_difference": 13.714,
+    "sum_reward_mean_signed_difference": -0.006,
+    "max_reward_exact_matches": 470
+  },
+  {
+    "label": "original_act",
+    "episodes": 500,
+    "published_successes": 341,
+    "rerun_successes": 337,
+    "success_label_matches": 480,
+    "success_mismatch_seeds": [
+      1076,
+      1097,
+      1135,
+      1137,
+      1187,
+      1218,
+      1233,
+      1242,
+      1277,
+      1279,
+      1284,
+      1287,
+      1314,
+      1342,
+      1347,
+      1417,
+      1426,
+      1435,
+      1440,
+      1466
+    ],
+    "published_aggregate": {
+      "avg_sum_reward": 174.178,
+      "avg_max_reward": 3.18,
+      "pc_success": 68.2,
+      "eval_s": 1650.1262006759644,
+      "eval_ep_s": 3.300252401828766
+    },
+    "rerun_aggregate": {
+      "avg_sum_reward": 172.914,
+      "avg_max_reward": 3.166,
+      "pc_success": 67.4,
+      "eval_s": 1425.259581565857,
+      "eval_ep_s": 2.8505191631317137
+    },
+    "sum_reward_exact_matches": 40,
+    "sum_reward_mean_absolute_difference": 21.16,
+    "sum_reward_mean_signed_difference": -1.264,
+    "max_reward_exact_matches": 451
+  }
+]

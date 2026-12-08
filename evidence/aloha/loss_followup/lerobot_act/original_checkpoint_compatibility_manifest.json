@@ -1,0 +1,37 @@
+{
+  "source_repo": "lerobot/act_aloha_sim_transfer_cube_human",
+  "source_revision": "57b06c959f625b9098b4a70f3d937ea47d594568",
+  "source_branch": "original_act_repo",
+  "source_config_sha256": "24b2c3aaa0113648249e7c872e048275ded8f92360a6226c33e9220407f2e352",
+  "source_weights_sha256": "1a52e8483fd35977dfc0d3dffd17acf2426d0e612ec2a1f65a2d5a72f92be789",
+  "runtime_config_sha256": "5010b9947edac2bbfa65846f8c5606176cab42ab982143fa8ce9c71ef6b2a49b",
+  "runtime_weights_sha256": "a12276980462ecd7401165233b26c31a573ddfa412b8445083b51caeefa6bcfb",
+  "validated_architecture_fields": [
+    "chunk_size",
+    "dim_feedforward",
+    "dim_model",
+    "dropout",
+    "feedforward_activation",
+    "kl_weight",
+    "latent_dim",
+    "n_action_steps",
+    "n_decoder_layers",
+    "n_encoder_layers",
+    "n_heads",
+    "n_obs_steps",
+    "n_vae_encoder_layers",
+    "pre_norm",
+    "pretrained_backbone_weights",
+    "replace_final_stride_with_dilation",
+    "use_vae",
+    "vision_backbone"
+  ],
+  "feature_shapes_match": true,
+  "normalization_modes_match": true,
+  "temporal_aggregation_disabled_in_both": true,
+  "renamed_state_dict_key": {
+    "from": "model.encoder_robot_and_latent_pos_embed.weight",
+    "to": "model.encoder_1d_feature_pos_embed.weight"
+  },
+  "state_dict_key_difference_count": 1
+}

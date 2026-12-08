@@ -1,0 +1,62 @@
+{
+  "lerobot_commit": "3c0a209f9fac4d2a57617e686a7f2a2309144ba2",
+  "checkpoint_repo": "lerobot/act_aloha_sim_transfer_cube_human",
+  "checkpoint_revision": "ba73b2766f1371cdc133ca4efb97eb090d744625",
+  "original_act_revision": "57b06c959f625b9098b4a70f3d937ea47d594568",
+  "protocol": {
+    "task": "AlohaTransferCube-v0",
+    "episodes": 500,
+    "batch_size": 50,
+    "seed_first": 1000,
+    "seed_last": 1499,
+    "vector_env": "SyncVectorEnv",
+    "device": "cuda",
+    "use_amp": false,
+    "episode_length": 400,
+    "chunk_size": 100,
+    "n_action_steps": 100
+  },
+  "runtime": {
+    "python": "3.10.20",
+    "torch": "2.13.0+cu130",
+    "torchvision": "0.28.0+cu130",
+    "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+    "gpu_compute_capability": "12.0",
+    "gymnasium": "0.29.1",
+    "gym_aloha": "0.1.1",
+    "mujoco": "2.3.7",
+    "dm_control": "1.0.14",
+    "numpy": "1.26.4"
+  },
+  "runtime_deviations": [
+    "Torch and torchvision differ from LeRobot's lock versions to support the installed RTX 5080.",
+    "The full 500-episode runs used PyPI Draccus 0.9.3 because the first scratch install did not overwrite it with the pinned git source. Exact-git Draccus checks were run for the first 50 seeds.",
+    "A derived config removed device and use_amp fields rejected by the LeRobot 3c0a209 ACT config parser, with those values passed through the evaluator CLI.",
+    "The original ACT config schema was mapped to the pinned LeRobot ACT schema, and one legacy state-dictionary key was renamed for loading. Tensor values were preserved."
+  ],
+  "full_run_results": {
+    "lerobot_trained_act": {
+      "published_successes": 415,
+      "published_episodes": 500,
+      "rerun_successes": 410,
+      "rerun_episodes": 500,
+      "same_success_labels": 485,
+      "published_pc_success": 83.0,
+      "rerun_pc_success": 82.0
+    },
+    "original_act": {
+      "published_successes": 341,
+      "published_episodes": 500,
+      "rerun_successes": 337,
+      "rerun_episodes": 500,
+      "same_success_labels": 480,
+      "published_pc_success": 68.2,
+      "rerun_pc_success": 67.4
+    }
+  },
+  "exact_git_draccus_first50": {
+    "lerobot_trained_act": {"published_successes": 38, "rerun_successes": 36, "matching_success_labels": 48},
+    "original_act": {"published_successes": 33, "rerun_successes": 33, "matching_success_labels": 50}
+  },
+  "no_training_run": true
+}

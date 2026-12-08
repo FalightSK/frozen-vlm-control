@@ -38,6 +38,8 @@ class BaseVLAConfig:
     # ── Action horizons ───────────────────────────────────────────────────────
     action_horizon:    int = 16
     inference_horizon: int = 4   # HARD CONSTRAINT: must match training value
+    lerobot_style_l1: bool = False  # masked velocity L1 with the full tensor denominator
+    mask_padded_action_loss: bool = False  # opt-in valid-step normalization for edge-padded chunks
 
     # ── Action representation ─────────────────────────────────────────────────
     use_relative_actions: bool = True

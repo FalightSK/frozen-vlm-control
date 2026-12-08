@@ -187,8 +187,11 @@ def run_signature(cfg, protocol, seed):
     fields = asdict(cfg)
     for key in ("output_dir", "embeddings_cache", "device", "embed_batch_size"):
         fields.pop(key, None)
-    training_code = {p: file_digest(ROOT / p) for p in (
-        "scripts/train.py", "experiment_protocol.py", "models/vla_train.py", "models/flow_matching.py")}
+    training_paths = [
+        "scripts/train.py", "experiment_protocol.py", "models/vla_train.py", "models/flow_matching.py"]
+    if getattr(cfg, "mask_padded_action_loss", False):
+        training_paths.append("data/aloha/action_mask.py")
+    training_code = {p: file_digest(ROOT / p) for p in training_paths}
     return digest({"cfg": fields, "protocol_id": protocol["protocol_id"], "seed": seed,
                    "training_code": training_code, "encoder_code_id": encoder_code_id()})
 

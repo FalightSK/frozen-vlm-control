@@ -1,0 +1,49 @@
+{
+  "lerobot_trained_act": {
+    "published": {
+      "successes": 38,
+      "episodes": 50
+    },
+    "first50_pypi_draccus": {
+      "successes": 38,
+      "episodes": 50,
+      "matching_published_labels": 50,
+      "mismatch_seeds": []
+    },
+    "first50_of_full500": {
+      "successes": 37,
+      "episodes": 50,
+      "matching_published_labels": 49,
+      "mismatch_seeds": [
+        1030
+      ]
+    },
+    "first50_exact_git_draccus": {
+      "successes": 36,
+      "episodes": 50,
+      "matching_published_labels": 48,
+      "mismatch_seeds": [
+        1011,
+        1020
+      ]
+    }
+  },
+  "original_act": {
+    "published": {
+      "successes": 33,
+      "episodes": 50
+    },
+    "first50_of_full500": {
+      "successes": 33,
+      "episodes": 50,
+      "matching_published_labels": 50,
+      "mismatch_seeds": []
+    },
+    "first50_exact_git_draccus": {
+      "successes": 33,
+      "episodes": 50,
+      "matching_published_labels": 50,
+      "mismatch_seeds": []
+    }
+  }
+}

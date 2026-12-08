@@ -2,7 +2,7 @@
 
 **frozen-vlm-control** compares robot-adapted GR00T and stock-lineage Qwen frozen features in matched VLA control experiments.
 
-- [Read the findings](RESULTS.md) for the study question, benchmark scores, ALOHA pickup analysis, and LIBERO wording results.
+- [Read the findings](RESULTS.md) for the study question, benchmark scores, ALOHA pickup analysis, LIBERO wording results, and the ALOHA loss and ACT follow-up.
 - [Explore the evidence](analysis/README.md) for figures, paired tables, and provenance organized by benchmark.
 - [Run the tools](../scripts/README.md) with the existing Python environments and [local data layout](ASSET_LAYOUT.md).
 
