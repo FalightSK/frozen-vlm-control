@@ -66,4 +66,4 @@ The endpoint comparison includes an intermediate model in the lineage, so it can
 
 ## Publication
 
-Accepted at [iSAI-NLP 2026](https://isai-nlp2026.aiat.or.th/). The [accepted manuscript](https://github.com/FalightSK/frozen-vlm-control/blob/fad002d200b86a2a2b5f8afc37a2ee017e467d9b/manuscript/main.pdf) and [oral deck](Action-Omni-Oral_Presentation.pptx) document the conference study. The [updated manuscript](manuscript/main.pdf) includes the subsequent experiments.
+Accepted at [iSAI-NLP 2026](https://isai-nlp2026.aiat.or.th/). The [revised conference manuscript](manuscript/main.pdf) includes the latest experiments. The [oral deck](Action-Omni-Oral_Presentation.pptx) reflects the earlier presentation.

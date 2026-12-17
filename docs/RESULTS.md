@@ -38,4 +38,4 @@ At epoch 250 and seed 3, masked L1 increased GR00T by 13.5 percentage points and
 
 ## Publication status
 
-The [repository revision](../manuscript/main.pdf) adds the follow-up experiments to the [accepted manuscript](https://github.com/FalightSK/frozen-vlm-control/blob/fad002d200b86a2a2b5f8afc37a2ee017e467d9b/manuscript/main.pdf). The oral presentation reflects the conference version.
+The [revised conference manuscript](../manuscript/main.pdf) includes these follow-up experiments. The oral presentation reflects the earlier version.
