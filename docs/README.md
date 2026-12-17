@@ -13,7 +13,7 @@
 | `evidence/` | Follow-up reports, tables, figures, and rollout previews grouped by benchmark. |
 | `docs/analysis/` | ALOHA and LIBERO analysis guides and the evidence index. |
 | `asset/` | Ignored local datasets, backbone weights, checkpoints, and experiment records. |
-| `manuscript/` | Previous-version publication source, figures, and accepted PDF. |
+| `manuscript/` | Updated research paper, LaTeX source, figures, and a link to the accepted version. |
 | Root oral deck | Previous-version presentation. |
 
 Run commands from the repository root. The established `vla` Python environment supports ALOHA and analysis. Use `vla_libero` for LIBERO. [Runtime and data layout](ASSET_LAYOUT.md) · [Command reference](../scripts/README.md)

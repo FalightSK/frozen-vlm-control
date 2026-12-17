@@ -38,4 +38,4 @@ At epoch 250 and seed 3, masked L1 increased GR00T by 13.5 percentage points and
 
 ## Publication status
 
-The accepted manuscript and oral deck are previous-version snapshots. This results page records repository follow-up evidence separately. The earlier epoch-100 ALOHA and single-seed LIBERO comparisons are historical evidence sets.
+The [repository revision](../manuscript/main.pdf) adds the follow-up experiments to the [accepted manuscript](https://github.com/FalightSK/frozen-vlm-control/blob/fad002d200b86a2a2b5f8afc37a2ee017e467d9b/manuscript/main.pdf). The oral presentation reflects the conference version.

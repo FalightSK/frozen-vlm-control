@@ -20,10 +20,10 @@
 \newcommand{\qwen}{Qwen3-VL-2B}
 \title{From Stock to Robot-Adapted VLM Backbones: A Frozen-Feature Study on ALOHA and LIBERO-Goal}
 \author{\IEEEauthorblockN{Sittipon Kumda\IEEEauthorrefmark{1} and Rachata Pratheep Na Thalang\IEEEauthorrefmark{1}}\IEEEauthorblockA{King Mongkut's Institute of Technology Ladkrabang\\Thailand\\sittiponkumda@gmail.com, pratheepg49@gmail.com}\thanks{\IEEEauthorrefmark{1}These authors contributed equally to this work.}}
-\IEEEpubid{\makebox[\columnwidth][l]{\footnotesize 979-8-3195-1044-0/26/\$31.00~\copyright2026 IEEE}\hspace{\columnsep}\makebox[\columnwidth]{}}
 \begin{document}
 \raggedbottom
 \maketitle
+\begin{center}\footnotesize Repository revision with follow-up experiments after iSAI-NLP 2026\end{center}
 \begin{abstract}
 We test whether frozen features from a robot-adapted vision--language
 backbone help a newly trained action policy compared with its stock lineage
@@ -32,16 +32,14 @@ language layer 16 and independently train the same action-head architecture
 within each benchmark. Across three training seeds, GR00T achieves 52.2\%
 mean success on ALOHA Transfer Cube, compared with Qwen's 28.7\%, and leads
 in every seed pair. On two-camera LIBERO-Goal, both average 89.8\%, with
-mixed seed-level differences. Behavioral analysis locates the ALOHA advantage
-in completion after an intermediate contact stage; Qwen also reaches that
-stage later on selected matched starts where only GR00T succeeds. Two
-selected familiar LIBERO goals show opposing advantages: Qwen leads on
-wine-to-rack, while GR00T leads or ties on cheese-to-bowl. Both systems
-respond to familiar goal changes. Validation flow loss does not reliably
-rank development rollout success in these runs. The study evaluates frozen
-features through downstream control; the behavioral and prediction probes
-identify where the resulting policies differ, without establishing which
-representation changes cause those differences.
+mixed seed-level differences. In an extended ALOHA evaluation, most of
+GR00T's net advantage came from starts where only one policy sustained pickup.
+On 220 matched cases where both sustained pickup, giving each policy 160
+actions from its own pickup yielded 194 and 195 transfers, respectively.
+On LIBERO-Goal, rephrasing familiar instructions reduced success for both
+policies across all three seeds with one set of rewrites. Validation loss
+often rose as rollout success improved. These comparisons locate behavioral
+differences between the frozen endpoints but cannot isolate one pretraining stage.
 \end{abstract}
 \begin{IEEEkeywords}
 vision--language--action, robot learning, frozen representations, evaluation,
@@ -58,16 +56,12 @@ subtree of \groot{} using the same head design within each benchmark. The releas
 We compare three independently trained heads per backbone. ALOHA Transfer
 Cube tests visually guided bimanual transfer with a fixed instruction~\cite{aloha};
 LIBERO-Goal tests instruction-conditioned single-arm goals~\cite{libero}.
-We evaluate frozen-feature usefulness through closed-loop success with
-matched head architectures. Behavioral and prediction probes then locate
-differences between the resulting policies. The contributions are a
-three-seed endpoint comparison, an analysis of task stages and familiar-goal
-responses, and a comparison of validation loss with development success.
+We ask whether the ALOHA gap persists when each policy has the same
+time to complete a handoff after pickup. On LIBERO, we test whether the
+policies follow a different goal and whether they still complete the same
+goal when its wording changes. Finally, we compare checkpoint rankings
+from validation loss and simulator success.
 
-
-
-
-\IEEEpubidadjcol
 \section{Related Work}
 Integrated VLA policies~\cite{openvla,pi0,grootn1} and component studies
 such as RoboVLMs~\cite{robovlms} motivate our controlled frozen-feature
@@ -131,8 +125,8 @@ To examine goal response, we run each policy from 40 matched starts in each
 of two scenes with the original and another familiar instruction. The 480
 swapped episodes are separate diagnostics. For ALOHA action probes, we replay
 saved paths with reset, state, and reward checks and query both native systems
-on the same observations with aligned sampling noise. We also continue two
-selected Qwen timeouts beyond the original limit. A separate LIBERO audit
+on the same observations with aligned sampling noise. We also test a 560-action deadline
+across all 600 ALOHA seed--start pairs. A separate LIBERO audit
 repeats 18 selected starts for both backbones, twice per head/start (72
 episodes), including two previously discrepant starts. These diagnostics do
 not change the locked final tests.
@@ -195,20 +189,8 @@ Task & Instruction & Seed 3 & Seed 4 & Seed 5 \\\midrule
 GR00T completes more handoffs among episodes reaching score 2
 (Fig.~\ref{fig:aloha-progress}A). On matched starts where both policies
 reached score 2 and only GR00T succeeded, Qwen generally reached that stage
-later (Fig.~\ref{fig:aloha-progress}B). Two selected Qwen timeouts succeeded
-at steps 489 and 465 when continued beyond the 400-step limit; both native
-systems also succeeded from their reconstructed step-400 states under each of
-two shared fresh noise seeds.
-
-
-
-
-
-
-
-
-
-
+later (Fig.~\ref{fig:aloha-progress}B). A moment of contact off the table
+can precede an immediate drop. We therefore test sustained pickup separately.
 
 LIBERO's aggregate tie conceals goal-level differences. In both scene
 cohorts, Qwen leads on wine-to-rack in all three seeds, whereas GR00T leads
@@ -285,58 +267,132 @@ does not rank checkpoint rollout success.
 
 \clearpage
 \twocolumn
+\subsection{Sustained pickup and time to finish}
+We define sustained pickup as ten consecutive actions with the designated
+right finger touching the cube while the cube is off the table. Extending
+the deadline from 400 to 560 actions yielded 376 GR00T and 277 Qwen
+transfers across 600 matched seed--start pairs. Pairs in which only one
+policy sustained pickup accounted for 82 of the 99 net extra transfers.
+
+\begin{table}[!ht]
+\centering
+\caption{Completed transfers on the same 220 matched cases where both
+policies sustained pickup. The second clock starts separately for each policy.}
+\label{tab:time}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Deadline & GR00T & Qwen \\
+\midrule
+400 actions from reset & 180/220 & 142/220 \\
+160 actions after own pickup & 194/220 & 195/220 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The 38-transfer lead under the original deadline disappeared when both
+policies had the same time after pickup (Table~\ref{tab:time}). This
+comparison conditions on both policies sustaining pickup. It excludes
+cases where one policy never secured the cube.
+
+\subsection{Which commands affect pickup?}
+On 29 selected pickup disagreements from 27 distinct resets, we exchanged
+the next eight right-arm and gripper commands and retained each recipient's
+16 saved continuation actions. The exchange reversed pickup outcomes in
+both directions in all 29 cases. Arm commands alone rescued 16 failing
+cases and gripper commands alone rescued 21, with overlap.
+
+We also replaced pre-contact visual tokens near the cube and gripper with
+first-contact tokens from the same backbone, holding state, instruction,
+and decoder noise fixed. After eight commands the policy replanned.
+The targeted patch and an equal-size background patch each yielded 11/28
+pickups for GR00T and 7/24 for Qwen. Native controls yielded 11/28 and
+8/24. The tested region provided no aggregate pickup gain over the control.
+
+\subsection{Same goal under different wording}
+For each of ten LIBERO goals, we paired two starts across three training
+seeds, giving 60 cases per policy per wording set. Each pair shared the
+checkpoint, initial state, both camera views, and action sampling seed.
+For example, we rewrote ``push the plate to the front of the stove'' as
+``Move the plate to the stove's front by pushing it.''
+
+\begin{table}[!ht]
+\centering
+\caption{LIBERO successes on matched cases by instruction wording.}
+\label{tab:rewrite}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Backbone & Original & Near rewrite & Second rewrite \\
+\midrule
+GR00T & 58/60 & 55/60 & 26/60 \\
+Qwen & 57/60 & 53/60 & 24/60 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+The second set reduced success in every training seed for both policies
+(Table~\ref{tab:rewrite}). In a selected bowl-to-stove replay, both
+policies put the bowl on the cabinet under the rewrite. Other failures
+satisfied none of the ten goals.
+
+\subsection{Training objective and reference policies}
+We retrained one head per backbone from scratch at seed 3 for 35,000
+updates. We replaced squared flow-velocity error with absolute error,
+zeroed padded slots, and averaged over the full tensor. Padding covered
+1.875\% of training slots. We retained the original split, learning-rate
+schedule, and 200 held-out starts with matched policy sampling seeds.
+
+\begin{table}[!ht]
+\centering
+\caption{ALOHA seed 3 at epoch 250. Gains and losses count starts that
+changed outcome under masked L1 relative to the original MSE.}
+\label{tab:loss}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Backbone & MSE & Masked L1 & Gained & Lost \\
+\midrule
+GR00T & 49.5\% & 63.0\% & 50 & 23 \\
+Qwen & 34.5\% & 36.5\% & 38 & 34 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+The larger gain for GR00T (Table~\ref{tab:loss}) is a single-seed
+observation. This pilot changes both the error function and padding
+treatment. It borrows the historical LeRobot ACT averaging rule.
+ACT itself scores joint actions and adds a variational penalty.
+
+Separately, we evaluated two released ACT checkpoints with LeRobot's
+native evaluator on seeds 1000--1499. LeRobot-trained ACT completed
+410/500 transfers and converted original ACT completed 337/500. Their
+published records give 415 and 341. These checkpoints have different
+training histories and use a separate evaluation cohort. The
+\href{https://github.com/FalightSK/frozen-vlm-control/tree/main/evidence/aloha/loss_followup}{repository}
+records per-seed results, checkpoint conversions, and runtime differences.
+
 \section{Limitations}
-Task-level comparisons and outcome-selected probes are descriptive. The timing
-subsets and two extended episodes do not estimate the prevalence or cause of
-failures. Alternative action predictions were not executed, and image masking
-may produce unfamiliar inputs. These probes do not identify which feature
-changes cause better control. The equal LIBERO means do not establish
-equivalence, and dependent checkpoint probes do not establish test-set
-performance or prove overfitting.
+The intervening Cosmos-Reason2 model~\cite{groot17} prevents attributing
+the endpoint difference to one training stage. The benchmarks also differ
+in embodiment, cameras, action space, and head size. Three independent
+training seeds limit estimates of training variation. Repeated starts
+within a head do not add training replicates.
 
-The study compares two frozen endpoints from one lineage. The intervening
-Cosmos-Reason2 model~\cite{groot17} is not tested, so the endpoint contrast cannot be
-attributed to one pretraining stage. The results concern newly trained heads,
-not the complete released GR00T policy. ALOHA and LIBERO differ in task,
-embodiment, camera views, action space, and head size; their contrast cannot
-isolate a language, vision, or embodiment effect.
+The selected command exchanges test short pickup sequences. The feature
+intervention leaves the underlying representation mechanism unresolved.
+The wording study samples two starts per goal. In a separate LIBERO audit
+that included two previously discrepant starts, both repeats matched
+the recorded outcome for 31 of 36 selected head--start pairs. All five
+disagreements involved the wine task. The audit cannot estimate the
+benchmark-wide disagreement rate.
 
-The primary comparison uses three independent training seeds per backbone.
-Per-seed reporting
-shows the observed training variation; paired-start intervals are conditional
-on the trained heads. Familiar LIBERO goal swaps do not test unseen language
-or tasks.
-Phase measures are simulator predicates. Selected same-state probes use
-outcome-discordant examples, so they reveal candidate decision points rather
-than failure prevalence or causal feature effects. The fixed demonstration
-split, including five ALOHA validation episodes, also limits checkpoint
-selection coverage.
-
-The LIBERO repeat audit deliberately included two previously discrepant
-starts. Among 36 selected head/start pairs, both repeats matched the locked
-outcome in 31, disagreed with each other in four, and both differed from the
-locked outcome in one; all five were wine-task pairs. All new initial state
-and both camera hashes matched across repeats, but the locked records lack a
-separate wrist-image hash. At the first action difference above $10^{-6}$ in
-10 pairs, state and agent-view hashes matched while wrist-view hashes differed.
-Two fixed-action checks showed occasional one-level 8-bit wrist-render
-differences with matching simulator states; they do not establish the size
-or cause of differences in the original repeat episodes. This selected audit
-is not a benchmark-wide reproducibility estimate.
-
-% Begin the conclusion in the next column.
-\newpage
+\clearpage
 \section{Conclusion}
-With matched action-head architectures, frozen GR00T features support higher
-ALOHA success across all three training seeds, but no aggregate advantage
-on LIBERO-Goal. GR00T completes more ALOHA transfers among episodes reaching
-score 2; on selected matched starts where only GR00T succeeds, Qwen reaches
-that stage later. In LIBERO, the aggregate tie conceals opposing advantages
-on the two selected familiar goals. Both systems respond to familiar
-instruction changes. These results evaluate the control usefulness of the
-frozen features. Timing and action probes locate candidate decision points for further study. Finally, validation flow
-loss alone did not reliably rank development rollout success in these runs.
+Frozen GR00T features supported more ALOHA transfers in every training
+seed. Much of the difference occurred at sustained pickup. Among cases
+where both policies sustained pickup, their handoff counts were nearly
+identical with equal time to finish. On LIBERO-Goal, both averaged
+89.8\% and both were sensitive to the tested rewrites. Across the two
+benchmarks, later checkpoints often improved in simulation after
+validation loss had reached its lowest measured value.
 
+\IEEEtriggeratref{5}
 \begin{thebibliography}{12}
 \bibitem{openvla} M. J. Kim et al., ``OpenVLA: An open-source vision-language-action
 model,'' arXiv:2406.09246, 2024.
