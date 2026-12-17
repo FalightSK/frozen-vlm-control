@@ -36,7 +36,8 @@ mixed seed-level differences. In an extended ALOHA evaluation, most of
 GR00T's net advantage came from starts where only one policy sustained pickup.
 On 220 matched cases where both sustained pickup, giving each policy 160
 actions from its own pickup yielded 194 and 195 transfers, respectively.
-On a matched LIBERO subset, one rewrite set reduced success from
+GR00T led in pickup both in cells with training starts and in cells
+without them. The size of this difference varied with grid choice. On a matched LIBERO subset, one rewrite set reduced success from
 58/60 to 26/60 for GR00T and from 57/60 to 24/60 for Qwen. Validation loss
 often rose as rollout success improved. These comparisons locate behavioral
 differences between the frozen endpoints but cannot isolate one pretraining stage.
@@ -57,9 +58,9 @@ We compare three independently trained heads per backbone. ALOHA Transfer
 Cube tests visually guided bimanual transfer with a fixed instruction~\cite{aloha};
 LIBERO-Goal tests instruction-conditioned single-arm goals~\cite{libero}.
 We ask whether the ALOHA gap persists when each policy has the same
-time to complete a handoff after pickup. On LIBERO, we test whether the
-policies follow a different goal and whether they still complete the same
-goal when its wording changes. Finally, we compare checkpoint rankings
+time to complete a handoff after pickup. We also ask how pickup varies with coverage of starting cube positions
+in the demonstrations. On LIBERO, we keep the goal fixed and vary its wording.
+Finally, we compare checkpoint rankings
 from validation loss and simulator success.
 
 \IEEEpubidadjcol
@@ -130,11 +131,15 @@ achieved pickup by action 400. We confirm pickup after ten consecutive
 actions with right-finger contact on the cube and no cube--table contact.
 This excludes brief lifts followed by an immediate drop.
 
-For LIBERO, we distinguish changing the goal from rewording it. We swap
-two familiar goals on 40 matched starts in each of two scenes. In a
-separate test, we keep the goal fixed and change its wording across all
-ten tasks. We hold both camera views, initial state, checkpoint, and
-sampling seed fixed within each comparison.
+For LIBERO, we select two held-out starts for each of ten goals and
+repeat each start with three trained heads per backbone. We test the
+dataset instruction and two fixed paraphrases per goal, for 60 cases
+per wording per backbone (360 episodes). The dataset supplies only
+the original wording. We use one existing near paraphrase per task
+and write a second set that changes sentence structure while preserving
+the requested objects, spatial relations, and action order. Each triplet
+shares the checkpoint, initial state, both camera views, and policy
+sampling seed. We score all three against the same simulator predicate.
 
 \subsection{Action and feature interventions}
 We select local pickup disagreements where the two saved command
@@ -185,10 +190,10 @@ Task & Instruction & Seed 3 & Seed 4 & Seed 5 \\\midrule
 3 & open the top drawer and put the bowl inside & 62.5/75.0 & 70.0/70.0 & 87.5/92.5 \\
 4 & put the bowl on top of the cabinet & 100.0/100.0 & 100.0/97.5 & 100.0/95.0 \\
 5 & push the plate to the front of the stove & 97.5/90.0 & 67.5/95.0 & 90.0/65.0 \\
-\textbf{6} & \textbf{put the cream cheese in the bowl} & \textbf{80.0/60.0} & \textbf{90.0/77.5} & \textbf{82.5/62.5} \\
+6 & put the cream cheese in the bowl & 80.0/60.0 & 90.0/77.5 & 82.5/62.5 \\
 7 & turn on the stove & 97.5/100.0 & 100.0/97.5 & 95.0/95.0 \\
 8 & put the bowl on the plate & 90.0/77.5 & 87.5/87.5 & 77.5/82.5 \\
-\textbf{9} & \textbf{put the wine bottle on the rack} & \textbf{77.5/95.0} & \textbf{87.5/100.0} & \textbf{87.5/95.0} \\
+9 & put the wine bottle on the rack & 77.5/95.0 & 87.5/100.0 & 87.5/95.0 \\
 \bottomrule
 \end{tabular*}
 \end{table*}
@@ -210,30 +215,29 @@ Extending the deadline to 560 added 63 and 105 transfers, respectively.
 Qwen recovered more transfers, but GR00T still led in every seed. Figure~\ref{fig:aloha-progress} separates
 the contribution of sustained pickup from the time available to finish.
 
-\subsection{Do the policies follow the goal or its wording?}
-In the two selected scenes, switching the instruction between
-cheese-to-bowl and wine-to-rack changed both the object and destination.
-Across 480 swapped episodes, neither policy reached the original goal
-first. Changing the instruction on identical observations also changed
-the predicted first motion. The two tasks show opposite advantages in
-the original benchmark (Table~\ref{tab:libero-tasks}).
+\subsection{How sensitive are the policies to paraphrases?}
+With the original prompts, both policies performed well on the
+20 selected starts. For example, the dataset asks the robot to
+``put the bowl on the stove.'' The near paraphrase reads ``place the
+bowl on the stove.'' The second reads ``Move the bowl so it ends up
+on the stove.'' The target and success condition stay fixed.
 
 \begin{figure*}[!t]
 \centering
 \includegraphics[width=\textwidth]{libero_wording.pdf}
 \caption{LIBERO-Goal successes under three wordings of the same goals.
 Each panel uses two starts for each of ten goals with one trained head
-per backbone. Near and Second denote two fixed sets of rewrites. Each
+per backbone. Near and Second denote the two paraphrase sets. Each
 bar counts successes on the same 20 starts within a panel.}
 \label{fig:wording}
 \end{figure*}
 
-For each task we paired the original prompt with a near rewrite and
-a second independently written formulation. The near rewrites reduced
-the overall counts from 58 to 55 for GR00T and from 57 to 53 for Qwen. The second set reduced
-success for both policies in every training seed (Fig.~\ref{fig:wording}).
-Thus a policy can respond to an instruction change yet struggle to carry
-out a familiar goal expressed in different words.
+The near paraphrases reduced success from 58/60 to 55/60 for
+GR00T and from 57/60 to 53/60 for Qwen. The second set reduced
+success to 26/60 and 24/60, respectively, with declines in every
+training seed (Fig.~\ref{fig:wording}). These effects apply to the
+tested sentences. The two sets vary in vocabulary and sentence
+structure, so the experiment cannot isolate a particular linguistic cue.
 
 \subsection{Offline loss and development success}
 Validation loss reaches its minimum at epoch 25 for all twelve heads and
@@ -269,6 +273,17 @@ already recorded at earlier deadlines.}
 
 \clearpage
 \twocolumn
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=.93\textwidth]{pickup_coverage.png}
+\caption{Initial cube position and sustained pickup by action 400.
+Left, estimated starts of 45 training demonstrations in 3 cm squares.
+Right, each cell gives the GR00T minus Qwen pickup count over the
+number of matched seed--start pairs. Blue favors GR00T, orange favors
+Qwen, white indicates a tie, and gray indicates no test starts.
+Color intensity shows the difference in pickup rates.}
+\label{fig:coverage}
+\end{figure*}
 \subsection{Separating pickup from handoff}
 At the 560-action limit (Fig.~\ref{fig:deadlines}), GR00T alone sustained pickup in 152 pairs
 and completed 135 transfers. Qwen alone sustained pickup in 81 pairs
@@ -285,6 +300,37 @@ on 17, Qwen alone on 18, and neither on eight. All 440 paths reached
 success or the specified window boundary. This comparison measures
 handoff performance conditional on pickup.
 
+\subsection{Does the pickup gap vary with training coverage?}
+We group the 200 simulator starts by initial cube position and compare
+them with cube positions estimated from the first frame of each of the
+45 training demonstrations (Fig.~\ref{fig:coverage}). A cell is uncovered
+if it contains no estimated training start. The designation concerns
+starting positions only. A demonstration may pass through that cell
+later. We pool matched trials within each group so each start has equal
+weight despite uneven cell counts.
+
+\begin{table}[!ht]
+\centering
+\caption{Sustained pickups by action 400 on the 3 cm grid.
+Each physical start contributes three matched seed pairs.}
+\label{tab:coverage}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Training starts in cell & GR00T & Qwen & Gap (pp) \\
+\midrule
+None & 149/243 & 81/243 & +28.0 \\
+One or more & 258/357 & 200/357 & +16.2 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+GR00T sustained pickup more often in both groups
+(Table~\ref{tab:coverage}). Its lead was larger in uncovered cells on
+the plotted grid. We repeated the grouping with 2, 3, 4, and 5 cm cells,
+shifting the origin by zero or half a cell along each axis. The lead was
+larger in uncovered cells on 11 grids and smaller on five. The spatial
+pattern therefore depends on the grid boundaries.
+
 \subsection{Which commands affect pickup?}
 On 29 selected pickup disagreements from 27 distinct resets, we exchanged
 the next eight right-arm and gripper commands and retained each recipient's
@@ -299,18 +345,15 @@ The targeted patch and an equal-size background patch each yielded 11/28
 pickups for GR00T and 7/24 for Qwen. Native controls yielded 11/28 and
 8/24. The tested region provided no aggregate pickup gain over the control.
 
-\subsection{Which goals did rewritten instructions produce?}
-On the 60 cases per backbone, the second rewrite set turned 33 original
-successes into failures for each policy. GR00T gained one success and
-Qwen gained none. The effect varied by task. We rewrote ``push the plate to the front
-of the stove'' as ``Move the plate to the stove's front by pushing it.''
-Each policy still completed five of six cases for this rewrite.
-
-We replayed four selected failures to check for other completed goals.
-On the bowl-to-stove start both policies satisfied the bowl-on-cabinet
-goal. On the middle-drawer start neither satisfied any of the ten goals.
-The aggregate drop can therefore include both a different completed goal
-and failure to complete a recognized goal.
+\subsection{How often did a paraphrase change the outcome?}
+Under the second set, each backbone lost 33 cases that succeeded with
+the original wording. GR00T gained one success and Qwen gained none.
+The impact varied across goals. Both policies opened the middle drawer
+in all six original and all six near-paraphrase cases, but neither
+succeeded with ``Pull the cabinet's middle drawer open.'' In contrast,
+both completed five of six cases with ``Move the plate to the stove's
+front by pushing it.'' Each task contributes two physical starts reused
+across three seeds.
 
 \subsection{Training objective and reference policies}
 We retrained one head per backbone from scratch at seed 3 for 35,000
@@ -352,30 +395,26 @@ in embodiment, cameras, action space, and head size. Three independent
 training seeds limit estimates of training variation. Repeated starts
 within a head do not add training replicates.
 
-The selected command exchanges test short pickup sequences.
-Selection on disagreements prevents estimating the frequency of
-these effects across the benchmark. The feature
+We chose command exchanges on pickup disagreements, so their
+frequency across the benchmark remains unknown. The feature
 intervention leaves the underlying representation mechanism unresolved.
-The wording study samples two starts per goal. In a separate LIBERO audit
-that included two previously discrepant starts, both repeats matched
-the recorded outcome for 31 of 36 selected head--start pairs. All five
-disagreements involved the wine task. The audit cannot estimate the
-benchmark-wide disagreement rate.
+The wording test covers two starts and two paraphrases per goal. A failed rollout alone cannot identify a language or motor error.
 
-\clearpage
 \section{Conclusion}
 Frozen GR00T features supported more ALOHA transfers in every training
 seed. Much of the difference occurred at sustained pickup. Among cases
 where both policies sustained pickup, their handoff counts were nearly
-identical with equal time to finish. On LIBERO-Goal, both averaged
+identical with equal time to finish. GR00T led in cells with and without
+estimated training starts, with the size of the difference sensitive to grid choice. On LIBERO-Goal, both averaged
 89.8\% and both were sensitive to the tested rewrites. Across the two
 benchmarks, later checkpoints often improved in simulation after
 validation loss had reached its lowest measured value. The masked-L1
 pilot also suggests that the estimated backbone gap can depend on the
 training objective. Testing that interaction requires additional seeds.
 
+
 \IEEEtriggeratref{5}
-\begin{thebibliography}{12}
+\begin{thebibliography}{13}
 \bibitem{openvla} M. J. Kim et al., ``OpenVLA: An open-source vision-language-action
 model,'' arXiv:2406.09246, 2024.
 \bibitem{pi0} K. Black et al., ``$\pi_0$: A vision-language-action flow model for
